@@ -1,0 +1,1532 @@
+{
+  "generated_at": "2026-12-05T14:57:23.477871+00:00",
+  "feature_count": 99,
+  "features": [
+    {
+      "category": "climate",
+      "lat": 31.0263,
+      "lon": -86.753737,
+      "name": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+      "count": 1,
+      "html": "<a href='https://irwin.doi.gov/observer/incidents/2026-ALALF-000541' target='_blank'>Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama</a>",
+      "summary": [
+        "Type: Wildfires",
+        "Status: Still active",
+        "Size: 620 acres",
+        "First reported: Dec 02, 2026",
+        "Source: IRWIN"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": -11,
+      "lon": 169,
+      "name": "Tropical Cyclone Xavier",
+      "count": 1,
+      "html": "<a href='https://www.metoc.navy.mil/jtwc/products/sh0627.tcw' target='_blank'>Tropical Cyclone Xavier</a>",
+      "summary": [
+        "Type: Severe Storms",
+        "Status: Still active",
+        "Peak winds: 35 kts (~40 mph)",
+        "Tracking for 2 days (since Dec 03, 2026)",
+        "Source: JTWC"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": -5,
+      "lon": 86.3,
+      "name": "Tropical Cyclone Bertrand",
+      "count": 1,
+      "html": "<a href='https://www.metoc.navy.mil/jtwc/products/sh0527.tcw' target='_blank'>Tropical Cyclone Bertrand</a>",
+      "summary": [
+        "Type: Severe Storms",
+        "Status: Still active",
+        "Peak winds: 75 kts (~86 mph)",
+        "Tracking for 2 days (since Dec 03, 2026)",
+        "Source: JTWC"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 103.91792428377967,
+      "lon": -4.57463321381619,
+      "name": "Flood in Indonesia",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104310' target='_blank'>Flood in Indonesia</a>",
+      "summary": [
+        "Type: Floods",
+        "Status: Ended Dec 08, 2026",
+        "Reported: Dec 06, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 35.86684778055556,
+      "lon": 34.44545171944444,
+      "name": "Flood in Lebanon",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104308' target='_blank'>Flood in Lebanon</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 30, 2026",
+        "Reported: Nov 28, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": -9.4523603,
+      "lon": 51.679420413604305,
+      "name": "Flood in Ireland",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104295' target='_blank'>Flood in Ireland</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 23, 2026",
+        "Reported: Nov 21, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 39.82368397313054,
+      "lon": -1.6909290563371357,
+      "name": "Flood in Kenya",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104288' target='_blank'>Flood in Kenya</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 14, 2026",
+        "Reported: Nov 12, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 29.4,
+      "lon": 141.5,
+      "name": "Super Typhoon In-fa",
+      "count": 1,
+      "html": "<a href='https://www.metoc.navy.mil/jtwc/products/wp3026.tcw' target='_blank'>Super Typhoon In-fa</a>",
+      "summary": [
+        "Type: Severe Storms",
+        "Status: Ended Nov 10, 2026",
+        "Peak winds: 60 kts (~69 mph)",
+        "Tracked for 12 days (since Oct 23, 2026)",
+        "Source: JTWC"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 42.936235,
+      "lon": -118.710841,
+      "name": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+      "count": 1,
+      "html": "<a href='https://irwin.doi.gov/observer/incidents/2026-ORBUD-002761' target='_blank'>Prescribed Fire Ruby Springs RX, Harney, Oregon</a>",
+      "summary": [
+        "Type: Wildfires",
+        "Status: Still active",
+        "Size: 747 acres",
+        "First reported: Dec 01, 2026",
+        "Source: IRWIN"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 17.2,
+      "lon": 84.7,
+      "name": "Tropical Cyclone Akvan",
+      "count": 1,
+      "html": "<a href='https://www.metoc.navy.mil/jtwc/products/io0526.tcw' target='_blank'>Tropical Cyclone Akvan</a>",
+      "summary": [
+        "Type: Severe Storms",
+        "Status: Ended Nov 24, 2026",
+        "Peak winds: 30 kts (~35 mph)",
+        "Tracked for 3 days (since Nov 16, 2026)",
+        "Source: JTWC"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": -117.29770918170732,
+      "lon": 32.43939176219512,
+      "name": "Flood in Mexico",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104313' target='_blank'>Flood in Mexico</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Dec 01, 2026",
+        "Reported: Nov 29, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 13.145440105,
+      "lon": 32.882644925,
+      "name": "Flood in Libya",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104307' target='_blank'>Flood in Libya</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 28, 2026",
+        "Reported: Nov 26, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 29.964378530263158,
+      "lon": 0.19126758444779982,
+      "name": "Flood in Uganda",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104299' target='_blank'>Flood in Uganda</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 23, 2026",
+        "Reported: Nov 21, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 44.0094145,
+      "lon": 36.1908252136043,
+      "name": "Flood in Iraq",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104272' target='_blank'>Flood in Iraq</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 08, 2026",
+        "Reported: Nov 06, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 31.2,
+      "lon": 127.4,
+      "name": "Super Typhoon Champi",
+      "count": 1,
+      "html": "<a href='https://www.metoc.navy.mil/jtwc/products/wp2926.tcw' target='_blank'>Super Typhoon Champi</a>",
+      "summary": [
+        "Type: Severe Storms",
+        "Status: Ended Oct 30, 2026",
+        "Peak winds: 35 kts (~40 mph)",
+        "Tracked for 10 days (since Oct 15, 2026)",
+        "Source: JTWC"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 29.156017,
+      "lon": -95.249783,
+      "name": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+      "count": 1,
+      "html": "<a href='https://irwin.doi.gov/observer/incidents/2026-TXBRR-000438' target='_blank'>Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas</a>",
+      "summary": [
+        "Type: Wildfires",
+        "Status: Still active",
+        "Size: 1,297 acres",
+        "First reported: Dec 01, 2026",
+        "Source: IRWIN"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 15.8,
+      "lon": 80.2,
+      "name": "Tropical Cyclone Murasu",
+      "count": 1,
+      "html": "<a href='https://www.metoc.navy.mil/jtwc/products/io0426.tcw' target='_blank'>Tropical Cyclone Murasu</a>",
+      "summary": [
+        "Type: Severe Storms",
+        "Status: Ended Nov 08, 2026",
+        "Peak winds: 65 kts (~75 mph)",
+        "Tracked for 2 days (since Nov 01, 2026)",
+        "Source: JTWC"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 122.98029030267857,
+      "lon": 14.129663602678573,
+      "name": "Flood in Philippines",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104312' target='_blank'>Flood in Philippines</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 30, 2026",
+        "Reported: Nov 28, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 13.575677505341487,
+      "lon": 45.52208430133848,
+      "name": "Flood in Slovenia",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104304' target='_blank'>Flood in Slovenia</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 26, 2026",
+        "Reported: Nov 24, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": -8.389892545261896,
+      "lon": 39.620959853738505,
+      "name": "Flood in Portugal",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104298' target='_blank'>Flood in Portugal</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 23, 2026",
+        "Reported: Nov 19, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 44.58843045862069,
+      "lon": 39.55459492369299,
+      "name": "Flood in Islamic Republic of Iran",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104247' target='_blank'>Flood in Islamic Republic of Iran</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Oct 24, 2026",
+        "Reported: Oct 22, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 33.877067,
+      "lon": -85.567703,
+      "name": "Wildfire Dugger, Cleburne, Alabama",
+      "count": 1,
+      "html": "<a href='https://irwin.doi.gov/observer/incidents/2026-ALALF-000537' target='_blank'>Wildfire Dugger, Cleburne, Alabama</a>",
+      "summary": [
+        "Type: Wildfires",
+        "Status: Still active",
+        "Size: 567 acres",
+        "Location note: 5 Miles SE from Piedmont, AL",
+        "First reported: Nov 25, 2026",
+        "Source: IRWIN"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 16.4,
+      "lon": 81.8,
+      "name": "Tropical Cyclone Arnab",
+      "count": 1,
+      "html": "<a href='https://www.metoc.navy.mil/jtwc/products/io0226.tcw' target='_blank'>Tropical Cyclone Arnab</a>",
+      "summary": [
+        "Type: Severe Storms",
+        "Status: Ended Nov 02, 2026",
+        "Peak winds: 55 kts (~63 mph)",
+        "Tracked for 2 days (since Oct 25, 2026)",
+        "Source: JTWC"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 108.39848019532954,
+      "lon": 13.793055678645564,
+      "name": "Flood in Vietnam",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104306' target='_blank'>Flood in Vietnam</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 29, 2026",
+        "Reported: Nov 26, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 23.41477493364317,
+      "lon": 48.365833490033566,
+      "name": "Flood in Ukraine",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104300' target='_blank'>Flood in Ukraine</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 21, 2026",
+        "Reported: Nov 19, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": -7.9004193630769235,
+      "lon": 42.346469027252745,
+      "name": "Flood in Spain",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104287' target='_blank'>Flood in Spain</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 16, 2026",
+        "Reported: Nov 14, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 34.478889,
+      "lon": -89.405333,
+      "name": "Wildfire Bagley, Lafayette, Mississippi",
+      "count": 1,
+      "html": "<a href='https://irwin.doi.gov/observer/incidents/2026-MSMNF-000751' target='_blank'>Wildfire Bagley, Lafayette, Mississippi</a>",
+      "summary": [
+        "Type: Wildfires",
+        "Status: Still active",
+        "Size: 563 acres",
+        "Location note: 11 Miles NE from Oxford, MS",
+        "First reported: Nov 24, 2026",
+        "Source: IRWIN"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 143.24859397403844,
+      "lon": -36.08305794807693,
+      "name": "Flood in Australia",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104309' target='_blank'>Flood in Australia</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 28, 2026",
+        "Reported: Nov 26, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 29.347816553674498,
+      "lon": 40.9731785126748,
+      "name": "Flood in T\u00fcrkiye",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104292' target='_blank'>Flood in T\u00fcrkiye</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 21, 2026",
+        "Reported: Nov 15, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": -11.3,
+      "lon": 50.5,
+      "name": "Tropical Cyclone 03S",
+      "count": 1,
+      "html": "<a href='https://www.metoc.navy.mil/jtwc/products/sh0327.tcw' target='_blank'>Tropical Cyclone 03S</a>",
+      "summary": [
+        "Type: Severe Storms",
+        "Status: Ended Nov 13, 2026",
+        "Peak winds: 25 kts (~29 mph)",
+        "Tracked for 1 day (since Nov 07, 2026)",
+        "Source: JTWC"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 42.8927838,
+      "lon": -88.5082286,
+      "name": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+      "count": 1,
+      "html": "<a href='https://irwin.doi.gov/observer/incidents/2026-WIWIS-RX3541' target='_blank'>Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin</a>",
+      "summary": [
+        "Type: Wildfires",
+        "Status: Still active",
+        "Size: 1,126 acres",
+        "First reported: Nov 24, 2026",
+        "Source: IRWIN"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": -56.480976553143336,
+      "lon": -24.08417837939648,
+      "name": "Flood in Paraguay",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104311' target='_blank'>Flood in Paraguay</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 28, 2026",
+        "Reported: Nov 26, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 14.367109094646398,
+      "lon": 45.434153142894914,
+      "name": "Flood in Croatia",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104285' target='_blank'>Flood in Croatia</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Nov 13, 2026",
+        "Reported: Nov 11, 2026",
+        "Source: GDACS"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 46.0,
+      "lon": 2.0,
+      "name": "Diplomatic cooperation: Cardiff \u2194 Jordan",
+      "count": 10,
+      "html": "<a href='https://www.westerntelegraph.co.uk/news/26791646.lorry-driver-wins-100-000-joining-lottery-right-deadline/' target='_blank'>Diplomatic cooperation: Cardiff \u2194 Jordan</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Cardiff \u2194 Jordan",
+        "Location: France",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 31.5497,
+      "lon": 74.3436,
+      "name": "Pakistan PM invites Iran, U.S. to Islamabad for talks at ECO summit-Xinhua",
+      "count": 10,
+      "html": "<a href='https://english.news.cn/20261205/4f8736086593437d9fb71c3b7bd2c34d/c.html' target='_blank'>Pakistan PM invites Iran, U.S. to Islamabad for talks at ECO summit-Xinhua</a>",
+      "summary": [
+        "Type: Expressed intent to cooperate",
+        "Actors: Pakistan \u2194 Iran",
+        "Location: Lahore, Punjab, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 35.75,
+      "lon": 51.5148,
+      "name": "Is Iran Diplomacy as Dead as It Looks? - The American Conservative",
+      "count": 10,
+      "html": "<a href='https://www.theamericanconservative.com/is-iran-diplomacy-as-dead-as-it-looks/' target='_blank'>Is Iran Diplomacy as Dead as It Looks? - The American Conservative</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Economic Cooperation Organization (international org) \u2194 Iran (government)",
+        "Location: Tehran, Tehran, Iran",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The Islamic Republic seems to be avoiding painting itself into a corner if negotiations restart."
+    },
+    {
+      "category": "political",
+      "lat": 23.0,
+      "lon": -102.0,
+      "name": "'Diwali's spiritual values permeating in many other regions': Ex-Mexican diplomat",
+      "count": 10,
+      "html": "<a href='https://www.prokerala.com/news/articles/a1844955.html' target='_blank'>'Diwali's spiritual values permeating in many other regions': Ex-Mexican diplomat</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Mexico (government) \u2194 New York",
+        "Location: Mexico",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Juan Ram\u00c3\u00b3n de la Fuente, Mexico&#039;s former secretary of foreign affairs, called Diwali one of India&#039;s most valuable &quot;export&quot; occasions and said a huge delegation of Indian trade leaders would travel..."
+    },
+    {
+      "category": "political",
+      "lat": 39.9289,
+      "lon": 116.388,
+      "name": "Diplomatic cooperation: Nvidia (multinational company) \u2194 Singapore",
+      "count": 9,
+      "html": "<a href='https://www.lancashiretelegraph.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/' target='_blank'>Diplomatic cooperation: Nvidia (multinational company) \u2194 Singapore</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Nvidia (multinational company) \u2194 Singapore",
+        "Location: Beijing, Beijing, China",
+        "Reported: Nov 28, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 14.0,
+      "lon": -14.0,
+      "name": "Diplomatic consultation: United Kingdom \u2194 Senegal",
+      "count": 6,
+      "html": "<a href='https://www.thenational.scot/politics/26791352.scottish-budget-must-prioritise-protecting-scotlands-nature/' target='_blank'>Diplomatic consultation: United Kingdom \u2194 Senegal</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: United Kingdom \u2194 Senegal",
+        "Location: Senegal",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 60.0,
+      "lon": 100.0,
+      "name": "Ukraine not invited to G20 summit in Miami",
+      "count": 5,
+      "html": "<a href='https://en.apa.az/europe/ukraine-not-invited-to-g20-summit-in-miami-540440' target='_blank'>Ukraine not invited to G20 summit in Miami</a>",
+      "summary": [
+        "Type: Expressed intent to cooperate",
+        "Actors: Voice Of America (government) \u2194 The Netherland",
+        "Location: Russia",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Ukraine has not been invited to the G20 summit scheduled to take place on December 14\u201315, 2026, in Miami, Florida, the Ukrainian Embassy in Washington told Voice of America, APA reports"
+    },
+    {
+      "category": "political",
+      "lat": -2.0,
+      "lon": -77.5,
+      "name": "Cuba's Global Isolation Deepens: Losses at the UN, Diplomatic Withdrawals, and Fading Support in Spain",
+      "count": 4,
+      "html": "<a href='https://www.cubaheadlines.com/articles/347354' target='_blank'>Cuba's Global Isolation Deepens: Losses at the UN, Diplomatic Withdrawals, and Fading Support in Spain</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Cuba \u2194 Ecuador",
+        "Location: Ecuador",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The recent electoral defeat of Spain's socialist leader Pedro S\u00e1nchez on November 29 contributes to the growing international isolation of Cuba's regi..."
+    },
+    {
+      "category": "political",
+      "lat": 49.0,
+      "lon": 32.0,
+      "name": "Economic cooperation: Russia \u2194 Ukraine",
+      "count": 10,
+      "html": "<a href='https://www.thereporterethiopia.com/53874/' target='_blank'>Economic cooperation: Russia \u2194 Ukraine</a>",
+      "summary": [
+        "Type: Economic cooperation",
+        "Actors: Russia \u2194 Ukraine",
+        "Location: Ukraine",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 15.0,
+      "lon": 100.0,
+      "name": "UNCLOS Conciliation Commission to Visit Cambodia and Thailand from Dec. 7 to 11 | AKP",
+      "count": 10,
+      "html": "<a href='https://www.akp.gov.kh/post/detail/388795' target='_blank'>UNCLOS Conciliation Commission to Visit Cambodia and Thailand from Dec. 7 to 11 | AKP</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Cambodia \u2194 The Hague",
+        "Location: Thailand",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The Conciliation Commission established under the United Nations Convention on the Law of the Sea (UNCLOS) in the maritime dispute between Cambodia and Thailand will conduct site visits in both countries from Dec. 7 to..."
+    },
+    {
+      "category": "political",
+      "lat": 32.0,
+      "lon": 53.0,
+      "name": "Pakistan PM offers to host Iran, US talks in Islamabad, World News - AsiaOne",
+      "count": 10,
+      "html": "<a href='https://www.asiaone.com/world/pakistan-pm-offers-host-iran-us-talks-islamabad' target='_blank'>Pakistan PM offers to host Iran, US talks in Islamabad, World News - AsiaOne</a>",
+      "summary": [
+        "Type: Diplomatic visit",
+        "Actors: Iran \u2194 Pakistan",
+        "Location: Iran",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Pakistan Prime Minister Shehbaz Sharif on Friday offered to mediate between Iran and the United States and invited both countries to hold talks in Islamabad to help ease tensions.Sharif said Pakistan remained committed..."
+    },
+    {
+      "category": "political",
+      "lat": 39.828175,
+      "lon": -98.5795,
+      "name": "US Ambassador Sergio Gor Highlights Search for Missing WWII Soldiers During Kaziranga Visit",
+      "count": 10,
+      "html": "<a href='https://www.heraldgoa.in/globe-nation/us-ambassador-sergio-gor-highlights-search-for-missing-wwii-soldiers-during-kaziranga-visit/497981/' target='_blank'>US Ambassador Sergio Gor Highlights Search for Missing WWII Soldiers During Kaziranga Visit</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Assam \u2194 US Ambassador (government)",
+        "Location: United States",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Decades after the end of the Second World War, the United States continues its efforts to locate and identify military personnel who went missing in action."
+    },
+    {
+      "category": "political",
+      "lat": 46.0,
+      "lon": 105.0,
+      "name": "Renowned Mongolian Diplomat Gombojavyn Zandanshatar Dedicates Diwali Stamp \u2013 The Power of One Award to Altantuya Shaariibuu's Memory and Renewed Fight for Justice \u2013 Thailand Business News",
+      "count": 8,
+      "html": "<a href='https://www.thailand-business-news.com/pr-news/renowned-mongolian-diplomat-gombojavyn-zandanshatar-dedicates-diwali-stamp-the-power-of-one-award-to-altantuya-shaariibuus-memory-and-renewed-fight-for-justice-2' target='_blank'>Renowned Mongolian Diplomat Gombojavyn Zandanshatar Dedicates Diwali Stamp \u2013 The Power of One Award to Altantuya Shaariibuu's Memory and Renewed Fight for Justice \u2013 Thailand Business News</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Mongolia (government) \u2194 United States",
+        "Location: Mongolia",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "NEW YORK , Dec. 5, 2026 /PRNewswire/ --\u00a0Internationally-renowned Mongolian diplomat\u00a0Gombojavyn Zandanshatar was honoured at the 2026 Diwali Stamp \u2013 Th"
+    },
+    {
+      "category": "political",
+      "lat": 8.0,
+      "lon": -2.0,
+      "name": "Namibia's Ghana envoy accredited to Burkina Faso - The Namibian",
+      "count": 4,
+      "html": "<a href='https://www.namibian.com.na/namibias-ghana-envoy-accredited-to-burkina-faso/' target='_blank'>Namibia's Ghana envoy accredited to Burkina Faso - The Namibian</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Ghana \u2194 Burkina Faso (government)",
+        "Location: Ghana",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Namibia's high commissioner to Ghana, Ndiyakupi Nghituwamata, has been accredited as the country's ambassador to Burkina Faso."
+    },
+    {
+      "category": "political",
+      "lat": 60.0,
+      "lon": 100.0,
+      "name": "Signed formal agreement: Azerbaijan \u2194 Russia (government)",
+      "count": 5,
+      "html": "<a href='https://news.az/news/a-century-of-tragedy-for-the-azerbaijani-people-a-chronology-of-deportations' target='_blank'>Signed formal agreement: Azerbaijan \u2194 Russia (government)</a>",
+      "summary": [
+        "Type: Signed formal agreement",
+        "Actors: Azerbaijan \u2194 Russia (government)",
+        "Location: Russia",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 50.4333,
+      "lon": 30.5167,
+      "name": "Ukraine Not Invited to G20 Summit in Miami \u2013 VOA",
+      "count": 10,
+      "html": "<a href='https://www.kyivpost.com/post/92127' target='_blank'>Ukraine Not Invited to G20 Summit in Miami \u2013 VOA</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Russia \u2194 Atlanta",
+        "Location: Kyiv, Kyyiv, Misto, Ukraine",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The Ukrainian Embassy in Washington has confirmed to Voice of America that Ukraine was not invited as a guest to the Dec. 14-15 G20 summit in Miami."
+    },
+    {
+      "category": "political",
+      "lat": 34.5167,
+      "lon": 69.1833,
+      "name": "Taliban flags growing drug cultivation, Daesh presence across Durand Line",
+      "count": 8,
+      "html": "<a href='https://ianslive.in/taliban-flags-growing-drug-cultivation-daesh-presence-across-durand-line--20261205164749' target='_blank'>Taliban flags growing drug cultivation, Daesh presence across Durand Line</a>",
+      "summary": [
+        "Type: Diplomatic visit",
+        "Actors: Kabul \u2194 Pakistan",
+        "Location: Kabul, Kabol, Afghanistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Kabul, Dec 5 (IANS) Calling it as a serious threat to the entire region, Afghan Foreign Minister Amir Khan Muttaqi has stated that narcotics are being cultivated on hundreds of thousands of hectares of land in Pakistan..."
+    },
+    {
+      "category": "political",
+      "lat": 30.05,
+      "lon": 31.25,
+      "name": "Diplomatic consultation: Saudi Arabia \u2194 Doha",
+      "count": 8,
+      "html": "<a href='https://www.arabnews.com/saudi-arabia/saudi-arabia-iran-fms-discuss-diplomatic-efforts-to-resolve-regional-tensions-at-doha-forum-3015339' target='_blank'>Diplomatic consultation: Saudi Arabia \u2194 Doha</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Saudi Arabia \u2194 Doha",
+        "Location: Cairo, Al Qahirah, Egypt",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 25.0833,
+      "lon": -77.35,
+      "name": "Provided aid: Florida \u2194 Bahama",
+      "count": 6,
+      "html": "<a href='https://znsbahamas.com/the-bahamas-named-one-of-traveling-with-aaas-best-places-to-go-in-2027/' target='_blank'>Provided aid: Florida \u2194 Bahama</a>",
+      "summary": [
+        "Type: Provided aid",
+        "Actors: Florida \u2194 Bahama",
+        "Location: Nassau, New Providence, Bahamas, The",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 1.366667,
+      "lon": 103.8,
+      "name": "PM Wong and PM Anwar tour Ipoh\u2019s old town | The Straits Times",
+      "count": 5,
+      "html": "<a href='https://www.straitstimes.com/singapore/politics/pomelo-drink-tour-of-ipoh-old-town-pm-wong-malaysia-pm-anwars-friendship-on-display-at-retreat' target='_blank'>PM Wong and PM Anwar tour Ipoh\u2019s old town | The Straits Times</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Malaysia \u2194 Lawrence (government)",
+        "Location: Singapore",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "PM Wong and Anwar Ibrahim showcase friendship at Ipoh retreat, with talks on bilateral ties and a tour of Old Town. Read more at straitstimes.com."
+    },
+    {
+      "category": "political",
+      "lat": -25.7069,
+      "lon": 28.2294,
+      "name": "Tinubu to attend G20 summit in US - Presidency - Blueprint Newspapers Limited",
+      "count": 4,
+      "html": "<a href='https://blueprint.ng/tinubu-to-attend-g20-summit-in-us-presidency/' target='_blank'>Tinubu to attend G20 summit in US - Presidency - Blueprint Newspapers Limited</a>",
+      "summary": [
+        "Type: Diplomatic visit",
+        "Actors: Africa \u2194 Nigeria",
+        "Location: Pretoria, Gauteng, South Africa",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "United States President Donald Trump has invited President Bola Ahmed Tinubu to the 2026 Group of 20 (G20) Leaders' Summit scheduled to take place in Miami,"
+    },
+    {
+      "category": "political",
+      "lat": 60.0,
+      "lon": 100.0,
+      "name": "Putin set to skip Trump-hosted G20 Summit in Florida - Worldnews.com",
+      "count": 4,
+      "html": "<a href='https://article.wn.com/view/2026/12/05/Putin_set_to_skip_Trumphosted_G20_Summit_in_Florida_0/' target='_blank'>Putin set to skip Trump-hosted G20 Summit in Florida - Worldnews.com</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Russia \u2194 Florida",
+        "Location: Russia",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "US President Donald Trump said Friday that"
+    },
+    {
+      "category": "political",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "name": "Ukraine, US, EU and NATO declare readiness for peace talks with Russia",
+      "count": 10,
+      "html": "<a href='https://en.apa.az/america/ukraine-us-eu-and-nato-declare-readiness-for-peace-talks-with-russia-540397' target='_blank'>Ukraine, US, EU and NATO declare readiness for peace talks with Russia</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Nato (international org) \u2194 Russia",
+        "Location: Moscow, Moskva, Russia",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Ukraine, the US, the European Union (EU), NATO and five European countries have declared their readiness to begin peace negotiations with Russia, APA reports"
+    },
+    {
+      "category": "political",
+      "lat": 33.7,
+      "lon": 73.1667,
+      "name": "Pakistan and Belarus agree to strengthen bilateral cooperation - Daily Times",
+      "count": 8,
+      "html": "<a href='https://dailytimes.com.pk/1591662/pakistan-and-belarus-agree-to-strengthen-bilateral-cooperation/' target='_blank'>Pakistan and Belarus agree to strengthen bilateral cooperation - Daily Times</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Belarus \u2194 Pakistan",
+        "Location: Islamabad, Islamabad, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Deputy Prime Minister Ishaq Dar and Belarusian Foreign Minister Maxim Ryzhenkov hold a telephone conversation to strengthen bilateral cooperation and promote high-level exchanges."
+    },
+    {
+      "category": "political",
+      "lat": 24.6408,
+      "lon": 46.7728,
+      "name": "Diplomatic visit: Abu Dhabi \u2194 Saudi Arabia",
+      "count": 8,
+      "html": "<a href='https://www.thereporterethiopia.com/53885/' target='_blank'>Diplomatic visit: Abu Dhabi \u2194 Saudi Arabia</a>",
+      "summary": [
+        "Type: Diplomatic visit",
+        "Actors: Abu Dhabi \u2194 Saudi Arabia",
+        "Location: Riyadh, Ar Riya?, Saudi Arabia",
+        "Reported: Nov 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 40.7834,
+      "lon": -73.9662,
+      "name": "Diplomatic cooperation: United States \u2194 Israel",
+      "count": 4,
+      "html": "<a href='https://www.inquisitr.com/luigi-mangione-seeks-25-year-sentence-cap/' target='_blank'>Diplomatic cooperation: United States \u2194 Israel</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: United States \u2194 Israel",
+        "Location: Manhattan, New York, United States",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 41.9031,
+      "lon": 129.408,
+      "name": "Iranians in North Korea?",
+      "count": 4,
+      "html": "<a href='https://www.armscontrolwonk.com/archive/205935/iranians-in-north-korea/' target='_blank'>Iranians in North Korea?</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Mahmoud Ahmadinejad (government) \u2194 North Korea",
+        "Location: Hamgyong, Hamgyong-bukto, North Korea",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Kyodo news -- citing the inevitable single \"Western diplomatic source\" -- has an interesting report that Iran has agreed to permantly station four missile\u2026"
+    },
+    {
+      "category": "political",
+      "lat": 49.0,
+      "lon": 32.0,
+      "name": "EU, UK and NATO urge Russia to begin Ukraine peace talks without delay",
+      "count": 8,
+      "html": "<a href='https://sana.sy/en/politics/2364657/' target='_blank'>EU, UK and NATO urge Russia to begin Ukraine peace talks without delay</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: United Kingdom \u2194 Nato (international org)",
+        "Location: Ukraine",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Brussels, Dec. 5 (SANA) The European Union, the United Kingdom and NATO have called on Russia to agree on a date for peace negotiations and engage seriously"
+    },
+    {
+      "category": "political",
+      "lat": 34.796,
+      "lon": 72.1502,
+      "name": "Pakistan-Russia strategic ties - Pakistan Observer",
+      "count": 6,
+      "html": "<a href='https://pakobserver.net/pakistan-russia-strategic-ties/' target='_blank'>Pakistan-Russia strategic ties - Pakistan Observer</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Russia \u2194 Uzbekistan",
+        "Location: Kashmir, North-West Frontier, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "PAKISTAN-Russia relations have been shaped by the Cold War, regional alignments and changing strategic interests. Diplomatic relations were"
+    },
+    {
+      "category": "political",
+      "lat": 32.0,
+      "lon": 53.0,
+      "name": "Israeli opposition leader Eisenkot still working on forming government | El Dorado News",
+      "count": 8,
+      "html": "<a href='https://www.eldoradonews.com/news/2026/dec/04/israeli-opposition-leader-eisenkot-still-working/' target='_blank'>Israeli opposition leader Eisenkot still working on forming government | El Dorado News</a>",
+      "summary": [
+        "Type: Diplomatic visit",
+        "Actors: Economic Cooperation Organization (international org) \u2194 Iran",
+        "Location: Iran",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Israeli opposition leader Gadi Eisenkot said Friday that he's still working to form a new government that would sideline Prime Minister Benjamin Netanyahu."
+    },
+    {
+      "category": "political",
+      "lat": 34.9513,
+      "lon": -92.3809,
+      "name": "Brazil\u2019s Lula breaks with Mercosur rules | The Arkansas Democrat-Gazette - Arkansas' Best News Source",
+      "count": 4,
+      "html": "<a href='https://www.arkansasonline.com/news/2026/dec/05/brazils-lula-breaks-with-mercosur-rules/' target='_blank'>Brazil\u2019s Lula breaks with Mercosur rules | The Arkansas Democrat-Gazette - Arkansas' Best News Source</a>",
+      "summary": [
+        "Type: Economic cooperation",
+        "Actors: United States \u2194 Europe",
+        "Location: Arkansas, United States",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "BUENOS AIRES, Argentina -- Brazilian President Luiz In\u00e1cio Lula da Silva announced Friday that Brazil would break with the Mercosur trade bloc's rule of jointly negotiating trade deals, accusing Argentina and Uruguay of..."
+    },
+    {
+      "category": "political",
+      "lat": 35.0,
+      "lon": 105.0,
+      "name": "Diplomatic visit: China \u2194 Myanmar",
+      "count": 4,
+      "html": "<a href='https://keyt.com/news/national-world/cnn-world/2026/12/04/her-biggest-fear-was-a-genocidal-army-now-its-ice-too/' target='_blank'>Diplomatic visit: China \u2194 Myanmar</a>",
+      "summary": [
+        "Type: Diplomatic visit",
+        "Actors: China \u2194 Myanmar",
+        "Location: China",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 40.0,
+      "lon": -4.0,
+      "name": "Signed formal agreement: Brasil \u2194 Spain",
+      "count": 8,
+      "html": "<a href='https://latinfinance.com/daily-brief/2026/12/04/banks-in-brazil-boost-funding/' target='_blank'>Signed formal agreement: Brasil \u2194 Spain</a>",
+      "summary": [
+        "Type: Signed formal agreement",
+        "Actors: Brasil \u2194 Spain",
+        "Location: Spain",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 28.4785,
+      "lon": 65.6436,
+      "name": "Australian hostages taken in Pakistan mine attack | St George & Sutherland Shire Leader | St George, NSW",
+      "count": 40,
+      "html": "<a href='https://www.theleader.com.au/story/9403756/australian-hostages-taken-in-pakistan-mine-attack/' target='_blank'>Australian hostages taken in Pakistan mine attack | St George & Sutherland Shire Leader | St George, NSW</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: Pakistan",
+        "Location: Balochistan, Balochistan, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Australian authorities are urgently working to establish the circumstances surrounding the kidnapping of two Australians by separatist militants..."
+    },
+    {
+      "category": "conflict",
+      "lat": 28.4785,
+      "lon": 65.6436,
+      "name": "Pakistan hostage crisis: Two Australians held hostage by militants at Barrick Mining project in Pakistan",
+      "count": 32,
+      "html": "<a href='https://www.brisbanetimes.com.au/politics/federal/two-australians-taken-hostage-as-pakistani-mine-attacked-by-separatists-20261205-p61k2n.html' target='_blank'>Pakistan hostage crisis: Two Australians held hostage by militants at Barrick Mining project in Pakistan</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: Not identified in wire report",
+        "Location: Balochistan, Balochistan, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "One of the hostages, who said he was Australian, appeared in a video following the raid, and appealed to the international community for \u201csafe passage\u201d."
+    },
+    {
+      "category": "conflict",
+      "lat": 49.0,
+      "lon": 32.0,
+      "name": "Armed clash in Ukraine",
+      "count": 20,
+      "html": "<a href='https://www.express.co.uk/news/world/2271815/putin-humiliated-kremlin-tries-cover-up' target='_blank'>Armed clash in Ukraine</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Not identified in wire report",
+        "Location: Ukraine",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 39.9289,
+      "lon": 116.388,
+      "name": "Armed clash: China (legislature) vs China",
+      "count": 18,
+      "html": "<a href='https://www.lancashiretelegraph.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/' target='_blank'>Armed clash: China (legislature) vs China</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: China (legislature) vs China",
+        "Location: Beijing, Beijing, China",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 26.4681,
+      "lon": 65.785,
+      "name": "Australians among hostages in attack on Pakistan mine | Daily Liberal | Dubbo, NSW",
+      "count": 16,
+      "html": "<a href='https://www.dailyliberal.com.au/story/9403666/australians-among-hostages-in-attack-on-pakistan-mine/' target='_blank'>Australians among hostages in attack on Pakistan mine | Daily Liberal | Dubbo, NSW</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: Civilian (civilian group) vs Militant (unaligned armed forces)",
+        "Location: Chagai, Balochistan, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Gunmen have attacked a mining camp in Balochistan, killing four civilians and a security force member, while hostages..."
+    },
+    {
+      "category": "conflict",
+      "lat": 28.4785,
+      "lon": 65.6436,
+      "name": "Insurgents in Pakistan attack vast mining project, taking hostages, authorities say | Hawaii Tribune-Herald",
+      "count": 11,
+      "html": "<a href='https://www.hawaiitribune-herald.com/2026/12/05/nation-world-news/insurgents-in-pakistan-attack-vast-mining-project-taking-hostages-authorities-say/' target='_blank'>Insurgents in Pakistan attack vast mining project, taking hostages, authorities say | Hawaii Tribune-Herald</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Militant (unaligned armed forces) vs Pakistan",
+        "Location: Balochistan, Balochistan, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Insurgents in Pakistan attack vast mining project, taking hostages, authorities say - Nation and World News | Hawaii Tribune-Herald"
+    },
+    {
+      "category": "conflict",
+      "lat": 30.0,
+      "lon": 70.0,
+      "name": "Militants attack Canadian-run mine in Pakistan, killing 5 people | Cedar News",
+      "count": 10,
+      "html": "<a href='https://cedarnews.net/newstasks/1240220/militants-attack-canadian-run-mine-pakistan-killing/' target='_blank'>Militants attack Canadian-run mine in Pakistan, killing 5 people | Cedar News</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Militant (unaligned armed forces)",
+        "Location: Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Militants attack Canadian-run: The development was reported about 6 minutes ago. The verified report states: At least three of the attackers have been."
+    },
+    {
+      "category": "conflict",
+      "lat": 23.7231,
+      "lon": 90.4086,
+      "name": "Bangladesh rebels demand terms for release of 3 hostages - OrissaPOST",
+      "count": 10,
+      "html": "<a href='https://www.orissapost.com/bangladesh-rebels-demand-terms-for-release-of-3-hostages/' target='_blank'>Bangladesh rebels demand terms for release of 3 hostages - OrissaPOST</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Bangladesh (military)",
+        "Location: Dhaka, Dhaka, Bangladesh",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Dhaka: Ethnic separatists in Bangladesh\u2019s southeastern hills set three conditions Saturday for releasing a border guard and two civilians they abducted in an ambush that killed four security personnel, including an Army..."
+    },
+    {
+      "category": "conflict",
+      "lat": 50.4333,
+      "lon": 30.5167,
+      "name": "Assault: National Police (police)",
+      "count": 10,
+      "html": "<a href='https://news.az/news/ukraine-and-poland-arrest-42-over-suspected-russian-sabotage' target='_blank'>Assault: National Police (police)</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: National Police (police)",
+        "Location: Kyiv, Kyyiv, Misto, Ukraine",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 28.9764,
+      "lon": 62.4345,
+      "name": "Eight killed and dozens taken hostage in attack on Pakistani mining project | The National",
+      "count": 10,
+      "html": "<a href='https://www.thenationalnews.com/news/mena/2026/12/05/eight-killed-and-dozens-taken-hostage-in-attack-on-pakistani-mining-project/' target='_blank'>Eight killed and dozens taken hostage in attack on Pakistani mining project | The National</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Pakistan vs South Asia",
+        "Location: Reko Diq, Balochistan, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Militants linked to separatist group launched assault on site operated by Canadian company"
+    },
+    {
+      "category": "conflict",
+      "lat": 32.9049,
+      "lon": 35.8072,
+      "name": "IDF suspects Central Asia terrorists were behind Syria infiltration | The Jerusalem Post",
+      "count": 10,
+      "html": "<a href='https://www.jpost.com/israel-news/defense-news/article-917174' target='_blank'>IDF suspects Central Asia terrorists were behind Syria infiltration | The Jerusalem Post</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Terrorist (unaligned armed forces)",
+        "Location: Golan Heights, Syria (general), Syria",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The IDF is investigating the identities of six terrorists believed to have been killed in southern Syria, with reports suggesting links to Uzbekistan and Tajikistan."
+    },
+    {
+      "category": "conflict",
+      "lat": -3.1669,
+      "lon": 29.2676,
+      "name": "Rebel violence continues in eastern Congo | The Arkansas Democrat-Gazette - Arkansas' Best News Source",
+      "count": 10,
+      "html": "<a href='https://www.arkansasonline.com/news/2026/dec/05/rebel-violence-continues-in-eastern-congo/' target='_blank'>Rebel violence continues in eastern Congo | The Arkansas Democrat-Gazette - Arkansas' Best News Source</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Burundi",
+        "Location: Gatumba, Bubanza, Burundi",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The fighting is raging on in eastern Congo a year after U.S. President Donald Trump said he had ended the conflict."
+    },
+    {
+      "category": "conflict",
+      "lat": 28.4785,
+      "lon": 65.6436,
+      "name": "Gunmen attack copper and gold mine in Pakistan, take foreign nationals hostage",
+      "count": 10,
+      "html": "<a href='https://en.apa.az/asia/gunmen-attack-copper-and-gold-mine-in-pakistan-take-foreign-nationals-hostage-540422' target='_blank'>Gunmen attack copper and gold mine in Pakistan, take foreign nationals hostage</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: Military Official (military) vs Gunmen (unaligned armed forces)",
+        "Location: Balochistan, Balochistan, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Gunmen attacked a camp at the Reko Diq copper and gold mining project operated by Canada&#39;s Barrick Mining in Pakistan&#39;s Balochistan province, taking several people hostage, including foreign nationals, Reuters..."
+    },
+    {
+      "category": "conflict",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "name": "Armed clash: Nato (international org)",
+      "count": 10,
+      "html": "<a href='https://www.mirror.co.uk/news/politics/russia-poland-missiles-streeting-nato-37947552' target='_blank'>Armed clash: Nato (international org)</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Nato (international org)",
+        "Location: Moscow, Moskva, Russia",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 10.1806,
+      "lon": -68.0039,
+      "name": "Armed clash: Wales",
+      "count": 10,
+      "html": "<a href='https://www.manchestereveningnews.co.uk/news/uk-news/britannia-hotels-pleads-guilty-after-35014183' target='_blank'>Armed clash: Wales</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Wales",
+        "Location: Valencia, Carabobo, Venezuela",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 54.9667,
+      "lon": 75.1333,
+      "name": "Russian Drone Strike on Zaporizhzhia Square Injures 5, Including 2 Young Children",
+      "count": 8,
+      "html": "<a href='https://www.kyivpost.com/post/92156' target='_blank'>Russian Drone Strike on Zaporizhzhia Square Injures 5, Including 2 Young Children</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: National Police (police) vs Residents (civilian group)",
+        "Location: Molniya, Omskaya Oblast', Russia",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Russian Molniya drones struck Zaporizhzhia\u2019s Artists Square at midday on Dec. 5 near a newly installed New Year\u2019s tree, injuring five people."
+    },
+    {
+      "category": "conflict",
+      "lat": 31.4167,
+      "lon": 34.3333,
+      "name": "Armed clash: Jordan vs The US",
+      "count": 10,
+      "html": "<a href='https://www.arabnews.com/middle-east/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on-3015321' target='_blank'>Armed clash: Jordan vs The US</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Jordan vs The US",
+        "Location: Gaza, Israel (general), Israel",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 6.45306,
+      "lon": 3.39583,
+      "name": "Akin Oyebode: From Banking o Frontline of Public Finance \u2013 THISDAYLIVE",
+      "count": 10,
+      "html": "<a href='https://www.thisdaylive.com/2026/12/05/akin-oyebode-from-banking-o-frontline-of-public-finance/' target='_blank'>Akin Oyebode: From Banking o Frontline of Public Finance \u2013 THISDAYLIVE</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Not identified in wire report",
+        "Location: Lagos, Lagos, Nigeria",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 23.7231,
+      "lon": 90.4086,
+      "name": "Deadly hill ambush puts KNF back in spotlight as security force death toll rises",
+      "count": 10,
+      "html": "<a href='https://bdnews24.com/bangladesh/nkq7i44s2h' target='_blank'>Deadly hill ambush puts KNF back in spotlight as security force death toll rises</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: Bandarban",
+        "Location: Dhaka, Dhaka, Bangladesh",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "name": "Armed clash: Village (civilian group)",
+      "count": 10,
+      "html": "<a href='https://keyt.com/news/national-world/cnn-world/2026/12/04/as-a-bleak-winter-beckons-ingenuity-and-technology-give-ukraine-a-rare-win-on-the-battlefield/' target='_blank'>Armed clash: Village (civilian group)</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Village (civilian group)",
+        "Location: Moscow, Moskva, Russia",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 8.0,
+      "lon": -66.0,
+      "name": "Peru\u2019s Fujimori government intensifies anti-immigrant raids as part of US-backed militarization offensive - World Socialist Web Site",
+      "count": 8,
+      "html": "<a href='https://www.wsws.org/en/articles/2026/12/05/xtyy-d05.html' target='_blank'>Peru\u2019s Fujimori government intensifies anti-immigrant raids as part of US-backed militarization offensive - World Socialist Web Site</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Peru vs Immigrant (civilian group)",
+        "Location: Venezuela",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The raids are testing, on the most defenseless layer of the working class, the military-police powers Fujimori is building up with Washington\u2019s backing."
+    },
+    {
+      "category": "conflict",
+      "lat": 25.8847,
+      "lon": 59.5333,
+      "name": "Iranian missile downs US F-16 fighter jet near Strait of Hormuz, pilot rescued safely",
+      "count": 10,
+      "html": "<a href='https://www.bankingnews.gr/diethni/articles/915106/iranian-missile-downs-us-f-16-fighter-jet-near-strait-of-hormuz-pilot-rescued-safely' target='_blank'>Iranian missile downs US F-16 fighter jet near Strait of Hormuz, pilot rescued safely</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Military (military)",
+        "Location: Hengam, Sistan va Baluchestan, Iran",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 20.0,
+      "lon": 77.0,
+      "name": "Punjab CTD arrests 22 suspected terrorists in intelligence-based operations - Daily Times",
+      "count": 10,
+      "html": "<a href='https://dailytimes.com.pk/1591708/punjab-ctd-arrests-22-suspected-terrorists-in-intelligence-based-operations/' target='_blank'>Punjab CTD arrests 22 suspected terrorists in intelligence-based operations - Daily Times</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Intelligence",
+        "Location: India",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The Punjab Counter Terrorism Department (CTD) arrests 22 suspected terrorists, including an alleged RAW operative, and seizes explosives during intelligence-based operations across the province."
+    },
+    {
+      "category": "conflict",
+      "lat": 50.4333,
+      "lon": 30.5167,
+      "name": "Russian drone strike hits Christmas gathering in Ukraine's Zaporizhzhia, injures five including two children",
+      "count": 5,
+      "html": "<a href='https://aninews.in/news/world/europe/russian-drone-strike-hits-christmas-gathering-in-ukraines-zaporizhzhia-injures-five-including-two-children20261205184025/' target='_blank'>Russian drone strike hits Christmas gathering in Ukraine's Zaporizhzhia, injures five including two children</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: Ukraine",
+        "Location: Kyiv, Kyyiv, Misto, Ukraine",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "A Russian drone strike targeted the Maidan of Artists in Ukraine's Zaporizhzhia, injuring five people, including two children, a two-year-old girl and her infant brother, Ukrainian President Volodymyr Zelenskyy said on..."
+    },
+    {
+      "category": "conflict",
+      "lat": 28.9764,
+      "lon": 62.4345,
+      "name": "President Zardari condemns terrorist attack on Reko Diq project camp in Balochistan - Pakistan Times",
+      "count": 10,
+      "html": "<a href='https://www.pakistantimes.com/president-zardari-condemns-terrorist-attack-on-reko-diq-project-camp-in-balochistan-17279/' target='_blank'>President Zardari condemns terrorist attack on Reko Diq project camp in Balochistan - Pakistan Times</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: Foreign National vs Government (government)",
+        "Location: Reko Diq, Balochistan, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "President Asif Ali Zardari on Saturday strongly condemned the terrorist attack on the Reko Diq mining project camp in Balochistan\u2019s Chagai district,"
+    },
+    {
+      "category": "conflict",
+      "lat": 28.7189,
+      "lon": 68.414,
+      "name": "Terrorists attack Reko Diq camp, take foreign nationals, citizens hostage, CM Bugti says",
+      "count": 10,
+      "html": "<a href='https://tribune.com.pk/story/2644027/terrorists-attack-reko-diq-camp-in-chagai-take-foreign-nationals-citizens-hostage-cm-bugti' target='_blank'>Terrorists attack Reko Diq camp, take foreign nationals, citizens hostage, CM Bugti says</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Armed Men (unaligned armed forces)",
+        "Location: Bugti, Balochistan, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "PM Shehbaz condemns terrorist attack, prioritises hostages\u2019 safety"
+    },
+    {
+      "category": "conflict",
+      "lat": 28.9764,
+      "lon": 62.4345,
+      "name": "Armed clash: Civilian (civilian group)",
+      "count": 10,
+      "html": "<a href='https://www.indiablooms.com/world/pakistan-terror-attack-5-killed-foreign-nationals-taken-hostage-at-reko-diq-mining-camp/details' target='_blank'>Armed clash: Civilian (civilian group)</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Civilian (civilian group)",
+        "Location: Reko Diq, Balochistan, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 33.7,
+      "lon": 73.1667,
+      "name": "Militants seize 30 hostages, including Australians, in Pakistan mine attack | The Star",
+      "count": 10,
+      "html": "<a href='https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/militants-seize-30-hostages-including-australians-in-pakistan-mine-attack' target='_blank'>Militants seize 30 hostages, including Australians, in Pakistan mine attack | The Star</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Pakistan (military)",
+        "Location: Islamabad, Islamabad, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "QUETTA: Separatist militants attacked the major Reko Diq mining site in southwestern Pakistan, authorities said on Saturday, with Australia confirming two of its nationals were among around 30 hostages seized at the..."
+    },
+    {
+      "category": "conflict",
+      "lat": 32.0,
+      "lon": 53.0,
+      "name": "Armed clash: The US (military)",
+      "count": 10,
+      "html": "<a href='https://www.indiablooms.com/world/us-f-16-crashes-near-strait-of-hormuz-was-the-fighter-jet-shot-down-pilot-rescued-in-dramatic-operation/details' target='_blank'>Armed clash: The US (military)</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: The US (military)",
+        "Location: Iran",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 26.3833,
+      "lon": 91.9667,
+      "name": "4 security killed in separatist-led ambush in B\u2019desh",
+      "count": 10,
+      "html": "<a href='https://nagalandpost.com/4-security-killed-in-separatist-led-ambush-in-bdesh/' target='_blank'>4 security killed in separatist-led ambush in B\u2019desh</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Army (military)",
+        "Location: Rangamati, Assam, India",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "DHAKA, DEC 4 (PTI): A Bangladeshi Army soldier was killed while rescuers recovered the bodies of three missing paramilitary border guards after a nightlong search operation following a gunfight with ethnic separatist..."
+    },
+    {
+      "category": "conflict",
+      "lat": 28.9764,
+      "lon": 62.4345,
+      "name": "President, PM strongly condemn terrorist attack on Reko Diq project camp",
+      "count": 10,
+      "html": "<a href='https://www.radio.gov.pk/05-12-2026/president-pm-strongly-condemn-terrorist-attack-on-reko-diq-project-camp' target='_blank'>President, PM strongly condemn terrorist attack on Reko Diq project camp</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: Government (government) vs Security Force (police)",
+        "Location: Reko Diq, Balochistan, Pakistan",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 31.1,
+      "lon": 91.0,
+      "name": "Armed clash: China",
+      "count": 10,
+      "html": "<a href='https://www.indiablooms.com/world/china-expressway-horror-truck-fire-inside-tunnel-leaves-26-dead/details' target='_blank'>Armed clash: China</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: China",
+        "Location: Ningde, Xizang, China",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 21.0,
+      "lon": 57.0,
+      "name": "Friendly fire? Iran claims US F-16 shot down by another fighter jet - The Times of India",
+      "count": 10,
+      "html": "<a href='https://timesofindia.indiatimes.com/world/middle-east/friendly-fire-iran-claims-us-f-16-shot-down-by-another-fighter-jet/articleshow/136474222.cms' target='_blank'>Friendly fire? Iran claims US F-16 shot down by another fighter jet - The Times of India</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Iran vs Fighter Jet (military)",
+        "Location: Oman",
+        "Reported: Dec 05, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Iran's Khatam al-Anbiya Central Headquarters has claimed that a US F-16 fighter jet that crashed over the Strait of Hormuz on Friday was shot down by"
+    }
+  ]
+}
