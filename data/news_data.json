@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:13:29.135486+00:00",
+  "generated_at": "2026-12-29T14:18:15.225199+00:00",
   "feature_count": 99,
   "features": [
     {
@@ -500,78 +500,346 @@
     },
     {
       "category": "political",
-      "lat": 23.048,
-      "lon": 88.9077,
-      "name": "Bangladesh bars former Prime Minister Sheikh Hasina\u2019s return as deadly violence erupts | National/World News | news-gazette.com",
-      "count": 30,
-      "html": "<a href='https://www.news-gazette.com/news/nation-world/bangladesh-bars-former-prime-minister-sheikh-hasina-s-return-as-deadly-violence-erupts/article_e8fa99b5-6099-566e-bbc7-570a8ed8cc2c.html' target='_blank'>Bangladesh bars former Prime Minister Sheikh Hasina\u2019s return as deadly violence erupts | National/World News | news-gazette.com</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: Bangladesh (business/elite figure) \u2194 New Delhi",
-        "Location: Benapole, Khulna, Bangladesh",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Sheikh Hasina, the ousted former prime minister of Bangladesh, has attempted to return from exile in India but was blocked at the border. Her attempted return on Monday sparked violence,"
-    },
-    {
-      "category": "political",
-      "lat": 53.9,
-      "lon": 27.5667,
-      "name": "Lukashenko says Belarus ready to host peace talks on Ukraine crisis-Xinhua",
-      "count": 20,
-      "html": "<a href='https://english.news.cn/europe/20261228/2f94a6c33db24a88b1e906712bef53af/c.html' target='_blank'>Lukashenko says Belarus ready to host peace talks on Ukraine crisis-Xinhua</a>",
-      "summary": [
-        "Type: Expressed intent to cooperate",
-        "Actors: Belarus \u2194 Ukraine",
-        "Location: Minsk, Belarus (general), Belarus",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 35.75,
-      "lon": 51.5148,
-      "name": "US seeks direct talks with Iran; shipping attacks continue",
-      "count": 20,
-      "html": "<a href='https://tradearabia.com:443/News/491824/US-seeks-direct-talks-with-Iran-shipping-attacks-continue/MISC' target='_blank'>US seeks direct talks with Iran; shipping attacks continue</a>",
-      "summary": [
-        "Type: Economic cooperation",
-        "Actors: Iran \u2194 Reuters (media outlet)",
-        "Location: Tehran, Tehran, Iran",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "The United States has made a fresh attempt to break the diplomatic deadlock with Iran, with Vice-President JD Vance and Treasury Secretary Scott Bessent reportedly sending Tehran a confidential letter proposing direct..."
-    },
-    {
-      "category": "political",
-      "lat": -34.0,
-      "lon": -64.0,
-      "name": "Diplomatic cooperation: Argentina (government) \u2194 Falkland Islands",
-      "count": 16,
-      "html": "<a href='https://www.express.co.uk/news/world/2277498/uk-issued-chilling-cuba-warning-greenland-falklands' target='_blank'>Diplomatic cooperation: Argentina (government) \u2194 Falkland Islands</a>",
+      "lat": 51.2417,
+      "lon": -2.99528,
+      "name": "Diplomatic cooperation: United Kingdom (government) \u2194 Cuba",
+      "count": 50,
+      "html": "<a href='https://www.hampshirechronicle.co.uk/news/national/26850529.miliband-says-uk-government-cannot-support-trumps-strike-cuba/' target='_blank'>Diplomatic cooperation: United Kingdom (government) \u2194 Cuba</a>",
       "summary": [
         "Type: Diplomatic cooperation",
-        "Actors: Argentina (government) \u2194 Falkland Islands",
-        "Location: Argentina",
-        "Reported: Dec 28, 2026",
+        "Actors: United Kingdom (government) \u2194 Cuba",
+        "Location: Burnham, Somerset, United Kingdom",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ]
     },
     {
       "category": "political",
-      "lat": 0.691111,
-      "lon": 32.2356,
-      "name": "Diplomatic consultation: Agence France Press (media outlet) \u2194 Uganda",
+      "lat": 4.0,
+      "lon": -72.0,
+      "name": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack | WSIU",
+      "count": 30,
+      "html": "<a href='https://www.wsiu.org/politics-elections/2026-12-29/u-n-security-council-to-hold-emergency-meeting-on-trumps-cuba-attack' target='_blank'>U.N. Security Council to hold emergency meeting on Trump's Cuba attack | WSIU</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Brazil \u2194 Argentina",
+        "Location: Colombia",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill."
+    },
+    {
+      "category": "political",
+      "lat": 23.1319,
+      "lon": -82.3642,
+      "name": "Diplomatic cooperation: United Kingdom (government) \u2194 Cuba",
+      "count": 24,
+      "html": "<a href='https://www.countypress.co.uk/news/national/26850529.miliband-says-uk-government-cannot-support-trumps-strike-cuba/' target='_blank'>Diplomatic cooperation: United Kingdom (government) \u2194 Cuba</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: United Kingdom (government) \u2194 Cuba",
+        "Location: Havana, Ciudad de La Habana, Cuba",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 27.7167,
+      "lon": 85.3167,
+      "name": "Diplomatic visit: United Kingdom \u2194 Nepal",
+      "count": 24,
+      "html": "<a href='https://www.somersetlive.co.uk/news/uk-world-news/fly-thousands-miles-care-tendendo-11294981' target='_blank'>Diplomatic visit: United Kingdom \u2194 Nepal</a>",
+      "summary": [
+        "Type: Diplomatic visit",
+        "Actors: United Kingdom \u2194 Nepal",
+        "Location: Kathmandu, Bagmati, Nepal",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 25.0478,
+      "lon": 121.532,
+      "name": "China hails \u2018historic\u2019 year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
+      "count": 20,
+      "html": "<a href='https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874' target='_blank'>China hails \u2018historic\u2019 year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: China \u2194 Cuba",
+        "Location: Taipei, T'ai-pei, Taiwan",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "BEIJING \u2014 China\u2019s top diplomat on Tuesday hailed a \u201chistoric and landmark year\u201d in U.S.-China relations, as President Donald Trump\u2019s comments on Taiwan signal a possible shift in longtime U.S. policy on the..."
+    },
+    {
+      "category": "political",
+      "lat": 31.7667,
+      "lon": 35.2333,
+      "name": "Gadi Eisenkot prepares for first Abu Dhabi visit as Israel, UAE seek to deepen ties | The Jerusalem Post",
+      "count": 20,
+      "html": "<a href='https://www.jpost.com:443/israel-news/article-919668' target='_blank'>Gadi Eisenkot prepares for first Abu Dhabi visit as Israel, UAE seek to deepen ties | The Jerusalem Post</a>",
+      "summary": [
+        "Type: Diplomatic visit",
+        "Actors: Abu Dhabi \u2194 Israel",
+        "Location: Jerusalem, Israel (general), Israel",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "A series of high-level diplomatic engagements took place within the first days of Israel's new government, including the UAE ambassador meeting with the PM and the Knesset speaker."
+    },
+    {
+      "category": "political",
+      "lat": -30.0,
+      "lon": 26.0,
+      "name": "South Africa Condemns U.S. Military Strikes Against Cuba - allAfrica.com",
       "count": 10,
-      "html": "<a href='https://observer.ug/viewpoint/changing-fatigues-for-a-suit-is-not-a-transition-ugandas-succession-must-be-more-than-a-family-arrangement/' target='_blank'>Diplomatic consultation: Agence France Press (media outlet) \u2194 Uganda</a>",
+      "html": "<a href='https://allafrica.com/stories/202612290107.html' target='_blank'>South Africa Condemns U.S. Military Strikes Against Cuba - allAfrica.com</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Africa \u2194 Cuba",
+        "Location: South Africa",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The South African Government has condemned the United States' military strikes against Cuba, describing the action as an act of aggression and a violation of the United Nations Charter."
+    },
+    {
+      "category": "political",
+      "lat": -25.0,
+      "lon": 135.0,
+      "name": "Body found amid search for Hawthorn star Jarman Impey | ABC News Top Stories - ABC listen",
+      "count": 10,
+      "html": "<a href='https://www.abc.net.au/listen/programs/abc-news-top-stories/body-found-amid-search-for-hawthorn-star-jarman-impey/107542834' target='_blank'>Body found amid search for Hawthorn star Jarman Impey | ABC News Top Stories - ABC listen</a>",
+      "summary": [
+        "Type: Rejected cooperation",
+        "Actors: Penny Wong (government) \u2194 The US",
+        "Location: Australia",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Police have found a body amid their search for Hawthorn AFL player Jarman Impey. Foreign Minister Penny Wong has reiterated Australia's opposition to the US strikes on Cuba, calling for a diplomatic resolution to the..."
+    },
+    {
+      "category": "political",
+      "lat": 60.0,
+      "lon": 100.0,
+      "name": "UNSC to hold emergency meeting on US attack on Cuba today \u2013 Pajhwok Afghan News",
+      "count": 8,
+      "html": "<a href='https://pajhwok.com/2026/12/29/unsc-to-hold-emergency-meeting-on-us-attack-on-cuba-today/' target='_blank'>UNSC to hold emergency meeting on US attack on Cuba today \u2013 Pajhwok Afghan News</a>",
       "summary": [
         "Type: Diplomatic consultation",
-        "Actors: Agence France Press (media outlet) \u2194 Uganda",
-        "Location: Kapeeka, Nakaseke, Uganda",
-        "Reported: Dec 28, 2026",
+        "Actors: China \u2194 Russia",
+        "Location: Russia",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "KABUL (Pajhwok): The United Nations Security Council (UNSC) is scheduled to hold an emergency meeting today (Tuesday) to discuss the US military attack on Cu\u2026"
+    },
+    {
+      "category": "political",
+      "lat": 51.5,
+      "lon": -0.116667,
+      "name": "Diplomatic visit: United Kingdom \u2194 Thailand",
+      "count": 40,
+      "html": "<a href='https://www.messengernewspapers.co.uk/news/national/uk-today/26851269.brits-face-prison-time-using-vapes-thailand/' target='_blank'>Diplomatic visit: United Kingdom \u2194 Thailand</a>",
+      "summary": [
+        "Type: Diplomatic visit",
+        "Actors: United Kingdom \u2194 Thailand",
+        "Location: London, London, City of, United Kingdom",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 23.1319,
+      "lon": -82.3642,
+      "name": "Top US diplomat Rubio a central figure in Cuba strikes | The Daily Star",
+      "count": 12,
+      "html": "<a href='https://www.thedailystar.net/news/world/news/top-us-diplomat-rubio-central-figure-cuba-strikes-4372421' target='_blank'>Top US diplomat Rubio a central figure in Cuba strikes | The Daily Star</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Center For Strategic And International Studies (civilian group) \u2194 Cuba",
+        "Location: Havana, Ciudad de La Habana, Cuba",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "As US President Donald Trump addressed reporters Monday after overnight strikes in Cuba, all eyes were also on a key architect of his policy towards the communist-ruled island: his top diplomat Marco Rubio."
+    },
+    {
+      "category": "political",
+      "lat": 28.6,
+      "lon": 77.2,
+      "name": "West Asia conflict reshapes India's trade; exports to seven major regional markets fall 10%: Report",
+      "count": 10,
+      "html": "<a href='http://www.sierraleonetimes.com/news/279531691/west-asia-conflict-reshapes-india-trade-exports-to-seven-major-regional-markets-fall-10-report' target='_blank'>West Asia conflict reshapes India's trade; exports to seven major regional markets fall 10%: Report</a>",
+      "summary": [
+        "Type: Economic cooperation",
+        "Actors: China \u2194 Singapore",
+        "Location: New Delhi, Delhi, India",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The West Asian conflict and disruptions around the Strait of Hormuz reshaped India's trade and energy landscape in 2026, with merchandise exports to seven major markets in the region declining by 10 per cent to USD 26.9..."
+    },
+    {
+      "category": "political",
+      "lat": 35.0,
+      "lon": 105.0,
+      "name": "Economic cooperation: Myanmar \u2194 China",
+      "count": 10,
+      "html": "<a href='https://www.bangkokpost.com/thailand/general/3379648/thailand-hands-myanmar-report-on-33-sites-tied-to-river-pollution' target='_blank'>Economic cooperation: Myanmar \u2194 China</a>",
+      "summary": [
+        "Type: Economic cooperation",
+        "Actors: Myanmar \u2194 China",
+        "Location: China",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 39.9272,
+      "lon": 32.8644,
+      "name": "The NATO Member That Protects Hamas: Turkey, Israel, and the Future of the Middle East | HonestReporting",
+      "count": 10,
+      "html": "<a href='https://honestreporting.com/the-nato-member-that-protects-hamas-turkey-israel-and-the-future-of-the-middle-east/' target='_blank'>The NATO Member That Protects Hamas: Turkey, Israel, and the Future of the Middle East | HonestReporting</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Turkey \u2194 Hamas (rebel group)",
+        "Location: Ankara, Ankara, Turkey",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "What Turkey's special protection of Hamas' leader says about the country's growing regional role and its coming confrontation with the Jewish state."
+    },
+    {
+      "category": "political",
+      "lat": 11.5,
+      "lon": 42.5,
+      "name": "Qatar and Djibouti discuss strengthening cooperation in environment and climate change - Read Qatar Tribune on the go for unrivalled news coverage",
+      "count": 8,
+      "html": "<a href='https://www.qatar-tribune.com/article/271942/latest-news/qatar-and-djibouti-discuss-strengthening-cooperation-in-environment-and-climate-change' target='_blank'>Qatar and Djibouti discuss strengthening cooperation in environment and climate change - Read Qatar Tribune on the go for unrivalled news coverage</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Djibouti \u2194 Qatar",
+        "Location: Djibouti",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "DOHAMinister of Environment and Climate Change HE Dr Abdullah bin Abdulaziz bin Turki Al Subaie met with Ambassador of the Republic of Djibouti to Qatar Tayeb Dabd Robleh.During..."
+    },
+    {
+      "category": "political",
+      "lat": 54.0,
+      "lon": -4.0,
+      "name": "Andy Burnham says UK cannot support US strikes against Cuba | Foreign policy | The Guardian",
+      "count": 20,
+      "html": "<a href='https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband' target='_blank'>Andy Burnham says UK cannot support US strikes against Cuba | Foreign policy | The Guardian</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: United Kingdom (government) \u2194 Cuba",
+        "Location: United Kingdom",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Prime minister says Britain is focusing on de-escalation and diplomacy and is in touch with the US and partners"
+    },
+    {
+      "category": "political",
+      "lat": 23.1319,
+      "lon": -82.3642,
+      "name": "UK Foreign Secretary says there is no evidence to justify US attack on Cuba",
+      "count": 10,
+      "html": "<a href='https://en.apa.az/europe/uk-foreign-secretary-says-there-is-no-evidence-to-justify-us-attack-on-cuba-545186' target='_blank'>UK Foreign Secretary says there is no evidence to justify US attack on Cuba</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: United Kingdom \u2194 The US (military)",
+        "Location: Havana, Ciudad de La Habana, Cuba",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The United Kingdom does not support the US military operation against Cuba, British Foreign Secretary Ed Miliband said, Sky News reports"
+    },
+    {
+      "category": "political",
+      "lat": 33.7,
+      "lon": 73.1667,
+      "name": "Minister of Public Security and Parliamentary Affairs of Sri Lanka Undertakes an Official Visit to Pakistan \u2013 Lanka Business Online",
+      "count": 10,
+      "html": "<a href='https://www.lankabusinessonline.com/2026/12/29/minister-of-public-security-and-parliamentary-affairs-of-sri-lanka-undertakes-an-official-visit-to-pakistan/' target='_blank'>Minister of Public Security and Parliamentary Affairs of Sri Lanka Undertakes an Official Visit to Pakistan \u2013 Lanka Business Online</a>",
+      "summary": [
+        "Type: Diplomatic visit",
+        "Actors: Sri Lanka \u2194 Pakistan",
+        "Location: Islamabad, Islamabad, Pakistan",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Sri Lanka business and economy news as it breaks. We pioneered Online Business Media properties in Sri lanka and proud owners of the respected brands LBR, LBO"
+    },
+    {
+      "category": "political",
+      "lat": 36.0,
+      "lon": 138.0,
+      "name": "Provided aid: A US \u2194 Japan",
+      "count": 10,
+      "html": "<a href='https://www.openpr.com/news/4725394/japan-united-states-distribution-transformer-market-global' target='_blank'>Provided aid: A US \u2194 Japan</a>",
+      "summary": [
+        "Type: Provided aid",
+        "Actors: A US \u2194 Japan",
+        "Location: Japan",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 40.5,
+      "lon": 47.5,
+      "name": "Azerbaijan and Israel discuss energy cooperation",
+      "count": 10,
+      "html": "<a href='https://en.apa.az/asia/azerbaijan-and-israel-discuss-energy-cooperation-545195' target='_blank'>Azerbaijan and Israel discuss energy cooperation</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Azerbaijan \u2194 Israel",
+        "Location: Azerbaijan",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Azerbaijan&#39;s Ambassador to Israel Mukhtar Mammadov met with Energy Minister Orit Farkash, APA reports, citing Mammadov&#39;s post on the embassy&#39;s X account"
+    },
+    {
+      "category": "political",
+      "lat": 8.0,
+      "lon": 38.0,
+      "name": "Ethiopian Hospital Treats 150+ Wounded, Including RSF Fighters, After Sudan Border Clashes - allAfrica.com",
+      "count": 8,
+      "html": "<a href='https://allafrica.com/stories/202612290028.html' target='_blank'>Ethiopian Hospital Treats 150+ Wounded, Including RSF Fighters, After Sudan Border Clashes - allAfrica.com</a>",
+      "summary": [
+        "Type: Rejected cooperation",
+        "Actors: Ethiopia \u2194 Sudan",
+        "Location: Ethiopia",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "A hospital in Metema, Ethiopia, has reportedly treated between 150 and 200 people wounded in escalating clashes along the Ethiopian-Sudanese border, including more than 50 civilians with serious injuries and members of..."
+    },
+    {
+      "category": "political",
+      "lat": 46.0,
+      "lon": 2.0,
+      "name": "Diplomatic cooperation: United Kingdom (government) \u2194 Cuba",
+      "count": 14,
+      "html": "<a href='https://www.thetottenhamindependent.co.uk/news/national/26850529.miliband-says-uk-government-cannot-support-trumps-strike-cuba/' target='_blank'>Diplomatic cooperation: United Kingdom (government) \u2194 Cuba</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: United Kingdom (government) \u2194 Cuba",
+        "Location: France",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ]
     },
@@ -579,388 +847,154 @@
       "category": "political",
       "lat": 22.0,
       "lon": -79.5,
-      "name": "China pledges solidarity with Cuba in safeguarding its sovereignty and security",
+      "name": "Canada PM 'deeply concerned' by the US military strikes on Cuba",
       "count": 10,
-      "html": "<a href='https://en.apa.az/asia/china-pledges-solidarity-with-cuba-in-safeguarding-its-sovereignty-and-security-544980' target='_blank'>China pledges solidarity with Cuba in safeguarding its sovereignty and security</a>",
+      "html": "<a href='http://www.torontotelegraph.com/news/279530967/canada-pm-deeply-concerned-by-the-us-military-strikes-on-cuba' target='_blank'>Canada PM 'deeply concerned' by the US military strikes on Cuba</a>",
       "summary": [
-        "Type: Expressed intent to cooperate",
-        "Actors: China \u2194 Cuba",
+        "Type: Diplomatic consultation",
+        "Actors: Canada \u2194 Cuba",
         "Location: Cuba",
-        "Reported: Dec 28, 2026",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "The Chinese government will work with the international community to support Cuba in safeguarding its state sovereignty and security, stated by the Chinese Ministry of Foreign Affairs, APA reports"
+      "lede": "Canada is deeply concerned by the US military strikes on Cuba and calls for restraint, dialogue and de-escalation, Canadian Prime Minister Mark Carney said on Monday."
     },
     {
       "category": "political",
-      "lat": -6.17444,
-      "lon": 106.829,
-      "name": "Indonesia eliminates palm oil export levies to Europe - Shafaqna English | International Shia News & Fatwas",
+      "lat": 27.7167,
+      "lon": 85.3167,
+      "name": "Expressed intent to cooperate: United Kingdom \u2194 Nepal",
       "count": 10,
-      "html": "<a href='https://en.shafaqna.com/503135/indonesia-eliminates-palm-oil-export-levies-to-europe/' target='_blank'>Indonesia eliminates palm oil export levies to Europe - Shafaqna English | International Shia News & Fatwas</a>",
-      "summary": [
-        "Type: Economic cooperation",
-        "Actors: Indonesia \u2194 Europe",
-        "Location: Jakarta, Jakarta Raya, Indonesia",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Shafaqna English\u2013 The Indonesian agency overseeing plantation funds has given the green light to scrapping export charges on palm oil bound for the EU, using a quota arrangement tied to the comprehensive economic..."
-    },
-    {
-      "category": "political",
-      "lat": 24.0,
-      "lon": 90.0,
-      "name": "Bangladesh bars former Prime Minister Sheikh Hasina\u2019s return as deadly violence erupts | National | caledonianrecord.com",
-      "count": 10,
-      "html": "<a href='https://www.caledonianrecord.com/news/national/bangladesh-bars-former-prime-minister-sheikh-hasina-s-return-as-deadly-violence-erupts/article_eb19e593-f196-5588-9c35-9930a9aab3ec.html' target='_blank'>Bangladesh bars former Prime Minister Sheikh Hasina\u2019s return as deadly violence erupts | National | caledonianrecord.com</a>",
-      "summary": [
-        "Type: Diplomatic visit",
-        "Actors: New Delhi \u2194 Bangladesh (business/elite figure)",
-        "Location: Bangladesh",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Sheikh Hasina, the ousted former prime minister of Bangladesh, has attempted to return from exile in India but was blocked at the border. Her attempted return on Monday sparked violence,"
-    },
-    {
-      "category": "political",
-      "lat": 55.8,
-      "lon": -4.31667,
-      "name": "Rejected cooperation: Vatican \u2194 Glasgow",
-      "count": 10,
-      "html": "<a href='https://www.heraldscotland.com/news/26849727.vatican-rejects-appeal-glasgow-parish-merger/' target='_blank'>Rejected cooperation: Vatican \u2194 Glasgow</a>",
-      "summary": [
-        "Type: Rejected cooperation",
-        "Actors: Vatican \u2194 Glasgow",
-        "Location: Pollokshaws, East Renfrewshire, United Kingdom",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 31.5,
-      "lon": 34.75,
-      "name": "'Honoured to meet Captain Smit Machchhar, our country admires him': Israeli diplomat",
-      "count": 16,
-      "html": "<a href='https://www.prokerala.com/news/articles/a1854483.html' target='_blank'>'Honoured to meet Captain Smit Machchhar, our country admires him': Israeli diplomat</a>",
+      "html": "<a href='https://www.express.co.uk/news/uk/2277616/uk-woman-flies-nepal-care-street-dogs-urging-brits-donate-christmas-jumpers' target='_blank'>Expressed intent to cooperate: United Kingdom \u2194 Nepal</a>",
       "summary": [
         "Type: Expressed intent to cooperate",
-        "Actors: Dubai \u2194 Tel Aviv",
-        "Location: Israel",
-        "Reported: Dec 28, 2026",
+        "Actors: United Kingdom \u2194 Nepal",
+        "Location: Kathmandu, Bagmati, Nepal",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Israel's Consul General for Mid-West India, Yaniv Revach, said on Monday that he was &quot;happy and honoured&quot; to meet brave Indian flydubai Captain Smit Machchhar at his residence in Mumbai.Speaking to IANS..."
-    },
-    {
-      "category": "political",
-      "lat": 23.1319,
-      "lon": -82.3642,
-      "name": "Caribbean nations prepare evacuations from Cuba as fears of U.S. military action grow - BNO News",
-      "count": 10,
-      "html": "<a href='https://bnonews.com/index.php/2026/12/caribbean-nations-prepare-evacuations-from-cuba-as-fears-of-u-s-military-action-grow/' target='_blank'>Caribbean nations prepare evacuations from Cuba as fears of U.S. military action grow - BNO News</a>",
-      "summary": [
-        "Type: Reduced relations / sanctions",
-        "Actors: Antigua And Barbuda \u2194 Cuba",
-        "Location: Havana, Ciudad de La Habana, Cuba",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Several Caribbean countries are making arrangements to evacuate their citizens from Cuba or advising against travel to the island as concerns grow over possible U.S. military action against the Cuban government...."
+      ]
     },
     {
       "category": "political",
       "lat": 35.0,
       "lon": 105.0,
-      "name": "Economic cooperation: China \u2194 The US",
+      "name": "Rejected cooperation: United States \u2194 China",
       "count": 10,
-      "html": "<a href='https://www.freepressjournal.in/business/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years-amid-ai-chip-demand-boom' target='_blank'>Economic cooperation: China \u2194 The US</a>",
-      "summary": [
-        "Type: Economic cooperation",
-        "Actors: China \u2194 The US",
-        "Location: China",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 23.0333,
-      "lon": 72.6167,
-      "name": "Economic cooperation: Canada \u2194 The European Union (international org)",
-      "count": 10,
-      "html": "<a href='https://indiaeducationdiary.in/union-home-minister-and-minister-of-cooperation-amit-shah-inaugurates-and-lays-the-foundation-stones-for-development-projects-worth-approximately-%E2%82%B91038-crore-in-the-sanand-assembly-constituen/' target='_blank'>Economic cooperation: Canada \u2194 The European Union (international org)</a>",
-      "summary": [
-        "Type: Economic cooperation",
-        "Actors: Canada \u2194 The European Union (international org)",
-        "Location: Ahmedabad, Gujarat, India",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 47.0,
-      "lon": 20.0,
-      "name": "Diplomatic cooperation: Hungary \u2194 Azerbaijan",
-      "count": 10,
-      "html": "<a href='https://news.az/news/hungary-marks-35-years-since-recognizing-azerbaijan-s-independence' target='_blank'>Diplomatic cooperation: Hungary \u2194 Azerbaijan</a>",
-      "summary": [
-        "Type: Diplomatic cooperation",
-        "Actors: Hungary \u2194 Azerbaijan",
-        "Location: Hungary",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 40.1811,
-      "lon": 44.5136,
-      "name": "Lavrov discusses potential economic consequences of Armenia\u2019s withdrawal from the EAEU",
-      "count": 10,
-      "html": "<a href='https://arka.am/en/news/politics/lavrov-discusses-potential-economic-consequences-of-armenia-s-withdrawal-from-the-eaeu/' target='_blank'>Lavrov discusses potential economic consequences of Armenia\u2019s withdrawal from the EAEU</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: The EU (international org) \u2194 St Petersburg",
-        "Location: Yerevan, Yerevan*, Armenia",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Should Armenia withdraw from the Eurasian Economic Union (EAEU), it risks losing the economic preferences associated with its membership in the bloc and its close ties with Russia, stated Russian Foreign Minister Sergey..."
-    },
-    {
-      "category": "political",
-      "lat": 38.8951,
-      "lon": -77.0364,
-      "name": "BNP govt fears international scrutiny over 'sham' trial if my mother returns to Bangladesh: Sheikh Hasina's son",
-      "count": 8,
-      "html": "<a href='https://www.prokerala.com/news/articles/a1854626.html' target='_blank'>BNP govt fears international scrutiny over 'sham' trial if my mother returns to Bangladesh: Sheikh Hasina's son</a>",
-      "summary": [
-        "Type: Diplomatic cooperation",
-        "Actors: Bangladesh \u2194 United States",
-        "Location: Washington, District of Columbia, United States",
-        "Reported: Nov 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Former Bangladesh Prime Minister Sheikh Hasina's son, Sajeeb Wazed Joy, on Monday said that the Bangladesh Nationalist Party (BNP) government led by Prime Minister Tarique Rahman was not allowing his mother to enter the..."
-    },
-    {
-      "category": "political",
-      "lat": 36.0,
-      "lon": 138.0,
-      "name": "Deputy Foreign Minister Presents Japan\u2019s State Minister for Foreign Affairs with new opportunities for the practical implementation of TRIPP",
-      "count": 10,
-      "html": "<a href='https://tert.am/en/news/2026/12/28/TRIPP/4295538' target='_blank'>Deputy Foreign Minister Presents Japan\u2019s State Minister for Foreign Affairs with new opportunities for the practical implementation of TRIPP</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: Armenia \u2194 Japan (government)",
-        "Location: Japan",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "On December 25, Deputy Minister of Foreign Affairs and International Trade of the Republic of Armenia Mnatsakan Safaryan met wit"
-    },
-    {
-      "category": "political",
-      "lat": 7.0,
-      "lon": 81.0,
-      "name": "Diplomatic visit: United Kingdom \u2194 Sri Lanka",
-      "count": 8,
-      "html": "<a href='https://www.express.co.uk/news/uk/2277393/uk-travel-company-liquidation-25' target='_blank'>Diplomatic visit: United Kingdom \u2194 Sri Lanka</a>",
-      "summary": [
-        "Type: Diplomatic visit",
-        "Actors: United Kingdom \u2194 Sri Lanka",
-        "Location: Sri Lanka",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 41.9,
-      "lon": 12.4833,
-      "name": "Rejected cooperation: Vatican \u2194 Glasgow",
-      "count": 10,
-      "html": "<a href='https://www.glasgowtimes.co.uk/news/26849217.vatican-rejects-appeal-glasgow-parish-merger/' target='_blank'>Rejected cooperation: Vatican \u2194 Glasgow</a>",
+      "html": "<a href='https://cphpost.dk/2026-12-29/global/un-security-council-to-hold-emergency-meeting-over-us-attack-on-cuba/' target='_blank'>Rejected cooperation: United States \u2194 China</a>",
       "summary": [
         "Type: Rejected cooperation",
-        "Actors: Vatican \u2194 Glasgow",
-        "Location: Rome, Lazio, Italy",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 16.0,
-      "lon": 30.0,
-      "name": "Sudan recalls Ambassador in Ethiopia's Addis Ababa after border conflict - Channel Africa",
-      "count": 10,
-      "html": "<a href='https://www.channelafrica.co.za/channelafrica/news/sudan-recalls-ambassador-in-ethiopias-addis-ababa-after-border-conflict/' target='_blank'>Sudan recalls Ambassador in Ethiopia's Addis Ababa after border conflict - Channel Africa</a>",
-      "summary": [
-        "Type: Reduced relations / sanctions",
-        "Actors: Sudan \u2194 Ethiopia (government)",
-        "Location: Sudan",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Sudan recalled on Sunday its \u200bAmbassador in Ethiopia's \u200cAddis Ababa for consultations, the Sudanese Foreign \u200bMinister said, \u200bafter an escalating conflict"
-    },
-    {
-      "category": "political",
-      "lat": 23.0,
-      "lon": -102.0,
-      "name": "NAFTA 2.0 - A Win For Farmers And The Environment | Science 2.0",
-      "count": 8,
-      "html": "<a href='https://science20.com/hank_campbell/environmentalists_are_hoping_to_get_democrats_to_hurt_farming_again-235495' target='_blank'>NAFTA 2.0 - A Win For Farmers And The Environment | Science 2.0</a>",
-      "summary": [
-        "Type: Signed formal agreement",
-        "Actors: Canada \u2194 Mexico",
-        "Location: Mexico",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "The North American Free Trade Agreement won't see its 25th birthday. The United States, Canada, and Mexico have signed on the dotted line for its replacement"
-    },
-    {
-      "category": "political",
-      "lat": 35.0,
-      "lon": 105.0,
-      "name": "Imposed sanctions or embargo: Nvidia (multinational company) \u2194 China",
-      "count": 8,
-      "html": "<a href='https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html' target='_blank'>Imposed sanctions or embargo: Nvidia (multinational company) \u2194 China</a>",
-      "summary": [
-        "Type: Imposed sanctions or embargo",
-        "Actors: Nvidia (multinational company) \u2194 China",
+        "Actors: United States \u2194 China",
         "Location: China",
-        "Reported: Dec 28, 2026",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ]
     },
     {
       "category": "political",
-      "lat": 28.6,
-      "lon": 77.2,
-      "name": "Indian border traders fear disruption from Hasina's promised return | Dunya News",
-      "count": 6,
-      "html": "<a href='https://dunyanews.tv/en/World/990502-indian-border-traders-fear-disruption-from-hasinas-promised-return' target='_blank'>Indian border traders fear disruption from Hasina's promised return | Dunya News</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: West Bengal \u2194 South Asia",
-        "Location: New Delhi, Delhi, India",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "The former prime minister has lived in exile in India since fleeing in a helicopter in August 2024 as crowds of protesters stormed her palace"
-    },
-    {
-      "category": "political",
-      "lat": 50.8333,
-      "lon": -0.15,
-      "name": "Diplomatic consultation: United Kingdom \u2194 Thailand",
-      "count": 8,
-      "html": "<a href='https://www.dailystar.co.uk/showbiz/katie-price-jets-thailand-kids-38017448' target='_blank'>Diplomatic consultation: United Kingdom \u2194 Thailand</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: United Kingdom \u2194 Thailand",
-        "Location: Brighton, Brighton and Hove, United Kingdom",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 32.0,
-      "lon": 53.0,
-      "name": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran | OilPrice.com",
+      "lat": 40.5,
+      "lon": 47.5,
+      "name": "Oil supply disruptions and rising shipping costs put global energy markets under pressure",
       "count": 10,
-      "html": "<a href='https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html' target='_blank'>Oil Prices Hold Steady as US Pushes for Direct Talks With Iran | OilPrice.com</a>",
+      "html": "<a href='https://www.azernews.az/oil_and_gas/270099.html' target='_blank'>Oil supply disruptions and rising shipping costs put global energy markets under pressure</a>",
       "summary": [
-        "Type: Expressed intent to cooperate",
-        "Actors: Iran \u2194 United States",
-        "Location: Iran",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Oil prices traded largely flat as traders weighed renewed U.S. diplomatic efforts against persistent supply risks in the Strait of Hormuz."
-    },
-    {
-      "category": "political",
-      "lat": 23.1319,
-      "lon": -82.3642,
-      "name": "Bahamas advises nationals to avoid non-essential travel to Cuba",
-      "count": 7,
-      "html": "<a href='https://aa.com.tr/en/americas/bahamas-advises-nationals-to-avoid-non-essential-travel-to-cuba/4172815' target='_blank'>Bahamas advises nationals to avoid non-essential travel to Cuba</a>",
-      "summary": [
-        "Type: Diplomatic visit",
-        "Actors: Bahama \u2194 Cuba",
-        "Location: Havana, Ciudad de La Habana, Cuba",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Foreign Ministry cites regional tensions, military activity, and shortages of essential goods, urges nationals in Cuba to register with embassy | Anadolu"
-    },
-    {
-      "category": "political",
-      "lat": 25.0478,
-      "lon": 121.532,
-      "name": "Rejected cooperation: Taiwan (government) \u2194 China",
-      "count": 8,
-      "html": "<a href='https://www.outlookindia.com/international/trump-china-taiwan-remark-us-policy-chip-export-controls' target='_blank'>Rejected cooperation: Taiwan (government) \u2194 China</a>",
-      "summary": [
-        "Type: Rejected cooperation",
-        "Actors: Taiwan (government) \u2194 China",
-        "Location: Taipei, T'ai-pei, Taiwan",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 34.5167,
-      "lon": 69.1833,
-      "name": "Expressed intent to cooperate: Afghanistan \u2194 Pakistan",
-      "count": 6,
-      "html": "<a href='https://thefrontierpost.com/fm-muttaqi-says-afghanistan-open-to-talks-with-pakistan/' target='_blank'>Expressed intent to cooperate: Afghanistan \u2194 Pakistan</a>",
-      "summary": [
-        "Type: Expressed intent to cooperate",
-        "Actors: Afghanistan \u2194 Pakistan",
-        "Location: Kabul, Kabol, Afghanistan",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 55.7522,
-      "lon": 37.6156,
-      "name": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader | National | reflector.com",
-      "count": 8,
-      "html": "<a href='http://www.reflector.com/news/national/putin-hosts-slovakian-prime-minister-fico-a-rare-visit-to-moscow-by-an-eu-leader/article_b92d12f2-d6ff-5dd1-80af-10166538a58c.html' target='_blank'>Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader | National | reflector.com</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
+        "Type: Provided aid",
         "Actors: Russia \u2194 Ukraine",
-        "Location: Kremlin, Moskva, Russia",
-        "Reported: Dec 28, 2026",
+        "Location: Azerbaijan",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "Russia\u2019s President Vladimir Putin has hosted Slovak Prime Minister Robert Fico in the Kremlin, a rare visit by an EU leader as the conflict in Ukraine nears its five-year mark."
+      "lede": "The global energy market is entering a period in which geopolitical power, military conflicts and maritime security increasingly determine the movement and cost of oil. From the Middle East to Eastern Europe and Latin..."
     },
     {
       "category": "political",
-      "lat": 32.0,
-      "lon": 53.0,
-      "name": "Diplomatic consultation: Cuba \u2194 The US",
-      "count": 8,
-      "html": "<a href='https://www.dailystar.co.uk/news/us-news/donald-trump-attacked-cuba-reason-38017414' target='_blank'>Diplomatic consultation: Cuba \u2194 The US</a>",
+      "lat": 51.5,
+      "lon": -0.116667,
+      "name": "UK Says It Cannot Back US Strike on Cuba",
+      "count": 10,
+      "html": "<a href='https://www.riotimesonline.com/uk-cannot-back-us-strike-on-cuba/' target='_blank'>UK Says It Cannot Back US Strike on Cuba</a>",
+      "summary": [
+        "Type: Expressed intent to cooperate",
+        "Actors: Britain \u2194 New York",
+        "Location: London, London, City of, United Kingdom",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Britain says it cannot support the US strike on Cuba and has seen no evidence that justifies it in international law, Foreign Secretary Ed Miliband said."
+    },
+    {
+      "category": "political",
+      "lat": 22.0,
+      "lon": -79.5,
+      "name": "Miliband says UK Government cannot support Trump\u2019s strike against Cuba | The Standard",
+      "count": 10,
+      "html": "<a href='https://www.standard.co.uk/news/politics/cuba-government-donald-trump-marco-rubio-andy-burnham-b1310477.html' target='_blank'>Miliband says UK Government cannot support Trump\u2019s strike against Cuba | The Standard</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: United Kingdom (government) \u2194 Cuba",
+        "Location: Cuba",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Foreign Secretary Ed Miliband said: \u2018We haven\u2019t seen the evidence that would justify this military action in international law.\u2019"
+    },
+    {
+      "category": "political",
+      "lat": 23.048,
+      "lon": 88.9077,
+      "name": "Diplomatic consultation: Bangladesh (business/elite figure) \u2194 New Delhi",
+      "count": 10,
+      "html": "<a href='https://www.latimes.com/world-nation/story/2026-12-28/bangladesh-bars-former-prime-minister-sheikh-hasinas-return-as-deadly-violence-erupts' target='_blank'>Diplomatic consultation: Bangladesh (business/elite figure) \u2194 New Delhi</a>",
       "summary": [
         "Type: Diplomatic consultation",
-        "Actors: Cuba \u2194 The US",
-        "Location: Iran",
-        "Reported: Dec 28, 2026",
+        "Actors: Bangladesh (business/elite figure) \u2194 New Delhi",
+        "Location: Benapole, Khulna, Bangladesh",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 39.9289,
+      "lon": 116.388,
+      "name": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations, China News - AsiaOne",
+      "count": 10,
+      "html": "<a href='https://www.asiaone.com:443/china/china-strongly-condemns-us-strike-cuba-urges-immediate-stop-military-operations' target='_blank'>China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations, China News - AsiaOne</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: China \u2194 Cuba",
+        "Location: Beijing, Beijing, China",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "BEIJING \u2014 China said on Monday (Dec 28) it \"strongly condemns\" US strikes on targets in Cuba and urged the US to cease its military operations immediately.\"The US has once again used force against a sovereign country,\"..."
+    },
+    {
+      "category": "political",
+      "lat": 33.5,
+      "lon": 36.3,
+      "name": "Diplomatic consultation: Riyadh \u2194 Syria",
+      "count": 10,
+      "html": "<a href='https://www.arabnews.com/business/syria-on-track-for-8m-visitors-in-2026-as-arrivals-surge-118-3018127' target='_blank'>Diplomatic consultation: Riyadh \u2194 Syria</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Riyadh \u2194 Syria",
+        "Location: Damascus, Dimashq, Syria",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 52.975,
+      "lon": -6.04944,
+      "name": "Diplomatic consultation: Wales (government) \u2194 Ireland",
+      "count": 10,
+      "html": "<a href='https://www.irishmirror.ie/news/irish-news/king-charles-light-food-preference-38019198' target='_blank'>Diplomatic consultation: Wales (government) \u2194 Ireland</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Wales (government) \u2194 Ireland",
+        "Location: Wicklow, Wicklow, Ireland",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ]
     },
@@ -968,119 +1002,45 @@
       "category": "political",
       "lat": 23.1319,
       "lon": -82.3642,
-      "name": "Reduced relations / sanctions: Cuba \u2194 United States (government)",
-      "count": 6,
-      "html": "<a href='https://cheknews.ca/cuba-orders-us-diplomats-out-of-havana-after-early-morning-attack-1371526/' target='_blank'>Reduced relations / sanctions: Cuba \u2194 United States (government)</a>",
+      "name": "Kenya calls for restraint after US strikes on Cuba",
+      "count": 10,
+      "html": "<a href='https://www.the-star.co.ke/news/2026-12-29-kenya-calls-for-restraint-after-us-strikes-on-cuba' target='_blank'>Kenya calls for restraint after US strikes on Cuba</a>",
       "summary": [
-        "Type: Reduced relations / sanctions",
-        "Actors: Cuba \u2194 United States (government)",
+        "Type: Diplomatic cooperation",
+        "Actors: Kenya \u2194 Cuba",
         "Location: Havana, Ciudad de La Habana, Cuba",
-        "Reported: Dec 28, 2026",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 37.5664,
-      "lon": 127.0,
-      "name": "Rejected cooperation: Bangkok \u2194 Samsung (multinational company)",
-      "count": 8,
-      "html": "<a href='https://www.bangkokpost.com/life/tech/3379311/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor' target='_blank'>Rejected cooperation: Bangkok \u2194 Samsung (multinational company)</a>",
-      "summary": [
-        "Type: Rejected cooperation",
-        "Actors: Bangkok \u2194 Samsung (multinational company)",
-        "Location: Seoul, Soul-t'ukpyolsi, South Korea",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 28.6667,
-      "lon": 77.2167,
-      "name": "Rejected cooperation: New Delhi \u2194 Netflix (multinational company)",
-      "count": 6,
-      "html": "<a href='https://www.newindianexpress.com/cities/delhi/2026/Dec/28/delhi-hc-refuses-to-ask-netflix-to-remove-documentary-on-conman-sukesh-story' target='_blank'>Rejected cooperation: New Delhi \u2194 Netflix (multinational company)</a>",
-      "summary": [
-        "Type: Rejected cooperation",
-        "Actors: New Delhi \u2194 Netflix (multinational company)",
-        "Location: Delhi, Delhi, India",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
+      ],
+      "lede": "Ps Sing'Oei emphasised that Kenya valued its strategic partnership with the United States while also recognising its longstanding cooperation with Cuba"
     },
     {
       "category": "conflict",
-      "lat": 0.741389,
-      "lon": 30.0417,
-      "name": "Armed clash: Government Forces (military) vs Rebel Group (rebel group)",
-      "count": 30,
-      "html": "<a href='http://www.taiwansun.com/news/279526782/dr-congo-ebola-outbreak-becomes-second-deadliest-on-record' target='_blank'>Armed clash: Government Forces (military) vs Rebel Group (rebel group)</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Government Forces (military) vs Rebel Group (rebel group)",
-        "Location: Bundibugyo, Bundibugyo, Uganda",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 30.2553,
-      "lon": 120.169,
-      "name": "Armed clash: Intelligence",
+      "lat": 25.5,
+      "lon": 92.25,
+      "name": "Armed clash: Worker (labor group)",
       "count": 20,
-      "html": "<a href='http://www.vietnamtribune.com/news/279529688/oceanbase-and-noematrix-partner-to-build-multimodal-data-foundation-for-embodied-intelligence' target='_blank'>Armed clash: Intelligence</a>",
+      "html": "<a href='https://english.news.cn/asiapacific/20261229/c5e5e1fa015949a1b5f113bb41767028/c.html' target='_blank'>Armed clash: Worker (labor group)</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: Intelligence",
-        "Location: Hangzhou, Zhejiang, China",
-        "Reported: Dec 28, 2026",
+        "Actors: Worker (labor group)",
+        "Location: Jaintia Hills, Meghalaya, India",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ]
     },
     {
       "category": "conflict",
-      "lat": 32.0,
-      "lon": 53.0,
-      "name": "Armed clash: Iran vs Cuba",
-      "count": 12,
-      "html": "<a href='https://www.dudleynews.co.uk/news/national/26849735.john-swinney-condemns-us-attack-cuba/' target='_blank'>Armed clash: Iran vs Cuba</a>",
+      "lat": 25.3313,
+      "lon": 56.342,
+      "name": "Armed clash: United Arab Emirates vs Antigua And Barbuda",
+      "count": 20,
+      "html": "<a href='https://english.news.cn/asiapacific/20261229/1c66cee33ad54985bfd43d495b44564c/c.html' target='_blank'>Armed clash: United Arab Emirates vs Antigua And Barbuda</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: Iran vs Cuba",
-        "Location: Iran",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 15.3547,
-      "lon": 44.2067,
-      "name": "Armed clash: Authorities (government)",
-      "count": 10,
-      "html": "<a href='https://www.freepressjournal.in/india/hopes-dim-for-kerala-nurse-on-death-row-in-yemen-as-victims-family-refuses-1385-crore-blood-money' target='_blank'>Armed clash: Authorities (government)</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Authorities (government)",
-        "Location: Sanaa, San\u0091a', Yemen",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 33.7,
-      "lon": 73.1667,
-      "name": "Assault: Pakistan vs Terrorist (unaligned armed forces)",
-      "count": 10,
-      "html": "<a href='https://english.news.cn/20261228/28f494491b344ba88005cab01203a16d/c.html' target='_blank'>Assault: Pakistan vs Terrorist (unaligned armed forces)</a>",
-      "summary": [
-        "Type: Assault",
-        "Actors: Pakistan vs Terrorist (unaligned armed forces)",
-        "Location: Islamabad, Islamabad, Pakistan",
-        "Reported: Dec 28, 2026",
+        "Actors: United Arab Emirates vs Antigua And Barbuda",
+        "Location: Khor Fakkan, Ash Shariqah, United Arab Emirates",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ]
     },
@@ -1088,438 +1048,482 @@
       "category": "conflict",
       "lat": 50.4333,
       "lon": 30.5167,
-      "name": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire | Ap | record-eagle.com",
-      "count": 10,
-      "html": "<a href='https://www.record-eagle.com/ap/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/article_94b0bf0c-d0ad-5289-8fe1-0655d668e966.html' target='_blank'>Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire | Ap | record-eagle.com</a>",
+      "name": "Armed clash: Ukraine",
+      "count": 20,
+      "html": "<a href='https://news.az/news/what-does-the-conviction-of-a-former-ukrainian-lawmaker-reveal-about-kyivs-fight-against-corruption' target='_blank'>Armed clash: Ukraine</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: Settlement (civilian group)",
+        "Actors: Ukraine",
         "Location: Kyiv, Kyyiv, Misto, Ukraine",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Officials say Russia"
-    },
-    {
-      "category": "conflict",
-      "lat": 31.4167,
-      "lon": 34.3333,
-      "name": "Armed clash: Settler",
-      "count": 10,
-      "html": "<a href='https://www.thenational.scot/news/26849043.life-paramedics-frontline-occupied-west-bank/' target='_blank'>Armed clash: Settler</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Settler",
-        "Location: Gaza, Israel (general), Israel",
-        "Reported: Dec 28, 2026",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ]
-    },
-    {
-      "category": "conflict",
-      "lat": 23.048,
-      "lon": 88.9077,
-      "name": "Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing, Asia News - AsiaOne",
-      "count": 10,
-      "html": "<a href='https://www.asiaone.com:443/asia/ousted-bangladesh-prime-minister-sheikh-hasina-says-she-was-turned-back-border-crossing' target='_blank'>Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing, Asia News - AsiaOne</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Bangladesh vs Bangladesh (police)",
-        "Location: Benapole, Khulna, Bangladesh",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "NEW DELHI \u2014 Ousted former Prime Minister Sheikh Hasina Monday (Dec 28) said she was turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years following her..."
-    },
-    {
-      "category": "conflict",
-      "lat": 22.0215,
-      "lon": 90.0215,
-      "name": "Armed clash: Activist (opposition group)",
-      "count": 10,
-      "html": "<a href='http://www.nepalnational.com/news/279528978/miscreants-allegedly-linked-to-bnp-target-media-in-benapole-as-dhaka-hardens-stance-to-block-awami-league' target='_blank'>Armed clash: Activist (opposition group)</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Activist (opposition group)",
-        "Location: Padma, Barisal, Bangladesh",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 8.0,
-      "lon": 38.0,
-      "name": "Ethiopia calls Sudan border conflict alarming, denies supporting RSF - Sunday World",
-      "count": 10,
-      "html": "<a href='https://sundayworld.co.za/news/ethiopia-calls-sudan-border-conflict-alarming-denies-supporting-rsf/' target='_blank'>Ethiopia calls Sudan border conflict alarming, denies supporting RSF - Sunday World</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Residents (civilian group)",
-        "Location: Ethiopia",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Ethiopia says it is concerned by the escalating conflict along its western border between the Sudanese Armed Forces and the paramilitary Rapid Support Forces (RSF). The warring sides in Sudan's civil war clashed near..."
-    },
-    {
-      "category": "conflict",
-      "lat": 16.0,
-      "lon": 30.0,
-      "name": "Boko Haram Kills 56 Chadian Soldiers in Christmas Eve Attack",
-      "count": 10,
-      "html": "<a href='https://www.hngn.com/articles/274255/20261228/boko-haram-kills-56-chadian-soldiers-christmas-eve-attack.htm' target='_blank'>Boko Haram Kills 56 Chadian Soldiers in Christmas Eve Attack</a>",
-      "summary": [
-        "Type: Assault",
-        "Actors: Army (military)",
-        "Location: Sudan",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Boko Haram killed 56 Chadian soldiers and wounded 145 in a five-hour battle near the Niger border, Chad\u2019s army said, claiming 200 militants dead."
-    },
-    {
-      "category": "conflict",
-      "lat": 24.8967,
-      "lon": 91.8717,
-      "name": "Armed clash: Bangladesh",
-      "count": 10,
-      "html": "<a href='https://www.sentinelassam.com/breakingnews/india-issues-security-advisory-for-nationals-in-bangladesh-as-sheikh-hasina-vows-return' target='_blank'>Armed clash: Bangladesh</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Bangladesh",
-        "Location: Sylhet, Sylhet, Bangladesh",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 8.0,
-      "lon": 38.0,
-      "name": "Khartoum recalls envoy amid accusations against Ethiopia | MEO",
-      "count": 10,
-      "html": "<a href='https://middle-east-online.com/en/khartoum-recalls-envoy-amid-accusations-against-ethiopia' target='_blank'>Khartoum recalls envoy amid accusations against Ethiopia | MEO</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Residents (civilian group)",
-        "Location: Ethiopia",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Ethiopia\u2019s insistence that it will prevent its territory from being used by any party, coupled with its rejection of claims that it is backing the paramilitary force, has yet to ease the dispute."
     },
     {
       "category": "conflict",
       "lat": 60.0,
       "lon": 100.0,
-      "name": "Experts describe Cuba\u2019s military prowess might as \u2018limited\u2019 - CyprusNews.eu",
-      "count": 8,
-      "html": "<a href='https://cyprusnews.eu/cnn-kosmos/experts-describe-cubas-military-prowess-might-as-limited/' target='_blank'>Experts describe Cuba\u2019s military prowess might as \u2018limited\u2019 - CyprusNews.eu</a>",
+      "name": "Armed clash: Russia",
+      "count": 12,
+      "html": "<a href='https://wcbm.com/national-headline/flashback-stephen-miller-warned-the-cold-war-has-come-home/' target='_blank'>Armed clash: Russia</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: President (government) vs Cuba",
+        "Actors: Russia",
         "Location: Russia",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "US President Donald Trump said early Monday that the United States had launched a \u201cprecision strike\u201d against Cuba \u201cto eliminate its offensive drone and missile\u2026"
-    },
-    {
-      "category": "conflict",
-      "lat": 10.5,
-      "lon": -66.9167,
-      "name": "Trump Announces Precision U.S. Missile Strike on Cuba",
-      "count": 8,
-      "html": "<a href='https://www.breitbart.com/politics/2026/12/28/trump-announces-precision-u-s-missile-strike-on-cuba/' target='_blank'>Trump Announces Precision U.S. Missile Strike on Cuba</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Military (military) vs Cuba",
-        "Location: Caracas, Distrito Federal, Venezuela",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "President Donald Trump said Monday the U.S. had successfully launched precision strikes to \u201celiminate\" Cuba's drone and missile program."
-    },
-    {
-      "category": "conflict",
-      "lat": 55.7522,
-      "lon": 37.6156,
-      "name": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire \u2013 Winnipeg Free Press",
-      "count": 8,
-      "html": "<a href='https://www.winnipegfreepress.com/world/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv' target='_blank'>Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire \u2013 Winnipeg Free Press</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Ukraine vs Russia",
-        "Location: Moscow, Moskva, Russia",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "KYIV, Ukraine (AP) \u2014 Russian bombing killed four people in Ukraine and cut power in the capital, Kyiv, officials said Monday, warning that Moscow is preparing a major missile barrage before the second of three temporary..."
-    },
-    {
-      "category": "conflict",
-      "lat": 29.8628,
-      "lon": 56.8848,
-      "name": "Violent repression: Security Force (police) vs Protester (opposition group)",
-      "count": 10,
-      "html": "<a href='https://www.arabnews.com/middle-east/hezbollah-vows-to-continue-street-protests-despite-israeli-military-escalation-3017950' target='_blank'>Violent repression: Security Force (police) vs Protester (opposition group)</a>",
-      "summary": [
-        "Type: Violent repression",
-        "Actors: Security Force (police) vs Protester (opposition group)",
-        "Location: Hezbollah, Kerman, Iran",
-        "Reported: Dec 28, 2026",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ]
     },
     {
       "category": "conflict",
-      "lat": 28.6125,
-      "lon": 76.9847,
-      "name": "Delhi RTI activist murder: 3 arrested in Dwarka, one injured in exchange of fire with police - The Tribune",
-      "count": 10,
-      "html": "<a href='https://www.tribuneindia.com/news/delhi/delhi-rti-activist-murder-3-arrested-in-dwarka-one-injured-in-exchange-of-fire-with-police/' target='_blank'>Delhi RTI activist murder: 3 arrested in Dwarka, one injured in exchange of fire with police - The Tribune</a>",
+      "lat": 23.7333,
+      "lon": 90.4,
+      "name": "Violence erupts in Dhaka after Hasina's failed return bid; NCP activists vandalise Awami League, Jatiya Party offices",
+      "count": 12,
+      "html": "<a href='http://www.bignewsnetwork.com/news/279530834/violence-erupts-in-dhaka-after-hasina-failed-return-bid-ncp-activists-vandalise-awami-league-jatiya-party-offices' target='_blank'>Violence erupts in Dhaka after Hasina's failed return bid; NCP activists vandalise Awami League, Jatiya Party offices</a>",
       "summary": [
-        "Type: Armed clash",
-        "Actors: Constable (police)",
-        "Location: Najafgarh, Delhi, India",
-        "Reported: Dec 28, 2026",
+        "Type: Assault",
+        "Actors: Police Personnel (police)",
+        "Location: Kakrail, Bangladesh (general), Bangladesh",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "Three men have been apprehended in connection with the murder of 48-year-old RTI activist Shambhu Jha, who was shot dead in southwest Delhi\u2019s Dwarka on Sunday morning."
+      "lede": "Tensions escalated in Bangladesh's capital Dhaka after supporters of the National Citizen Party (NCP) vandalised and set fire to offices of the banned Awami League and the Jatiya Party, triggering clashes with police..."
+    },
+    {
+      "category": "conflict",
+      "lat": 10.0,
+      "lon": 8.0,
+      "name": "Armed clash: The US vs Nigeria",
+      "count": 10,
+      "html": "<a href='https://www.nigerianeye.com/2026/12/embrace-dialogue-nigeria-asks-us-cuba.html' target='_blank'>Armed clash: The US vs Nigeria</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: The US vs Nigeria",
+        "Location: Nigeria",
+        "Reported: Dec 29, 2025",
+        "Source: GDELT (bulk event data)"
+      ]
     },
     {
       "category": "conflict",
       "lat": 16.0,
       "lon": 8.0,
-      "name": "Chad: France Condemns Boko Haram's Deadly Attack On Soldiers in Chad - allAfrica.com",
+      "name": "Niger governor announces \u20a6500m relief fund for Agwara clash victims",
       "count": 10,
-      "html": "<a href='https://allafrica.com/stories/202612280018.html' target='_blank'>Chad: France Condemns Boko Haram's Deadly Attack On Soldiers in Chad - allAfrica.com</a>",
+      "html": "<a href='https://www.premiumtimesng.com/news/more-news/935450-niger-governor-announces-%E2%82%A6500m-relief-fund-for-agwara-clash-victims.html' target='_blank'>Niger governor announces \u20a6500m relief fund for Agwara clash victims</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: Not identified in wire report",
+        "Actors: Government (government)",
         "Location: Niger",
-        "Reported: Dec 28, 2026",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country's army said late on Friday, a day after the clash. French President Emmanuel Macron..."
+      "lede": "Governor Mohammed Bago announced \u20a6500 million to rebuild homes and restore the livelihoods of victims of communal clashes in Agwara, following earlier relief pledges in Borgu"
+    },
+    {
+      "category": "conflict",
+      "lat": 28.4785,
+      "lon": 65.6436,
+      "name": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says | World News | idahopress.com",
+      "count": 10,
+      "html": "<a href='http://www.idahopress.com/news/world/militant-attacks-surged-in-pakistan-in-2026-as-drone-use-rose-sharply-report-says/article_8d41fa70-8aa1-5911-8798-e1678548fe76.html' target='_blank'>Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says | World News | idahopress.com</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Militant (unaligned armed forces)",
+        "Location: Balochistan, Balochistan, Pakistan",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Militant attacks in Pakistan surged 54% in 2026, reaching 1,643 incidents, according to an Islamabad-based security think tank. Nearly 3,000 militants were killed by security forces, marking the highest toll"
+    },
+    {
+      "category": "conflict",
+      "lat": 33.0,
+      "lon": 66.0,
+      "name": "Armed clash: Afghanistan vs Security Force (police)",
+      "count": 10,
+      "html": "<a href='https://www.arabnews.com/world/militants-kill-five-security-personnel-in-pakistans-northwest-officials-3018165' target='_blank'>Armed clash: Afghanistan vs Security Force (police)</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Afghanistan vs Security Force (police)",
+        "Location: Afghanistan",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 15.5,
+      "lon": 47.5,
+      "name": "260 Houthis dead in Taiz while Hormuz drone strike kills sailor - Worldnews.com",
+      "count": 10,
+      "html": "<a href='https://article.wn.com/view/2026/12/29/260_Houthis_dead_in_Taiz_while_Hormuz_drone_strike_kills_sai/' target='_blank'>260 Houthis dead in Taiz while Hormuz drone strike kills sailor - Worldnews.com</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Government Forces (military) vs Fighter (unaligned armed forces)",
+        "Location: Yemen",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "At least 260 Houthi fighters were killed and more than 400 others wounded in clashes with government forces and airstrikes in Yemen's southwestern province of Taiz, the Yemeni army ..."
+    },
+    {
+      "category": "conflict",
+      "lat": 27.0529,
+      "lon": 79.3583,
+      "name": "Gunmen kill seven from Naga community as ethnic violence flares in India's Manipur - Worldnews.com",
+      "count": 10,
+      "html": "<a href='https://article.wn.com/view/2026/12/29/Gunmen_kill_seven_from_Naga_community_as_ethnic_violence_fla/' target='_blank'>Gunmen kill seven from Naga community as ethnic violence flares in India's Manipur - Worldnews.com</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Gunmen (unaligned armed forces) vs Naga (civilian group)",
+        "Location: Manipur, Uttar Pradesh, India",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Gunmen killed seven people from the minority Naga community in India's northeastern state of Manipur, police said Tuesday, in a fresh flare-up of ethnic violence in the restive region. More than 250 people have been"
+    },
+    {
+      "category": "conflict",
+      "lat": 29.5,
+      "lon": 47.75,
+      "name": "Iran Disrupts US Communications as Kuwait Downs Three American Fighter Jets - Islamic Invitation Turkey",
+      "count": 10,
+      "html": "<a href='https://www.islamicinvitationturkey.com/iran-disrupts-us-communications-as-kuwait-downs-three-american/' target='_blank'>Iran Disrupts US Communications as Kuwait Downs Three American Fighter Jets - Islamic Invitation Turkey</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Kuwait vs Fighter Jet (military)",
+        "Location: Kuwait",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Disruptions to secure US military communications were a contributing factor in Kuwait\u2019s downing of three American F-15E fighter jets, according to a review cited by The New York Times."
+    },
+    {
+      "category": "conflict",
+      "lat": 12.55,
+      "lon": 6.63333,
+      "name": "Army, police offensive forces bandits to abandon abducted father, daughter in Kogi",
+      "count": 10,
+      "html": "<a href='https://nationalaccordnewspaper.com/army-police-offensive-forces-bandits-to-abandon-abducted-father-daughter-in-kogi/' target='_blank'>Army, police offensive forces bandits to abandon abducted father, daughter in Kogi</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Security Force (police) vs Bandit (criminal group)",
+        "Location: Kogi, Nigeria (general), Nigeria",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "A father and his daughter have been rescued after armed bandits abandoned them while fleeing a joint air and ground offensive by security forces in Kabba/Bunu"
+    },
+    {
+      "category": "conflict",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "name": "Armed clash: Fighter (unaligned armed forces)",
+      "count": 10,
+      "html": "<a href='https://thestatesmanonline.com/putin-apologizes-for-russian-cruise-missile-entering-finnish-airspace/' target='_blank'>Armed clash: Fighter (unaligned armed forces)</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Fighter (unaligned armed forces)",
+        "Location: Moscow, Moskva, Russia",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 10.5,
+      "lon": -66.9167,
+      "name": "Armed clash: Military (military) vs Venezuela",
+      "count": 10,
+      "html": "<a href='https://venezuelanalysis.com/news/global-outrage-over-us-bombing-of-cuba-venezuela-silent/' target='_blank'>Armed clash: Military (military) vs Venezuela</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Military (military) vs Venezuela",
+        "Location: Caracas, Distrito Federal, Venezuela",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
     },
     {
       "category": "conflict",
       "lat": 60.0,
       "lon": 100.0,
-      "name": "Australian general warns: War in Ukraine makes North Korea militarily stronger | SBS German",
-      "count": 6,
-      "html": "<a href='https://www.sbs.com.au/language/german/en/podcast-episode/australian-general-warns-putins-war-makes-north-korea-militarily-stronger/s1k1qty80' target='_blank'>Australian general warns: War in Ukraine makes North Korea militarily stronger | SBS German</a>",
+      "name": "Putin apologizes for Russian cruise missile that entered Finland's airspace - BNO News",
+      "count": 10,
+      "html": "<a href='https://bnonews.com/index.php/2026/12/putin-apologizes-for-russian-cruise-missile-that-entered-finlands-airspace/' target='_blank'>Putin apologizes for Russian cruise missile that entered Finland's airspace - BNO News</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: North Korean vs Russia",
+        "Actors: Nato (international org)",
         "Location: Russia",
-        "Reported: Dec 28, 2026",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "North Korean soldiers have gained modern combat experience alongside Russia. Pyongyang is benefiting from new findings and possibly also from military technology. An Australian general is now warning of the consequences."
+      "lede": "Russian President Vladimir Putin has apologized to Finland after a Russian cruise missile entered the NATO country\u2019s airspace and was shot down by Finnish fighter jets last week, Finnish President Alexander Stubb..."
     },
     {
       "category": "conflict",
-      "lat": 8.0,
-      "lon": -66.0,
-      "name": "Armed clash: Venezuela vs Commando (military)",
-      "count": 8,
-      "html": "<a href='https://nationnews.com/2026/12/28/us-launches-precision-strike-against-cuba/' target='_blank'>Armed clash: Venezuela vs Commando (military)</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Venezuela vs Commando (military)",
-        "Location: Venezuela",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 50.4333,
-      "lon": 30.5167,
-      "name": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire | News | goskagit.com",
-      "count": 8,
-      "html": "<a href='http://www.goskagit.com/news/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/article_9f978953-e371-5aab-9635-108157be73b2.html' target='_blank'>Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire | News | goskagit.com</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Not identified in wire report",
-        "Location: Kyiv, Kyyiv, Misto, Ukraine",
-        "Reported: Dec 21, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Officials say Russia"
-    },
-    {
-      "category": "conflict",
-      "lat": 32.6597,
-      "lon": 51.6714,
-      "name": "BRUTAL CRACKDOWN: Iran Uses Mass Arrests, Public Hangings And Vast Informant Network To Crush Dissent \u2013 The Yeshiva World",
+      "lat": 34.2583,
+      "lon": 108.929,
+      "name": "Armed clash: Intelligence vs Asean (international org)",
       "count": 10,
-      "html": "<a href='https://www.theyeshivaworld.com/news/israel-news/2641524/brutal-crackdown-iran-uses-mass-arrests-public-hangings-and-vast-informant-network-to-crush-dissent.html' target='_blank'>BRUTAL CRACKDOWN: Iran Uses Mass Arrests, Public Hangings And Vast Informant Network To Crush Dissent \u2013 The Yeshiva World</a>",
+      "html": "<a href='https://www.openpr.com/news/4725300/2026-world-science-and-technology-development-forum-parallel' target='_blank'>Armed clash: Intelligence vs Asean (international org)</a>",
       "summary": [
-        "Type: Assault",
-        "Actors: Human Rights Organization (NGO) vs Protester (opposition group)",
-        "Location: Isfahan, Esfahan, Iran",
-        "Reported: Dec 28, 2026",
+        "Type: Armed clash",
+        "Actors: Intelligence vs Asean (international org)",
+        "Location: Changan, Shaanxi, China",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Iran\u2019s regime has arrested more than 60,000 people since January\u2019s anti-government uprising and is using torture, public executions, financial punishment and threats against relatives abroad to prevent another wave of..."
+      ]
     },
     {
       "category": "conflict",
-      "lat": 23.1667,
-      "lon": 89.5,
-      "name": "Armed clash: Security Force (police)",
+      "lat": 25.8833,
+      "lon": 86.6,
+      "name": "Bihar: BPSC teacher shot dead in Saharsa, murder triggers panic",
       "count": 10,
-      "html": "<a href='https://www.watfordobserver.co.uk/news/national/26849090.bangladeshs-ousted-prime-minister-turned-away-border/' target='_blank'>Armed clash: Security Force (police)</a>",
+      "html": "<a href='https://www.prokerala.com/news/articles/a1854973.html' target='_blank'>Bihar: BPSC teacher shot dead in Saharsa, murder triggers panic</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: Security Force (police)",
-        "Location: Narail, Bangladesh (general), Bangladesh",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 13.5334,
-      "lon": 14.3101,
-      "name": "The Lake Chad Region And The Terrorists\u2019 Attacks: What Is The Way Forward For Nigeria, Cameroon, Niger And Chad? \u2013 Ghanamma.com",
-      "count": 8,
-      "html": "<a href='https://www.ghanamma.com/2026/12/28/the-lake-chad-region-and-the-terrorists-attacks-what-is-the-way-forward-for-nigeria-cameroon-niger-and-chad/' target='_blank'>The Lake Chad Region And The Terrorists\u2019 Attacks: What Is The Way Forward For Nigeria, Cameroon, Niger And Chad? \u2013 Ghanamma.com</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Not identified in wire report",
-        "Location: Bagasola, Lac, Chad",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 8.0,
-      "lon": -66.0,
-      "name": "U.S. military launches strikes against Cuba following weeks of anticipated action - CBS News",
-      "count": 8,
-      "html": "<a href='https://www.cbsnews.com/news/cuba-us-military-strikes/' target='_blank'>U.S. military launches strikes against Cuba following weeks of anticipated action - CBS News</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: President (government) vs Venezuela",
-        "Location: Venezuela",
-        "Reported: Dec 28, 2026",
+        "Actors: Assailant (criminal group)",
+        "Location: Saharsa, Bihar, India",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "U.S. officials told CBS News the military operation hit four warehouse units and targeted Cuban drones."
+      "lede": "A Bihar Public Service Commission (BPSC)-appointed teacher was shot dead by unidentified criminals in the Banma Itahari police station area of Saharsa district on Tuesday morning.The victim, identified as Alok Kumar..."
     },
     {
       "category": "conflict",
-      "lat": 47.5356,
-      "lon": 35.8929,
-      "name": "How Ukraine\u2019s Invisible Infantry Is Forging a New Way of War as \u2018Living Sensors\u2019 | World News",
-      "count": 7,
-      "html": "<a href='https://www.hindustantimes.com/world-news/how-ukraine-s-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-101798430751992.html' target='_blank'>How Ukraine\u2019s Invisible Infantry Is Forging a New Way of War as \u2018Living Sensors\u2019 | World News</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Not identified in wire report",
-        "Location: Mala Tokmachka, Zaporiz'ka Oblast', Ukraine",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Ukraine\u2019s foot soldiers hide from Russian drones for months at a time, listening for enemy movements and fighting to stay alive. | World News"
-    },
-    {
-      "category": "conflict",
-      "lat": 31.5,
-      "lon": 34.75,
-      "name": "Assault: Israel vs Israel (military)",
+      "lat": 25.2522,
+      "lon": 55.28,
+      "name": "Armed clash: Envoy (government)",
       "count": 10,
-      "html": "<a href='https://www.arabnews.com/middle-east/explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says-3017996' target='_blank'>Assault: Israel vs Israel (military)</a>",
+      "html": "<a href='https://www.arabnews.com/middle-east/us-envoy-condemns-houthi-brutality-as-fighting-rages-in-taiz-3018129' target='_blank'>Armed clash: Envoy (government)</a>",
       "summary": [
-        "Type: Assault",
-        "Actors: Israel vs Israel (military)",
-        "Location: Israel",
-        "Reported: Dec 28, 2026",
+        "Type: Armed clash",
+        "Actors: Envoy (government)",
+        "Location: Dubai, Dubayy, United Arab Emirates",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ]
     },
     {
       "category": "conflict",
-      "lat": 23.7231,
-      "lon": 90.4086,
-      "name": "Armed clash: Bangladesh",
+      "lat": 11.5161,
+      "lon": 7.34638,
+      "name": "Troops repel terrorists in Zamfara, kill one attacker - Daily Post Nigeria",
       "count": 10,
-      "html": "<a href='http://www.batonrougepost.com/news/279528990/they-hanged-bhutto-can-do-same-sp-ram-gopal-yadav-sounds-alarm-over-hasina-return-bid' target='_blank'>Armed clash: Bangladesh</a>",
+      "html": "<a href='https://dailypost.ng/2026/12/29/troops-repel-terrorists-in-zamfara-kill-one-attacker/' target='_blank'>Troops repel terrorists in Zamfara, kill one attacker - Daily Post Nigeria</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: Bangladesh",
-        "Location: Dhaka, Dhaka, Bangladesh",
-        "Reported: Dec 28, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 11.9964,
-      "lon": 8.51667,
-      "name": "Kano battles diphtheria as deaths mount \u2013 Daily Trust",
-      "count": 8,
-      "html": "<a href='https://dailytrust.com/kano-battles-diphtheria-as-deaths-mount/' target='_blank'>Kano battles diphtheria as deaths mount \u2013 Daily Trust</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Not identified in wire report",
-        "Location: Kano, Kano, Nigeria",
-        "Reported: Dec 28, 2026",
+        "Actors: Community (civilian group)",
+        "Location: Makama, Katsina, Nigeria",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "More casualties are being recorded from diphtheria in Kano in the last few days as death toll runs into hundreds this year, raising fresh concerns over the..."
+      "lede": "Troops of the Nigerian Army have repelled an attack on Lilo community in Gusau Local Government Area of Zamfara State, killing one of the suspected\u2026"
     },
     {
       "category": "conflict",
-      "lat": 50.4333,
-      "lon": 30.5167,
-      "name": "Armed clash: Settlement (civilian group) vs Moscow",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "name": "Armed clash: Military (military)",
+      "count": 10,
+      "html": "<a href='https://news.az/news/what-is-behind-russias-continuing-aerial-attacks-on-ukraine-as-2027-approaches' target='_blank'>Armed clash: Military (military)</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Military (military)",
+        "Location: Moscow, Moskva, Russia",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 35.0,
+      "lon": 105.0,
+      "name": "Armed clash: President (government) vs The US",
+      "count": 10,
+      "html": "<a href='https://www.aei.org/foreign-and-defense-policy/the-most-ridiculous-parts-of-the-presidents-export-control-post/' target='_blank'>Armed clash: President (government) vs The US</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: President (government) vs The US",
+        "Location: China",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 18.5333,
+      "lon": 73.8667,
+      "name": "Army expands mobile mortar plans, seeks heavier 120mm system | - The Times of India",
+      "count": 10,
+      "html": "<a href='https://timesofindia.indiatimes.com/defence/news/army-expands-mobile-mortar-plans-seeks-heavier-120mm-system/articleshow/137131367.cms' target='_blank'>Army expands mobile mortar plans, seeks heavier 120mm system | - The Times of India</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Infantry (military)",
+        "Location: Pune, Maharashtra, India",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The Indian Army is looking to expand its vehicle-mounted mortar capability, with Advanced Weapons and Equipment India Ltd (AWEIL) seeking a private sector"
+    },
+    {
+      "category": "conflict",
+      "lat": 32.0667,
+      "lon": 34.7667,
+      "name": "Israel Establishes Military Force Dedicated to Robotics, AI",
+      "count": 10,
+      "html": "<a href='https://english.aawsat.com/world/5357970-israel-establishes-military-force-dedicated-robotics-ai' target='_blank'>Israel Establishes Military Force Dedicated to Robotics, AI</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Combat Troops (military)",
+        "Location: Tel Aviv, Tel Aviv, Israel",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The Israeli army has established a new branch dedicated to robotics and autonomous weapon systems. The aim of the Robotics, Autonomous Systems and Depth Operations Force is to fundamentally transform the armed forces\u2019..."
+    },
+    {
+      "category": "conflict",
+      "lat": 12.1667,
+      "lon": 6.25,
+      "name": "Nigeria: Troops Foil Attacks in Zamfara, Sokoto, Rescue Six Kidnapped Victims in Niger - allAfrica.com",
+      "count": 10,
+      "html": "<a href='https://allafrica.com/stories/202612290129.html' target='_blank'>Nigeria: Troops Foil Attacks in Zamfara, Sokoto, Rescue Six Kidnapped Victims in Niger - allAfrica.com</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Army (military)",
+        "Location: Zamfara State, Zamfara, Nigeria",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Troops of Operation Fansan Yamma have thwarted a terrorist attack on a community in Zamfara State, neutralised one terrorist and recovered an AK-47 rifle, ammunition and a motorcycle during separate operations in Sokoto..."
+    },
+    {
+      "category": "conflict",
+      "lat": 49.0,
+      "lon": 32.0,
+      "name": "Armed clash: Ukraine",
       "count": 6,
-      "html": "<a href='https://www.dunmowbroadcast.co.uk/news/national/26849647.russian-strikes-ukraine-kill-four-bring-blackouts-ahead-planned-truce/' target='_blank'>Armed clash: Settlement (civilian group) vs Moscow</a>",
+      "html": "<a href='http://www.trinidadtimes.com/news/279530899/china-takes-every-advantage-in-2026' target='_blank'>Armed clash: Ukraine</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: Settlement (civilian group) vs Moscow",
-        "Location: Kyiv, Kyyiv, Misto, Ukraine",
-        "Reported: Dec 28, 2026",
+        "Actors: Ukraine",
+        "Location: Ukraine",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ]
     },
     {
       "category": "conflict",
-      "lat": 32.0,
-      "lon": 53.0,
-      "name": "Iran Confirms Fatalities from Iraq Drone Strike Were IRGC Officers",
-      "count": 10,
-      "html": "<a href='https://www.breitbart.com/middle-east/2026/12/27/report-iran-sources-claim-fatalities-from-iraq-drone-strike-were-irgc-officers/' target='_blank'>Iran Confirms Fatalities from Iraq Drone Strike Were IRGC Officers</a>",
+      "lat": 39.9289,
+      "lon": 116.388,
+      "name": "Armed clash: China vs Taiwan",
+      "count": 6,
+      "html": "<a href='https://news.az/news/which-wars-could-break-out-in-2027-and-where-are-the-greatest-risks-of-escalation' target='_blank'>Armed clash: China vs Taiwan</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: Iran (government)",
-        "Location: Iran",
-        "Reported: Dec 28, 2026",
+        "Actors: China vs Taiwan",
+        "Location: Beijing, Beijing, China",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 27.0529,
+      "lon": 79.3583,
+      "name": "Seven killed as ethnic violence flares in India\u2019s Manipur | Conflict News | Al Jazeera",
+      "count": 10,
+      "html": "<a href='https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur' target='_blank'>Seven killed as ethnic violence flares in India\u2019s Manipur | Conflict News | Al Jazeera</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Gunmen (unaligned armed forces)",
+        "Location: Manipur, Uttar Pradesh, India",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "Iranian officials confirmed Tuesday that three Iranian nationals were killed in a drone strike on a vehicle in Iraq on Monday."
+      "lede": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state."
     },
     {
       "category": "conflict",
-      "lat": 23.7231,
-      "lon": 90.4086,
-      "name": "Armed clash: Police Officer (police)",
+      "lat": 19.6158,
+      "lon": 37.2164,
+      "name": "Armed clash: Civilian (civilian group) vs Sudan",
       "count": 10,
-      "html": "<a href='https://news.az/news/hasinas-planned-return-raises-tensions-between-india-and-bangladesh' target='_blank'>Armed clash: Police Officer (police)</a>",
+      "html": "<a href='https://news.az/news/could-escalating-tensions-between-sudan-and-ethiopia-trigger-a-wider-regional-war' target='_blank'>Armed clash: Civilian (civilian group) vs Sudan</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: Police Officer (police)",
-        "Location: Dhaka, Dhaka, Bangladesh",
-        "Reported: Dec 28, 2026",
+        "Actors: Civilian (civilian group) vs Sudan",
+        "Location: Port Sudan, Al Ba?r al A?mar, Sudan",
+        "Reported: Dec 29, 2026",
         "Source: GDELT (bulk event data)"
       ]
+    },
+    {
+      "category": "conflict",
+      "lat": 11.5,
+      "lon": 13.0,
+      "name": "Troops Eliminate 19 Terrorists, Rescue 80 Kidnap Victims Nationwide \u2013 THISDAYLIVE",
+      "count": 10,
+      "html": "<a href='https://www.thisdaylive.com/2026/12/29/troops-eliminate-19-terrorists-rescue-80-kidnap-victims-nationwide/' target='_blank'>Troops Eliminate 19 Terrorists, Rescue 80 Kidnap Victims Nationwide \u2013 THISDAYLIVE</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: Terrorist (unaligned armed forces)",
+        "Location: Borno State, Borno, Nigeria",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 28.9,
+      "lon": 76.5667,
+      "name": "Armed clash: Police (police)",
+      "count": 10,
+      "html": "<a href='http://www.indiagazette.com/news/279531109/wanted-suspect-two-associates-arrested-after-exchange-of-fire-in-haryana-country-made-pistol-live-cartridges-seized' target='_blank'>Armed clash: Police (police)</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Police (police)",
+        "Location: Rohtak, Haryana, India",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 33.0,
+      "lon": 44.0,
+      "name": "Politician by day, Army soldier by night: Who is Chris Coghlan, the 46-year-old British MP ready to leave Parliament to fight in a war?",
+      "count": 8,
+      "html": "<a href='https://www.moneycontrol.com/education/politician-by-day-army-soldier-by-night-who-is-chris-coghlan-the-46-year-old-british-mp-ready-to-leave-parliament-to-fight-in-a-war-article-14113106.html' target='_blank'>Politician by day, Army soldier by night: Who is Chris Coghlan, the 46-year-old British MP ready to leave Parliament to fight in a war?</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Parliament (legislature)",
+        "Location: Iraq",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "British MP Chris Coghlan balances parliamentary duties with Army Reserve service. After deploying to Iraq, he says he is ready to leave Parliament for war."
+    },
+    {
+      "category": "conflict",
+      "lat": 9.08333,
+      "lon": 7.53333,
+      "name": "Attack by gunmen kills at least 18 people in northwestern Nigeria - OrissaPOST",
+      "count": 10,
+      "html": "<a href='https://www.orissapost.com/attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria/' target='_blank'>Attack by gunmen kills at least 18 people in northwestern Nigeria - OrissaPOST</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Gunmen (unaligned armed forces) vs Nigeria",
+        "Location: Abuja, Abuja Federal Capital Territory, Nigeria",
+        "Reported: Dec 29, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Abuja: Gunmen in northwestern Nigeria killed at least 18 people over the weekend, a lawmaker and residents have said, the latest such attack in a region plagued by armed violence, militant attacks, banditry and..."
     }
   ]
 }
