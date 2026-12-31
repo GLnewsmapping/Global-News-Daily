@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:28:08.713192+00:00",
+  "generated_at": "2026-12-31T13:43:11.341546+00:00",
   "feature_count": 99,
   "features": [
     {
@@ -15,6 +15,21 @@
         "Size: 939 acres",
         "First reported: Dec 19, 2026",
         "Source: IRWIN"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 55.44643294832195,
+      "lon": -4.658867972794773,
+      "name": "Flood in Seychelles",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104341' target='_blank'>Flood in Seychelles</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Dec 29, 2026",
+        "Reported: Dec 27, 2026",
+        "Source: GDACS"
       ]
     },
     {
@@ -109,21 +124,6 @@
     },
     {
       "category": "climate",
-      "lat": 44.3953896,
-      "lon": 35.47158161360431,
-      "name": "Flood in Iraq",
-      "count": 1,
-      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104314' target='_blank'>Flood in Iraq</a>",
-      "summary": [
-        "Type: Floods",
-        "GDACS alert level: Green",
-        "Status: Ended Dec 03, 2026",
-        "Reported: Dec 01, 2026",
-        "Source: GDACS"
-      ]
-    },
-    {
-      "category": "climate",
       "lat": 29.692123,
       "lon": -93.939825,
       "name": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
@@ -135,6 +135,21 @@
         "Size: 2,166 acres",
         "First reported: Dec 15, 2026",
         "Source: IRWIN"
+      ]
+    },
+    {
+      "category": "climate",
+      "lat": 44.3953896,
+      "lon": 35.47158161360431,
+      "name": "Flood in Iraq",
+      "count": 1,
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104314' target='_blank'>Flood in Iraq</a>",
+      "summary": [
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Dec 03, 2026",
+        "Reported: Dec 01, 2026",
+        "Source: GDACS"
       ]
     },
     {
@@ -274,16 +289,16 @@
     },
     {
       "category": "climate",
-      "lat": -71.34935532222222,
-      "lon": 46.872014344444445,
-      "name": "Flood in Canada",
+      "lat": 151.7676757218543,
+      "lon": -32.91510479933775,
+      "name": "Flood in Australia",
       "count": 1,
-      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104335' target='_blank'>Flood in Canada</a>",
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104343' target='_blank'>Flood in Australia</a>",
       "summary": [
         "Type: Floods",
         "GDACS alert level: Green",
-        "Status: Ended Dec 25, 2026",
-        "Reported: Dec 23, 2026",
+        "Status: Ended Dec 26, 2026",
+        "Reported: Dec 24, 2026",
         "Source: GDACS"
       ]
     },
@@ -334,16 +349,16 @@
     },
     {
       "category": "climate",
-      "lat": 109.8613429,
-      "lon": 1.7005797136043022,
-      "name": "Flood in Malaysia",
+      "lat": -71.34935532222222,
+      "lon": 46.872014344444445,
+      "name": "Flood in Canada",
       "count": 1,
-      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104331' target='_blank'>Flood in Malaysia</a>",
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104335' target='_blank'>Flood in Canada</a>",
       "summary": [
         "Type: Floods",
         "GDACS alert level: Green",
-        "Status: Ended Dec 27, 2026",
-        "Reported: Dec 22, 2026",
+        "Status: Ended Dec 25, 2026",
+        "Reported: Dec 23, 2026",
         "Source: GDACS"
       ]
     },
@@ -394,17 +409,17 @@
     },
     {
       "category": "climate",
-      "lat": -15.3,
-      "lon": -148.9,
-      "name": "Tropical Cyclone 08P",
+      "lat": 109.8613429,
+      "lon": 1.7005797136043022,
+      "name": "Flood in Malaysia",
       "count": 1,
-      "html": "<a href='https://www.metoc.navy.mil/jtwc/products/sh0827.tcw' target='_blank'>Tropical Cyclone 08P</a>",
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104331' target='_blank'>Flood in Malaysia</a>",
       "summary": [
-        "Type: Severe Storms",
-        "Status: Ended Dec 30, 2026",
-        "Peak winds: 35 kts (~40 mph)",
-        "Tracked for 3 days (since Dec 22, 2026)",
-        "Source: JTWC"
+        "Type: Floods",
+        "GDACS alert level: Green",
+        "Status: Ended Dec 27, 2026",
+        "Reported: Dec 22, 2026",
+        "Source: GDACS"
       ]
     },
     {
@@ -439,32 +454,17 @@
     },
     {
       "category": "climate",
-      "lat": 31.00613777142857,
-      "lon": -29.864646071428574,
-      "name": "Flood in South Africa",
+      "lat": -15.3,
+      "lon": -148.9,
+      "name": "Tropical Cyclone 08P",
       "count": 1,
-      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330' target='_blank'>Flood in South Africa</a>",
+      "html": "<a href='https://www.metoc.navy.mil/jtwc/products/sh0827.tcw' target='_blank'>Tropical Cyclone 08P</a>",
       "summary": [
-        "Type: Floods",
-        "GDACS alert level: Green",
-        "Status: Ended Dec 20, 2026",
-        "Reported: Dec 18, 2026",
-        "Source: GDACS"
-      ]
-    },
-    {
-      "category": "climate",
-      "lat": 29.347816553674498,
-      "lon": 40.9731785126748,
-      "name": "Flood in T\u00fcrkiye",
-      "count": 1,
-      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104292' target='_blank'>Flood in T\u00fcrkiye</a>",
-      "summary": [
-        "Type: Floods",
-        "GDACS alert level: Green",
-        "Status: Ended Nov 21, 2026",
-        "Reported: Nov 15, 2026",
-        "Source: GDACS"
+        "Type: Severe Storms",
+        "Status: Ended Dec 30, 2026",
+        "Peak winds: 35 kts (~40 mph)",
+        "Tracked for 3 days (since Dec 22, 2026)",
+        "Source: JTWC"
       ]
     },
     {
@@ -485,110 +485,216 @@
     },
     {
       "category": "climate",
-      "lat": 107.3608751589398,
-      "lon": -6.695034598951782,
-      "name": "Flood in Ecuador, Indonesia",
+      "lat": 31.00613777142857,
+      "lon": -29.864646071428574,
+      "name": "Flood in South Africa",
       "count": 1,
-      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325' target='_blank'>Flood in Ecuador, Indonesia</a>",
+      "html": "<a href='https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330' target='_blank'>Flood in South Africa</a>",
       "summary": [
         "Type: Floods",
         "GDACS alert level: Green",
-        "Status: Ended Dec 17, 2026",
-        "Reported: Dec 15, 2026",
+        "Status: Ended Dec 20, 2026",
+        "Reported: Dec 18, 2026",
         "Source: GDACS"
       ]
     },
     {
       "category": "political",
-      "lat": 40.0,
-      "lon": -4.0,
-      "name": "Year in review: 2026 was defined by market diversification - FreshFruitPortal.com",
-      "count": 10,
-      "html": "<a href='https://www.freshfruitportal.com/news/2026/12/30/market-access-2026/' target='_blank'>Year in review: 2026 was defined by market diversification - FreshFruitPortal.com</a>",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "name": "Expressed intent to cooperate: China \u2194 Russia",
+      "count": 20,
+      "html": "<a href='https://theconservativetreehouse.com/blog/2026/12/30/wsj-reports-china-removed-panda-mask-after-warm-carney-meeting-with-xi-jinping/comment-page-1/' target='_blank'>Expressed intent to cooperate: China \u2194 Russia</a>",
       "summary": [
-        "Type: Signed formal agreement",
-        "Actors: Spain \u2194 Europe",
-        "Location: Spain",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "New markets and phytosanitary protocols, as well as a reduction of tariff barriers, left a mark on international trade over the past 12 months."
-    },
-    {
-      "category": "political",
-      "lat": 35.75,
-      "lon": 51.5148,
-      "name": "Iraq says progress made at prime minister's crisis talks with Iran-backed militia - AL-MONITOR: The Middle East\u02bcs leading independent news source since 2012",
-      "count": 10,
-      "html": "<a href='https://www.al-monitor.com/originals/2026/12/iraq-says-progress-made-prime-ministers-crisis-talks-iran-backed-militia' target='_blank'>Iraq says progress made at prime minister's crisis talks with Iran-backed militia - AL-MONITOR: The Middle East\u02bcs leading independent news source since 2012</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: Iran \u2194 Iraq",
-        "Location: Tehran, Tehran, Iran",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "By Enas Alashray and Hatem MaherCAIRO, Dec 30 (Reuters) - Iraq said on Wednesday it had made progress with the country's most powerful Iran-aligned militia to bring it under state control by the end of June 2027, after..."
-    },
-    {
-      "category": "political",
-      "lat": 23.1319,
-      "lon": -82.3642,
-      "name": "UN experts condemn US military strikes on Cuba - The Korea Herald",
-      "count": 10,
-      "html": "<a href='https://www.koreaherald.com/article/10984683' target='_blank'>UN experts condemn US military strikes on Cuba - The Korea Herald</a>",
-      "summary": [
-        "Type: Diplomatic cooperation",
-        "Actors: Reuters (media outlet) \u2194 Cuba",
-        "Location: Havana, Ciudad de La Habana, Cuba",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "GENEVA (Reuters) -- United Nations experts \u200bstrongly condemned on Wednesday the United States' strikes on Cuban military facilities in Havana, \u200cdescribing them"
-    },
-    {
-      "category": "political",
-      "lat": 23.7231,
-      "lon": 90.4086,
-      "name": "Minister of Health and Mass Media of Sri Lanka Attends First Death Anniversary Commemoration of Former Prime Minister of Bangladesh, the Late Begum Khaleda Zia | Colombo Gazette",
-      "count": 10,
-      "html": "<a href='http://colombogazette.com/2026/12/30/minister-of-health-and-mass-media-of-sri-lanka-attends-first-death-anniversary-commemoration-of-former-prime-minister-of-bangladesh-the-late-begum-khaleda-zia' target='_blank'>Minister of Health and Mass Media of Sri Lanka Attends First Death Anniversary Commemoration of Former Prime Minister of Bangladesh, the Late Begum Khaleda Zia | Colombo Gazette</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: Bangladesh \u2194 Sri Lanka (government)",
-        "Location: Dhaka, Dhaka, Bangladesh",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Sri Lanka\u2019s Minister of Health and Mass Media, Dr Nalinda Jayatissa, attended a ceremony in Dhaka on Monday marking the first death anniversary of former Bangladesh Prime Minister Begum Khaleda Zia, according to the..."
-    },
-    {
-      "category": "political",
-      "lat": 35.0,
-      "lon": 105.0,
-      "name": "Diplomatic consultation: China \u2194 United Kingdom",
-      "count": 10,
-      "html": "<a href='https://www.autoexpress.co.uk/opinion/371271/legacy-car-brands-must-build-better-cheaper-models-beat-china' target='_blank'>Diplomatic consultation: China \u2194 United Kingdom</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: China \u2194 United Kingdom",
-        "Location: China",
-        "Reported: Dec 30, 2026",
+        "Type: Expressed intent to cooperate",
+        "Actors: China \u2194 Russia",
+        "Location: Washington, District of Columbia, United States",
+        "Reported: Dec 31, 2026",
         "Source: GDELT (bulk event data)"
       ]
     },
     {
       "category": "political",
-      "lat": -19.0,
-      "lon": 29.0,
-      "name": "Diplomatic consultation: Sierra Leone \u2194 Zimbabwe",
+      "lat": 1.0,
+      "lon": 38.0,
+      "name": "Diplomatic consultation: Wales \u2194 Kenya",
       "count": 10,
-      "html": "<a href='https://www.newzimbabwe.com/zimbabwe-seeks-return-of-50-trafficking-victims-from-sierra-leone/' target='_blank'>Diplomatic consultation: Sierra Leone \u2194 Zimbabwe</a>",
+      "html": "<a href='https://www.walesonline.co.uk/news/wales-news/pharmacist-raj-aggarwal-dedicates-cbe-35121569' target='_blank'>Diplomatic consultation: Wales \u2194 Kenya</a>",
       "summary": [
         "Type: Diplomatic consultation",
-        "Actors: Sierra Leone \u2194 Zimbabwe",
-        "Location: Zimbabwe",
-        "Reported: Dec 30, 2026",
+        "Actors: Wales \u2194 Kenya",
+        "Location: Kenya",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": -36.744,
+      "lon": 143.836,
+      "name": "Diplomatic consultation: Australia \u2194 New Zealand",
+      "count": 10,
+      "html": "<a href='https://www.hulldailymail.co.uk/news/hull-east-yorkshire-news/mbe-east-yorkshire-veteran-who-11297908' target='_blank'>Diplomatic consultation: Australia \u2194 New Zealand</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Australia \u2194 New Zealand",
+        "Location: Yorkshire, Victoria, Australia",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 51.5,
+      "lon": 10.5,
+      "name": "Expressed intent to cooperate: United Kingdom \u2194 France",
+      "count": 10,
+      "html": "<a href='https://www.openpr.com/news/4726582/free-online-information-session-on-student-exchange-programs' target='_blank'>Expressed intent to cooperate: United Kingdom \u2194 France</a>",
+      "summary": [
+        "Type: Expressed intent to cooperate",
+        "Actors: United Kingdom \u2194 France",
+        "Location: Germany",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 14.25,
+      "lon": 35.25,
+      "name": "UK, Ethiopia Clash Over Sudan War | ChimpReports",
+      "count": 10,
+      "html": "<a href='https://chimpreports.com/uk-ethiopia-clash-over-sudan-war/' target='_blank'>UK, Ethiopia Clash Over Sudan War | ChimpReports</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Ethiopia \u2194 Sudan (military)",
+        "Location: Gedaref State, Al Qa?arif, Sudan",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "A diplomatic row has erupted between Britain and Ethiopia over the escalating war in Sudan, amid competing accusations of cross-border attacks and growing fears that the conflict could engulf the wider Horn of Africa...."
+    },
+    {
+      "category": "political",
+      "lat": 60.0,
+      "lon": 100.0,
+      "name": "Diplomatic cooperation: Ukraine \u2194 Russia",
+      "count": 8,
+      "html": "<a href='https://theconservativetreehouse.com/blog/2026/12/30/russia-and-ukraine-agree-to-another-prisoner-exchange/' target='_blank'>Diplomatic cooperation: Ukraine \u2194 Russia</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Ukraine \u2194 Russia",
+        "Location: Russia",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 6.9197,
+      "lon": 79.8443,
+      "name": "Sri Lanka, Netherlands celebrate 75 years of formal diplomatic ties with \u201cA Taste of Heritage\u201d | Daily FT",
+      "count": 8,
+      "html": "<a href='https://www.ft.lk/news/Sri-Lanka-Netherlands-celebrate-75-years-of-formal-diplomatic-ties-with-A-Taste-of-Heritage/56-802223' target='_blank'>Sri Lanka, Netherlands celebrate 75 years of formal diplomatic ties with \u201cA Taste of Heritage\u201d | Daily FT</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Sri Lanka \u2194 Netherlands",
+        "Location: Galle Face Hotel, Western, Sri Lanka",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The Embassy of Sri Lanka in the Netherlands, in collaboration with the Netherlands-Sri Lanka Foundation, organised \u201cA Taste of Heritage\u201d on 15 December at The Hague Humanity Hub, The Hague, as part of the celebrations..."
+    },
+    {
+      "category": "political",
+      "lat": -6.17444,
+      "lon": 106.829,
+      "name": "Indonesia Must Look Eastward \u2013 OpEd - Eurasia Review",
+      "count": 5,
+      "html": "<a href='https://www.eurasiareview.com/30122026-indonesia-must-look-eastward-oped/' target='_blank'>Indonesia Must Look Eastward \u2013 OpEd - Eurasia Review</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Indonesia \u2194 Asean (international org)",
+        "Location: Jakarta, Jakarta Raya, Indonesia",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Over the years, Indonesia\u2019s foreign policy has been guided by two fundamental tenets, namely, an emphasis on ASEAN centrality and a dynamically active"
+    },
+    {
+      "category": "political",
+      "lat": 45.4167,
+      "lon": -75.7,
+      "name": "Cuba news: Canada, U.S. officials discuss countries' positions",
+      "count": 10,
+      "html": "<a href='https://www.bnnbloomberg.ca/business/politics/2026/12/31/canadas-top-diplomat-and-her-american-counterpart-discuss-us-airstrikes-on-cuba/' target='_blank'>Cuba news: Canada, U.S. officials discuss countries' positions</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Canada \u2194 Cuba",
+        "Location: Ottawa, Ontario, Canada",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Canada\u2019s foreign affairs minister says she spoke with the United States\u2019 top diplomat Wednesday and reiterated Ottawa\u2019s position on Cuba and the American airstrikes on Havana."
+    },
+    {
+      "category": "political",
+      "lat": -2.0,
+      "lon": 30.0,
+      "name": "South Africa and Rwanda brace for loss of access to US free-trade deal | Africanews",
+      "count": 10,
+      "html": "<a href='https://www.africanews.com/2026/12/31/south-africa-and-rwanda-brace-for-loss-of-access-to-us-free-trade-deal/' target='_blank'>South Africa and Rwanda brace for loss of access to US free-trade deal | Africanews</a>",
+      "summary": [
+        "Type: Economic or material cooperation",
+        "Actors: The US \u2194 Africa",
+        "Location: Rwanda",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "For more than two decades, the African Growth and Opportunity Act has given eligible sub-Saharan African nations duty-free access to the US market. The act has been a boon for manufacturing, agriculture and the..."
+    },
+    {
+      "category": "political",
+      "lat": -37.8167,
+      "lon": 144.967,
+      "name": "Diplomatic visit: Australia \u2194 New Zealand",
+      "count": 8,
+      "html": "<a href='https://www.express.co.uk/news/world/2278074/teen-killed-jet-ski-named' target='_blank'>Diplomatic visit: Australia \u2194 New Zealand</a>",
+      "summary": [
+        "Type: Diplomatic visit",
+        "Actors: Australia \u2194 New Zealand",
+        "Location: Melbourne, Victoria, Australia",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 40.4,
+      "lon": -3.68333,
+      "name": "Diplomatic consultation: Spanish \u2194 Lyon",
+      "count": 10,
+      "html": "<a href='https://www.caughtoffside.com/2026/12/31/fabrizio-romano-explains-endrick-join-man-united-real-madrid/' target='_blank'>Diplomatic consultation: Spanish \u2194 Lyon</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Spanish \u2194 Lyon",
+        "Location: Madrid, Madrid, Spain",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 15.5881,
+      "lon": 32.5342,
+      "name": "Diplomatic visit: Sudan \u2194 African Union (international org)",
+      "count": 10,
+      "html": "<a href='https://thestatesmanonline.com/ethiopian-drones-and-rsf-fighters-launch-incursions-into-gedaref/' target='_blank'>Diplomatic visit: Sudan \u2194 African Union (international org)</a>",
+      "summary": [
+        "Type: Diplomatic visit",
+        "Actors: Sudan \u2194 African Union (international org)",
+        "Location: Khartoum, Al Khartum, Sudan",
+        "Reported: Dec 31, 2026",
         "Source: GDELT (bulk event data)"
       ]
     },
@@ -596,937 +702,823 @@
       "category": "political",
       "lat": 60.0,
       "lon": 100.0,
-      "name": "Pavan Kapoor assumes charge as new Foreign Secretary - The Hindu",
-      "count": 6,
-      "html": "<a href='https://www.thehindu.com/news/national/pavan-kapoor-assumes-charge-as-new-foreign-secretary/article71871831.ece' target='_blank'>Pavan Kapoor assumes charge as new Foreign Secretary - The Hindu</a>",
+      "name": "\u201cGreat Powers May Prefer Managing The World Among Themselves\u201d",
+      "count": 4,
+      "html": "<a href='http://www.cameroon-tribune.cm/article.html/84123/fr.html/great-powers-may-prefer-managing-the-world-among-themselves' target='_blank'>\u201cGreat Powers May Prefer Managing The World Among Themselves\u201d</a>",
       "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: United Arab Emirates \u2194 Israel",
+        "Type: Signed formal agreement",
+        "Actors: Russia \u2194 United States",
         "Location: Russia",
-        "Reported: Dec 30, 2026",
+        "Reported: Dec 31, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "Pavan Kapoor becomes India's new foreign secretary, bringing decades of diplomacy and regional expertise amid complex global challenges."
-    },
-    {
-      "category": "political",
-      "lat": -41.3,
-      "lon": 174.783,
-      "name": "Cuba's NZ ambassador says US airstrikes \u2018pretext for invasion\u2019",
-      "count": 6,
-      "html": "<a href='https://www.odt.co.nz/news/national/cubas-nz-ambassador-says-us-airstrikes-pretext-for-invasion-hohqxuwa' target='_blank'>Cuba's NZ ambassador says US airstrikes \u2018pretext for invasion\u2019</a>",
-      "summary": [
-        "Type: Diplomatic cooperation",
-        "Actors: New Zealand \u2194 Cuba",
-        "Location: Wellington, New Zealand (general), New Zealand",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 54.0,
-      "lon": -4.0,
-      "name": "US strikes on Cuba draw condemnation at UN Security Council emergency session - China Military",
-      "count": 10,
-      "html": "<a href='http://eng.chinamil.com.cn/2025xb/W/N/16508620.html' target='_blank'>US strikes on Cuba draw condemnation at UN Security Council emergency session - China Military</a>",
-      "summary": [
-        "Type: Diplomatic cooperation",
-        "Actors: United Kingdom \u2194 The US (military)",
-        "Location: United Kingdom",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 40.3953,
-      "lon": 49.8822,
-      "name": "2026 marks historic year for US-Azerbaijan ties - embassy - Trend.Az",
-      "count": 10,
-      "html": "<a href='https://www.trend.az/azerbaijan/4262966.html' target='_blank'>2026 marks historic year for US-Azerbaijan ties - embassy - Trend.Az</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: Azerbaijan \u2194 The US (company)",
-        "Location: Baku, Baki*, Azerbaijan",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "BAKU, Azerbaijan, December 30. 2026 has been a historic year for relations between the United States and Azerbaijan, marked by the expansion of strategic, economic and defense cooperation, a year-end\u2026"
-    },
-    {
-      "category": "political",
-      "lat": 11.0,
-      "lon": -61.0,
-      "name": "Is Trinidad and Tobago's Cuba Pivot Both an Outlier and a Bellwether?",
-      "count": 10,
-      "html": "<a href='http://www.haitisun.com/news/279532431/is-trinidad-and-tobago-cuba-pivot-both-an-outlier-and-a-bellwether' target='_blank'>Is Trinidad and Tobago's Cuba Pivot Both an Outlier and a Bellwether?</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: Cuba \u2194 Trinidad And Tobago",
-        "Location: Trinidad And Tobago",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Port of Spain's break with Havana may be the sharpest sign of a wider Caribbean recalibration under U.S. pressure, with its UN Security Council seat the next test. By Nand C. Bardouille Trinidad and Tobago's..."
-    },
-    {
-      "category": "political",
-      "lat": 7.0,
-      "lon": 81.0,
-      "name": "Embassy of Sri Lanka in Yangon Celebrates Christmas and New Year 2027 with the Sri Lankan Community and Friends in Myanmar | Colombo Gazette",
-      "count": 10,
-      "html": "<a href='http://colombogazette.com/2026/12/30/embassy-of-sri-lanka-in-yangon-celebrates-christmas-and-new-year-2027-with-the-sri-lankan-community-and-friends-in-myanmar' target='_blank'>Embassy of Sri Lanka in Yangon Celebrates Christmas and New Year 2027 with the Sri Lankan Community and Friends in Myanmar | Colombo Gazette</a>",
-      "summary": [
-        "Type: Diplomatic visit",
-        "Actors: Sri Lankan \u2194 Myanmar",
-        "Location: Sri Lanka",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "The Embassy of Sri Lanka in Yangon held a Christmas and New Year celebration with members of the Sri Lankan community and their Myanmar friends on 19 December. The event was organised at the Embassy premises in..."
-    },
-    {
-      "category": "political",
-      "lat": 37.5664,
-      "lon": 127.0,
-      "name": "Provided aid: European Commission (international org) \u2194 Czech Republic",
-      "count": 10,
-      "html": "<a href='https://nuclear-news.net/2026/12/30/2-b1-european-commission-to-grant-funding-for-the-czech-republics-planned-government-owned-new-nuclear-reactors/' target='_blank'>Provided aid: European Commission (international org) \u2194 Czech Republic</a>",
-      "summary": [
-        "Type: Provided aid",
-        "Actors: European Commission (international org) \u2194 Czech Republic",
-        "Location: Seoul, Soul-t'ukpyolsi, South Korea",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": -6.8,
-      "lon": 39.2833,
-      "name": "INS Ikshak arrives in Tanzania to boost bilateral maritime cooperation",
-      "count": 7,
-      "html": "<a href='https://www.prokerala.com/news/articles/a1855204.html' target='_blank'>INS Ikshak arrives in Tanzania to boost bilateral maritime cooperation</a>",
-      "summary": [
-        "Type: Diplomatic visit",
-        "Actors: Mozambique \u2194 Tanzania",
-        "Location: Dar Es Salaam, Dar es Salaam, Tanzania",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "The Indian Navy's indigenous survey vessel INS Ikshak arrived at Dar es Salaam port in Tanzania, the Indian High Commission Dar es Salaam said on Wednesday.This marks a major step towards deepening India's maritime..."
-    },
-    {
-      "category": "political",
-      "lat": 54.0,
-      "lon": -4.0,
-      "name": "Diplomatic visit: Birmingham \u2194 Budapest",
-      "count": 10,
-      "html": "<a href='https://www.echo-news.co.uk/news/26854592.woman-left-absolutely-fuming-75-ryanair-charge/' target='_blank'>Diplomatic visit: Birmingham \u2194 Budapest</a>",
-      "summary": [
-        "Type: Diplomatic visit",
-        "Actors: Birmingham \u2194 Budapest",
-        "Location: United Kingdom",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 40.0,
-      "lon": 45.0,
-      "name": "Azerbaijani fuel supplies helped Armenia weather global oil market crisis \u2013 Pashinyan",
-      "count": 10,
-      "html": "<a href='https://www.azernews.az/karabakh/270164.html' target='_blank'>Azerbaijani fuel supplies helped Armenia weather global oil market crisis \u2013 Pashinyan</a>",
-      "summary": [
-        "Type: Economic cooperation",
-        "Actors: Armenia \u2194 Azerbaijan",
-        "Location: Armenia",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Supplies of petroleum products from Azerbaijan have helped Armenia mitigate the consequences of the global energy crisis, Armenian Prime Minister Nikol Pashinyan said during a government meeting on December 30."
-    },
-    {
-      "category": "political",
-      "lat": 42.3442,
-      "lon": -75.1704,
-      "name": "Diplomatic cooperation: Africa \u2194 Iowa",
-      "count": 10,
-      "html": "<a href='http://www.thegazette.com/lifestyles/religion/celebrate-kwanzaa-at-african-american-museum-of-iowa/article_116e3386-d35b-430a-9aa3-2369c6a702d0.html' target='_blank'>Diplomatic cooperation: Africa \u2194 Iowa</a>",
-      "summary": [
-        "Type: Diplomatic cooperation",
-        "Actors: Africa \u2194 Iowa",
-        "Location: Brooklyn, New York, United States",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 24.0,
-      "lon": 90.0,
-      "name": "India rejects Bangladesh\u2019s allegations over Sheikh Hasina\u2019s attempted return - New Delhi Times",
-      "count": 10,
-      "html": "<a href='https://www.newdelhitimes.com/india-rejects-bangladeshs-allegations-over-sheikh-hasinas-attempted-return/' target='_blank'>India rejects Bangladesh\u2019s allegations over Sheikh Hasina\u2019s attempted return - New Delhi Times</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: Bangladesh \u2194 West Bengal",
-        "Location: Bangladesh",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "India has completely rejected the allegations contained in a statement issued by the Ministry of Foreign Affairs of Bangladesh on December 29, 2026,"
-    },
-    {
-      "category": "political",
-      "lat": -3.25,
-      "lon": 35.5167,
-      "name": "Diplomatic consultation: Africa \u2194 Tanzania",
-      "count": 6,
-      "html": "<a href='https://www.express.co.uk/travel/articles/2277886/italy-france-uk-tourism-hotspots-added-no-travel-list-full' target='_blank'>Diplomatic consultation: Africa \u2194 Tanzania</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: Africa \u2194 Tanzania",
-        "Location: Ngorongoro, Arusha, Tanzania",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 51.5,
-      "lon": -0.116667,
-      "name": "Diplomatic visit: United Kingdom \u2194 Thailand",
-      "count": 10,
-      "html": "<a href='https://www.thenorthernecho.co.uk/news/26853484.brits-face-prison-time-using-vapes-thailand/' target='_blank'>Diplomatic visit: United Kingdom \u2194 Thailand</a>",
-      "summary": [
-        "Type: Diplomatic visit",
-        "Actors: United Kingdom \u2194 Thailand",
-        "Location: London, London, City of, United Kingdom",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 24.6408,
-      "lon": 46.7728,
-      "name": "Diplomatic cooperation: Hassan (business/elite figure) \u2194 Saudi Arabia",
-      "count": 8,
-      "html": "<a href='https://www.arabnews.com/lifestyle/ai-supported-film-production-spotlighted-in-saudi-arabias-tabuk-3018253' target='_blank'>Diplomatic cooperation: Hassan (business/elite figure) \u2194 Saudi Arabia</a>",
-      "summary": [
-        "Type: Diplomatic cooperation",
-        "Actors: Hassan (business/elite figure) \u2194 Saudi Arabia",
-        "Location: Riyadh, Ar Riya?, Saudi Arabia",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 23.1319,
-      "lon": -82.3642,
-      "name": "SA sends Diplomatic official to Cuba over safety of 192 SA medical students - eNCA",
-      "count": 8,
-      "html": "<a href='https://www.enca.com/news-top-stories/sa-sends-diplomatic-official-cuba-over-safety-192-sa-medical-students' target='_blank'>SA sends Diplomatic official to Cuba over safety of 192 SA medical students - eNCA</a>",
-      "summary": [
-        "Type: Diplomatic visit",
-        "Actors: Africa \u2194 Cuba",
-        "Location: Havana, Ciudad de La Habana, Cuba",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "DIRCO has sent a senior diplomatic official to Cuba amid concerns over the safety of 192 South African medical students."
-    },
-    {
-      "category": "political",
-      "lat": 33.7,
-      "lon": 73.1667,
-      "name": "A year of diplomacy: Pakistan\u2019s foreign policy in 2026 - Pakistan Observer",
-      "count": 8,
-      "html": "<a href='https://pakobserver.net/a-year-of-diplomacy-pakistans-foreign-policy-in-2026/' target='_blank'>A year of diplomacy: Pakistan\u2019s foreign policy in 2026 - Pakistan Observer</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: China \u2194 The US",
-        "Location: Islamabad, Islamabad, Pakistan",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Surayya Mumtaz FEW observers would have predicted that Islamabad would host the year\u2019s most consequential diplomacy. A state that has repeatedly faced"
-    },
-    {
-      "category": "political",
-      "lat": 51.6394,
-      "lon": -2.16222,
-      "name": "Provided aid: Tesco (multinational company) \u2194 United Kingdom",
-      "count": 10,
-      "html": "<a href='https://www.wiltsglosstandard.co.uk/news/26854172.tesco-self-service-checkout-change-supermarkets-area/' target='_blank'>Provided aid: Tesco (multinational company) \u2194 United Kingdom</a>",
-      "summary": [
-        "Type: Provided aid",
-        "Actors: Tesco (multinational company) \u2194 United Kingdom",
-        "Location: Tetbury, Gloucestershire, United Kingdom",
-        "Reported: Nov 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 31.5,
-      "lon": 34.75,
-      "name": "Diplomatic cooperation: Israel \u2194 Somalia",
-      "count": 8,
-      "html": "<a href='https://www.standardmedia.co.ke/africa/article/2001565121/somaliland-ruling-party-moves-to-define-its-ideology-a-year-after-israel-recognition' target='_blank'>Diplomatic cooperation: Israel \u2194 Somalia</a>",
-      "summary": [
-        "Type: Diplomatic cooperation",
-        "Actors: Israel \u2194 Somalia",
-        "Location: Israel",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 23.1319,
-      "lon": -82.3642,
-      "name": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "count": 8,
-      "html": "<a href='https://www.the-star.co.ke/news/world/2026-12-30-us-defends-attack-on-cuba-after-fierce-criticism-at-un-meeting' target='_blank'>US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: Cuba \u2194 The US (government)",
-        "Location: Havana, Ciudad de La Habana, Cuba",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "US envoy Mike Waltz said the strikes were intended to protect US territory and international shipping lanes"
+      "lede": "Dr Hassan Njifon Njoya, lecturer in the Department of International Relations and Conflict Resolution, University of Buea."
     },
     {
       "category": "political",
       "lat": 23.7231,
       "lon": 90.4086,
-      "name": "Sheikh Hasina came into India legally at Bangladesh govt\u2019s request: MEA | Kashmir Reader",
-      "count": 8,
-      "html": "<a href='https://kashmirreader.com/2026/12/30/sheikh-hasina-came-into-india-legally-at-bangladesh-govts-request-mea/' target='_blank'>Sheikh Hasina came into India legally at Bangladesh govt\u2019s request: MEA | Kashmir Reader</a>",
+      "name": "Diplomatic consultation: New Delhi \u2194 Bangladesh",
+      "count": 4,
+      "html": "<a href='http://www.nepalnational.com/news/279535418/light-of-dawn-will-surely-come-hasina-attacks-yunus-tarique-misrule-in-new-year-message' target='_blank'>Diplomatic consultation: New Delhi \u2194 Bangladesh</a>",
       "summary": [
         "Type: Diplomatic consultation",
-        "Actors: Bangladesh \u2194 West Bengal",
+        "Actors: New Delhi \u2194 Bangladesh",
         "Location: Dhaka, Dhaka, Bangladesh",
-        "Reported: Dec 30, 2026",
+        "Reported: Dec 31, 2026",
         "Source: GDELT (bulk event data)"
-      ],
-      "lede": "NEW DELHI: The Ministry of External Affairs on Tuesday issued a statement reiterating that the former Prime Minister entered India legally at the request of the Bangladesh government. MEA Spokesperson Randhir Jaiswal..."
+      ]
     },
     {
       "category": "political",
-      "lat": 50.8333,
-      "lon": 4.33333,
-      "name": "Diplomacy on Move: Tokayev's Year Between Washington, Moscow and Beyond - The Astana Times",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "name": "Reduced relations / sanctions: Washington \u2194 Beijing",
       "count": 10,
-      "html": "<a href='https://astanatimes.com/2026/12/diplomacy-on-move-tokayevs-year-between-washington-moscow-and-beyond/' target='_blank'>Diplomacy on Move: Tokayev's Year Between Washington, Moscow and Beyond - The Astana Times</a>",
-      "summary": [
-        "Type: Diplomatic visit",
-        "Actors: Belgium \u2194 First State",
-        "Location: Brussels, Bruxelles-Capitale, Belgium",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 29.5,
-      "lon": 47.75,
-      "name": "Diplomatic cooperation: Aden \u2194 Kuwait",
-      "count": 8,
-      "html": "<a href='https://www.standardmedia.co.ke/health/health-science/article/2001565104/kuwait-lifts-ebola-travel-restrictions-on-kenyans' target='_blank'>Diplomatic cooperation: Aden \u2194 Kuwait</a>",
-      "summary": [
-        "Type: Diplomatic cooperation",
-        "Actors: Aden \u2194 Kuwait",
-        "Location: Kuwait",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 42.1497,
-      "lon": -74.9384,
-      "name": "Diplomatic consultation: Cuba \u2194 Florida",
-      "count": 6,
-      "html": "<a href='https://www.yourlocalguardian.co.uk/news/national/26854366.police-investigate-woman-assaulted-demonstrations-cuba/' target='_blank'>Diplomatic consultation: Cuba \u2194 Florida</a>",
-      "summary": [
-        "Type: Diplomatic consultation",
-        "Actors: Cuba \u2194 Florida",
-        "Location: New York, United States",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "political",
-      "lat": 20.0,
-      "lon": 77.0,
-      "name": "Year-ender 2026: Pharma, healthcare growth holds firm, but rising costs and regulatory pressures cloud 2027 outlook",
-      "count": 5,
-      "html": "<a href='https://www.moneycontrol.com/news/business/year-ender-2026-pharma-healthcare-growth-holds-firm-but-rising-costs-and-regulatory-pressures-cloud-2027-outlook-14113800.html' target='_blank'>Year-ender 2026: Pharma, healthcare growth holds firm, but rising costs and regulatory pressures cloud 2027 outlook</a>",
-      "summary": [
-        "Type: Economic cooperation",
-        "Actors: The US \u2194 Africa",
-        "Location: India",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Strong domestic demand, hospital expansion and a breakthrough in drug innovation provided bright spots in 2026, even as geopolitical disruptions, US tariff uncertainty and government price controls squeezed margins."
-    },
-    {
-      "category": "political",
-      "lat": 36.7631,
-      "lon": 3.05056,
-      "name": "Algeria: President Tebboune Reaffirms Algeria's Continued Support for the Just Causes of Palestine and Western Sahara - allAfrica.com",
-      "count": 10,
-      "html": "<a href='https://allafrica.com/stories/202612300017.html' target='_blank'>Algeria: President Tebboune Reaffirms Algeria's Continued Support for the Just Causes of Palestine and Western Sahara - allAfrica.com</a>",
-      "summary": [
-        "Type: Provided aid",
-        "Actors: Algeria \u2194 Africa",
-        "Location: Algiers, Alger, Algeria",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "President of the Republic Abdelmadjid Tebboune on Monday reaffirmed Algeria's continued support for just causes worldwide, particularly the Palestinian and Sahrawi causes, in accordance with international legality and..."
-    },
-    {
-      "category": "political",
-      "lat": 12.9667,
-      "lon": 36.15,
-      "name": "Ethiopia: Narratives Versus Battlefields - How Regional Media Framing Complicates Ethiopia-Sudan Diplomacy - allAfrica.com",
-      "count": 8,
-      "html": "<a href='https://allafrica.com/stories/202612300010.html' target='_blank'>Ethiopia: Narratives Versus Battlefields - How Regional Media Framing Complicates Ethiopia-Sudan Diplomacy - allAfrica.com</a>",
+      "html": "<a href='https://organiser.org/2026/12/31/435580/international/us-trump-signs-law-banning-chinese-cars-until-2042-extends-restrictions-on-heavy-duty-trucks-and-buses-until-2032/' target='_blank'>Reduced relations / sanctions: Washington \u2194 Beijing</a>",
       "summary": [
         "Type: Reduced relations / sanctions",
-        "Actors: Khartoum \u2194 Addis Ababa",
-        "Location: Gallabat, Al Qa?arif, Sudan",
-        "Reported: Dec 30, 2026",
+        "Actors: Washington \u2194 Beijing",
+        "Location: White House, District of Columbia, United States",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 52.5,
+      "lon": 5.75,
+      "name": "Diplomatic consultation: Liverpool \u2194 The Netherland",
+      "count": 10,
+      "html": "<a href='https://www.caughtoffside.com/2026/12/31/liverpool-defender-makes-january-transfer-decision/' target='_blank'>Diplomatic consultation: Liverpool \u2194 The Netherland</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Liverpool \u2194 The Netherland",
+        "Location: Netherlands",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 15.3466,
+      "lon": 44.1997,
+      "name": "Diplomatic cooperation: Yemen \u2194 China",
+      "count": 8,
+      "html": "<a href='https://www.arabnews.com/middle-east/yemen-urges-china-to-tighten-restrictions-on-arms-supplies-to-houthis-3018380' target='_blank'>Diplomatic cooperation: Yemen \u2194 China</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Yemen \u2194 China",
+        "Location: Chinese Embassy, Amanat al `Asimah, Yemen",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 32.9333,
+      "lon": 75.1333,
+      "name": "NDRF team shifted to Bandipora as bad weather prevents helicopter sortie to Gurez avalanche site",
+      "count": 4,
+      "html": "<a href='http://www.calcuttanews.net/news/279535462/ndrf-team-shifted-to-bandipora-as-bad-weather-prevents-helicopter-sortie-to-gurez-avalanche-site' target='_blank'>NDRF team shifted to Bandipora as bad weather prevents helicopter sortie to Gurez avalanche site</a>",
+      "summary": [
+        "Type: Economic or material cooperation",
+        "Actors: Amit (NGO) \u2194 Omar Abdullah (government)",
+        "Location: Udhampur, Jammu and Kashmir, India",
+        "Reported: Dec 31, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "The fighting around the Gallabat-Metemma border crossing between Sudan and Ethiopia has spilled well beyond the frontier. What began as an armed confrontation on December 25 has rapidly evolved into a high-stakes..."
+      "lede": "The National Disaster Response Force (NDRF) team, which has been stationed at Srinagar Airport since morning to assist in rescue operations at the avalanche-hit site, is being shifted to a location near Bandipora town..."
+    },
+    {
+      "category": "political",
+      "lat": 23.1319,
+      "lon": -82.3642,
+      "name": "US Strikes on Cuba: UN Security Council Condemns Action",
+      "count": 10,
+      "html": "<a href='https://blueprint.ng/un-security-council-confronts-us-over-cuba-strikes/' target='_blank'>US Strikes on Cuba: UN Security Council Condemns Action</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: China \u2194 Cuba",
+        "Location: Havana, Ciudad de La Habana, Cuba",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "UN Security Council confronts the US over military strikes on Cuba as Guterres condemns the action and Russia and China demand restraint."
+    },
+    {
+      "category": "political",
+      "lat": 49.0,
+      "lon": 32.0,
+      "name": "Taiwan, France sign pact to enhance Ukraine's energy resilience - Focus Taiwan",
+      "count": 10,
+      "html": "<a href='https://focustaiwan.tw:443/politics/202612310007' target='_blank'>Taiwan, France sign pact to enhance Ukraine's energy resilience - Focus Taiwan</a>",
+      "summary": [
+        "Type: Signed formal agreement",
+        "Actors: Taiwan \u2194 Ukraine",
+        "Location: Ukraine",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Taiwan and France have signed a letter of intent to help restore Ukraine's electricity supply and support the country through winter as it continues to resist Russia's invasion, the Ministry of Foreign Affairs (MOFA)..."
+    },
+    {
+      "category": "political",
+      "lat": 39.9272,
+      "lon": 32.8644,
+      "name": "Ukraine sent 22 diplomatic notes to Turkey over grain from Russian-occupied territories | BGNES",
+      "count": 8,
+      "html": "<a href='http://www.bgnes.com/politics/ukraine-sent-22-diplomatic-notes-to-turkey-over-grain-from-russian-occupied-territories' target='_blank'>Ukraine sent 22 diplomatic notes to Turkey over grain from Russian-occupied territories | BGNES</a>",
+      "summary": [
+        "Type: Rejected cooperation",
+        "Actors: Turkey \u2194 Russia",
+        "Location: Ankara, Ankara, Turkey",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Kyiv is urging Turkish officials to routinely compare cargo documents with vessel tracking data to prevent grain illegally exported from Ukraine from entering the Turkish market"
+    },
+    {
+      "category": "political",
+      "lat": 45.4167,
+      "lon": -75.7,
+      "name": "Canada's top diplomat and her American counterpart discuss U.S. airstrikes on Cuba",
+      "count": 8,
+      "html": "<a href='https://www.therecord.com/news/canada/canada-s-top-diplomat-and-her-american-counterpart-discuss-u-s-airstrikes-on-cuba/article_ce678790-322a-5748-957b-11aebbcf511c.html' target='_blank'>Canada's top diplomat and her American counterpart discuss U.S. airstrikes on Cuba</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Canada \u2194 Cuba",
+        "Location: Ottawa, Ontario, Canada",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "OTTAWA - Canada"
+    },
+    {
+      "category": "political",
+      "lat": 45.9394,
+      "lon": 39.8256,
+      "name": "Ukraine-Russia: New Year\u2019s truce in effect; all eyes on January negotiations \u2022 Vivere San Benedetto notizie per la citt\u00e0 e il territorio",
+      "count": 8,
+      "html": "<a href='https://www.viveresanbenedetto.it/altrigiornali/7/241710-2026' target='_blank'>Ukraine-Russia: New Year\u2019s truce in effect; all eyes on January negotiations \u2022 Vivere San Benedetto notizie per la citt\u00e0 e il territorio</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Ukraine \u2194 Russia",
+        "Location: Ukrainskaya, Krasnodarskiy Kray, Russia",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "(Adnkronos) - The New Year\u2019s truce between Russia and Ukraine has gone into effect, providing for a 48-hour ceasefire to halt fighting during the holidays."
+    },
+    {
+      "category": "political",
+      "lat": 31.4167,
+      "lon": 34.3333,
+      "name": "Pro-Israel Democrat John Fetterman Lands Senate Foreign Relations Committee Seat, Drawing Progressive Backlash | Algemeiner.com",
+      "count": 8,
+      "html": "<a href='https://www.algemeiner.com/2026/12/30/pro-israel-democrat-john-fetterman-lands-senate-foreign-relations-committee-seat-drawing-progressive-backlash/' target='_blank'>Pro-Israel Democrat John Fetterman Lands Senate Foreign Relations Committee Seat, Drawing Progressive Backlash | Algemeiner.com</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Hamas (rebel group) \u2194 Israel",
+        "Location: Gaza, Israel (general), Israel",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "US Sen. John Fetterman (D-PA) gives an interview in his office in the Russell Senate Office Building in Washington, DC, \u2026"
+    },
+    {
+      "category": "political",
+      "lat": 22.0,
+      "lon": -79.5,
+      "name": "PM: TAKE OUT THE DICTATOR IN CUBA | 7pmnews | tv6tnt.com",
+      "count": 6,
+      "html": "<a href='https://www.tv6tnt.com/news/7pmnews/pm-take-out-the-dictator-in-cuba/article_8a904264-27e2-4055-bcce-7738dda36622.html' target='_blank'>PM: TAKE OUT THE DICTATOR IN CUBA | 7pmnews | tv6tnt.com</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Cuba \u2194 Kamla Persad Bissessar (government)",
+        "Location: Cuba",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Prime Minister Kamla Persad Bissessar openly endorsed the removal of Cuba\u2019s leadership, during the meeting of the Sheild of the Americas in Florida last evening."
+    },
+    {
+      "category": "political",
+      "lat": 52.5167,
+      "lon": 13.4,
+      "name": "Diplomatic cooperation: United Kingdom \u2194 Tesco (multinational company)",
+      "count": 8,
+      "html": "<a href='https://www.dailystar.co.uk/news/latest-news/britains-bizarre-gimp-files--38023362' target='_blank'>Diplomatic cooperation: United Kingdom \u2194 Tesco (multinational company)</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: United Kingdom \u2194 Tesco (multinational company)",
+        "Location: Berlin, Berlin, Germany",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 35.75,
+      "lon": 51.5148,
+      "name": "US officials say Trump seriously weighs fresh strikes on Iran | MEO",
+      "count": 6,
+      "html": "<a href='https://middle-east-online.com/en/us-officials-say-trump-seriously-weighs-fresh-strikes-iran' target='_blank'>US officials say Trump seriously weighs fresh strikes on Iran | MEO</a>",
+      "summary": [
+        "Type: Economic or material cooperation",
+        "Actors: US Official (government) \u2194 Iran",
+        "Location: Tehran, Tehran, Iran",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "One person familiar with the National Security Council meeting said the officials were set to discuss the next steps on Iran. A second person said Cuba could also be on the agenda."
+    },
+    {
+      "category": "political",
+      "lat": 22.0,
+      "lon": -79.5,
+      "name": "Gonzales opposes Govt\u2019s stance on Cuba | Local News | trinidadexpress.com",
+      "count": 5,
+      "html": "<a href='https://trinidadexpress.com/news/local/gonzales-opposes-govt-s-stance-on-cuba/article_3df34246-f667-4709-b4bf-e2a457edd87e.html' target='_blank'>Gonzales opposes Govt\u2019s stance on Cuba | Local News | trinidadexpress.com</a>",
+      "summary": [
+        "Type: Diplomatic consultation",
+        "Actors: Cuba \u2194 Barack Obama (government)",
+        "Location: Cuba",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Retired director of the Institute of International Relations at The University of the West Indies Dr Anthony Gonzales says he does not support the Government\u2019s stance on Cuba and believes"
+    },
+    {
+      "category": "political",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "name": "Lavrov wants NATO back to 1997 borders, Sikorski suggests return to Budapest memorandum | Euronews",
+      "count": 8,
+      "html": "<a href='https://www.euronews.com/2026/12/31/lavrov-wants-nato-back-to-1997-borders-sikorski-suggests-return-to-budapest-memorandum' target='_blank'>Lavrov wants NATO back to 1997 borders, Sikorski suggests return to Budapest memorandum | Euronews</a>",
+      "summary": [
+        "Type: Diplomatic visit",
+        "Actors: Poland (government) \u2194 Russia",
+        "Location: Kremlin, Moskva, Russia",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Russian Foreign Minister Sergei Lavrov recalled Kremlin demands that NATO return to its 1997 borders, without Poland. Poland's foreign minister suggested Russia go back to 1994 and return Ukraine's nuclear warheads."
+    },
+    {
+      "category": "political",
+      "lat": 32.0,
+      "lon": 53.0,
+      "name": "Diplomatic cooperation: Iran \u2194 Lebanon",
+      "count": 5,
+      "html": "<a href='https://www.arabnews.com/middle-east/hezbollah-supporters-block-beirut-roads-in-fresh-disarmament-protest-3018392' target='_blank'>Diplomatic cooperation: Iran \u2194 Lebanon</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Iran \u2194 Lebanon",
+        "Location: Iran",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 39.828175,
+      "lon": -98.5795,
+      "name": "Diplomatic cooperation: Japan \u2194 China",
+      "count": 5,
+      "html": "<a href='https://www.openpr.com/news/4726565/ai-powered-code-generator-market-is-booming-worldwide-major' target='_blank'>Diplomatic cooperation: Japan \u2194 China</a>",
+      "summary": [
+        "Type: Diplomatic cooperation",
+        "Actors: Japan \u2194 China",
+        "Location: United States",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "political",
+      "lat": 53.0,
+      "lon": 28.0,
+      "name": "Economic or material cooperation: Ukraine (opposition group) \u2194 Homel",
+      "count": 8,
+      "html": "<a href='https://www.thenorthernecho.co.uk/news/national/26856861.russia-ukraine-begin-ceasefire-prisoner-exchanges-continue/' target='_blank'>Economic or material cooperation: Ukraine (opposition group) \u2194 Homel</a>",
+      "summary": [
+        "Type: Economic or material cooperation",
+        "Actors: Ukraine (opposition group) \u2194 Homel",
+        "Location: Belarus",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 51.4945,
+      "lon": 31.1451,
+      "name": "Armed clash in Lgov, Chernihivs'ka Oblast', Ukraine",
+      "count": 40,
+      "html": "<a href='https://www.thenorthernecho.co.uk/news/national/26856861.russia-ukraine-begin-ceasefire-prisoner-exchanges-continue/' target='_blank'>Armed clash in Lgov, Chernihivs'ka Oblast', Ukraine</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Not identified in wire report",
+        "Location: Lgov, Chernihivs'ka Oblast', Ukraine",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 31.5497,
+      "lon": 74.3436,
+      "name": "Assault: Police (police)",
+      "count": 30,
+      "html": "<a href='http://www.nepalnational.com/news/279535499/pakistan-over-4800-rape-gang-rape-cases-in-2026-expose-failure-to-protect-women-in-punjab' target='_blank'>Assault: Police (police)</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: Police (police)",
+        "Location: Lahore, Punjab, Pakistan",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 49.0,
+      "lon": 32.0,
+      "name": "Armed clash: Special Forces (military)",
+      "count": 20,
+      "html": "<a href='https://english.news.cn/europe/20261231/5c2dec619a14498a9107485b684e11e2/c.html' target='_blank'>Armed clash: Special Forces (military)</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Special Forces (military)",
+        "Location: Ukraine",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 11.0,
+      "lon": 78.0,
+      "name": "Armed clash: Coimbatore",
+      "count": 16,
+      "html": "<a href='https://newstodaynet.com/2026/12/31/four-beheadings-in-eight-days-disturbing-pattern-puts-tn-lo-under-scrutiny-2/' target='_blank'>Armed clash: Coimbatore</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Coimbatore",
+        "Location: Tamil Nadu, Tamil Nadu, India",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "name": "Armed clash: Prisoner (opposition group) vs Ukraine",
+      "count": 14,
+      "html": "<a href='http://www.russiaherald.com/news/279534452/ukraine-russia-exchange-prisoners-as-new-year-cease-fire-begins' target='_blank'>Armed clash: Prisoner (opposition group) vs Ukraine</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Prisoner (opposition group) vs Ukraine",
+        "Location: Moscow, Moskva, Russia",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
     },
     {
       "category": "conflict",
       "lat": 39.9289,
       "lon": 116.388,
-      "name": "China calls Taiwan independence a 'dead end', warns against seeking foreign support amid tensions",
-      "count": 16,
-      "html": "<a href='http://www.bignewsnetwork.com/news/279532852/china-calls-taiwan-independence-a-dead-end-warns-against-seeking-foreign-support-amid-tensions' target='_blank'>China calls Taiwan independence a 'dead end', warns against seeking foreign support amid tensions</a>",
+      "name": "Armed clash: Tibetan Buddhism",
+      "count": 12,
+      "html": "<a href='http://www.trinidadtimes.com/news/279532205/new-mongolian-buddhist-leader-raises-tensions-with-china' target='_blank'>Armed clash: Tibetan Buddhism</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: Liberation Army (separatist group)",
+        "Actors: Tibetan Buddhism",
         "Location: Beijing, Beijing, China",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "China on Wednesday reiterated its opposition to Taiwan independence, saying attempts to seek separation by relying on external forces were futile, while accusing Taiwan's ruling Democratic Progressive Party (DPP)..."
-    },
-    {
-      "category": "conflict",
-      "lat": 28.3998,
-      "lon": 36.5715,
-      "name": "UAE sends FlyDubai co-pilot to trial for hijacking - World News",
-      "count": 10,
-      "html": "<a href='https://www.hurriyetdailynews.com/uae-sends-flydubai-co-pilot-to-trial-for-hijacking-231211' target='_blank'>UAE sends FlyDubai co-pilot to trial for hijacking - World News</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Not identified in wire report",
-        "Location: Tabuk, Tabuk, Saudi Arabia",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "The United Arab Emirates\u2019 attorney general on Dec. 20 ordered a FlyDubai co-pilot to stand trial on charges including hijacking an aircraft and promoting terrorism."
-    },
-    {
-      "category": "conflict",
-      "lat": 30.9664,
-      "lon": 76.5331,
-      "name": "Armed clash in Ropar, Punjab, India",
-      "count": 10,
-      "html": "<a href='https://indiaeducationdiary.in/iit-ropars-deployai-winter-school-concludes-with-focus-on-real-world-applications-of-artificial-intelligence/' target='_blank'>Armed clash in Ropar, Punjab, India</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Not identified in wire report",
-        "Location: Ropar, Punjab, India",
-        "Reported: Dec 30, 2026",
+        "Reported: Dec 31, 2026",
         "Source: GDELT (bulk event data)"
       ]
     },
     {
       "category": "conflict",
-      "lat": 26.3843,
-      "lon": 88.9274,
-      "name": "Burimari Border Killing | Bangladeshi man shot dead by BSF along Lalmonirhat border | The Daily Star",
+      "lat": 14.0333,
+      "lon": 35.4,
+      "name": "Al Jazeera cameraman killed in a drone strike, and other Mideast news",
       "count": 10,
-      "html": "<a href='https://www.thedailystar.net/news/news/bangladeshi-man-shot-dead-bsf-along-lalmonirhat-border-4373466' target='_blank'>Burimari Border Killing | Bangladeshi man shot dead by BSF along Lalmonirhat border | The Daily Star</a>",
+      "html": "<a href='https://www.durangoherald.com/articles/associated-press/irans-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/' target='_blank'>Al Jazeera cameraman killed in a drone strike, and other Mideast news</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: Not identified in wire report",
-        "Location: Burimari, Rangpur, Bangladesh",
-        "Reported: Dec 30, 2026",
+        "Actors: Sudan",
+        "Location: Gedaref, Al Qa?arif, Sudan",
+        "Reported: Dec 31, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "Burimari Border Killing: A Bangladeshi man was shot dead by India's Border Security Force (BSF) along the Burimari border in Lalmonirhat's Patgram upazila early today."
-    },
-    {
-      "category": "conflict",
-      "lat": 28.9842,
-      "lon": 74.3117,
-      "name": "Nampally: Cong workers try to lay siege to BJP headquarters - Rediff.com India News",
-      "count": 10,
-      "html": "<a href='https://www.rediff.com/news/report/nampally-cong-workers-try-to-lay-siege-to-bjp-headquarters/20261230.htm' target='_blank'>Nampally: Cong workers try to lay siege to BJP headquarters - Rediff.com India News</a>",
-      "summary": [
-        "Type: Violent repression",
-        "Actors: Police (police) vs Protester (opposition group)",
-        "Location: Mahila, Rajasthan, India",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Political tensions flared in Hyderabad as Congress workers protested outside the BJP state headquarters, leading to confrontations and detentions. This occurred amidst the Telangana Legislative Assembly"
-    },
-    {
-      "category": "conflict",
-      "lat": 33.0,
-      "lon": 66.0,
-      "name": "Big guns that served Canada in Afghanistan are no match for modern warfare, army chief warns | 1650 AM (Bollywood Hits)",
-      "count": 10,
-      "html": "<a href='https://www.cinaradio.com/2026/12/30/big-guns-that-served-canada-in-afghanistan-are-no-match-for-modern-warfare-army-chief-warns/' target='_blank'>Big guns that served Canada in Afghanistan are no match for modern warfare, army chief warns | 1650 AM (Bollywood Hits)</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Afghanistan vs Canada (military)",
-        "Location: Afghanistan",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Canada's army commander says the artillery that served Canadian troops so well in Afghanistan is no longer fit for the modern battlefield. Acquiring self-propelled howitzers is his top modernization priority, but..."
-    },
-    {
-      "category": "conflict",
-      "lat": 18.0,
-      "lon": 79.5,
-      "name": "Telangana: Congress workers attempt to lay siege to BJP headquarters in Nempally",
-      "count": 10,
-      "html": "<a href='https://news.webindia123.com/news/Articles/India/20261230/4538529.html' target='_blank'>Telangana: Congress workers attempt to lay siege to BJP headquarters in Nempally</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Protester (opposition group)",
-        "Location: Telangana, Andhra Pradesh, India",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 31.5916,
-      "lon": 74.3205,
-      "name": "Man shot dead in Badami Bagh after quarrel over a small matter",
-      "count": 10,
-      "html": "<a href='https://www.lhrtimes.com/2026/12/30/badami-bagh-lahore-shooting-man-killed-quarrel-december-30-2026/' target='_blank'>Man shot dead in Badami Bagh after quarrel over a small matter</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Lahore",
-        "Location: Badami Bagh, Punjab, Pakistan",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Badami Bagh shooting leaves a man dead and another wounded after a minor quarrel turned violent. Lahore police are looking for the attacker."
-    },
-    {
-      "category": "conflict",
-      "lat": 31.5,
-      "lon": 34.75,
-      "name": "Israeli Strikes Kill 3 Hamas Terrorists, Including Commander Involved in Holding 5 Hostages - The Media Line",
-      "count": 10,
-      "html": "<a href='https://themedialine.org/headlines/israeli-strikes-kill-3-hamas-terrorists-including-commander-involved-in-holding-5-hostages/' target='_blank'>Israeli Strikes Kill 3 Hamas Terrorists, Including Commander Involved in Holding 5 Hostages - The Media Line</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Military (military)",
-        "Location: Israel",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "The Israel Defense Forces (IDF) announced on December 30 that it had killed three Hamas terrorists in separate strikes in the Gaza Strip over the previous week, including a commander involved in holding five Israeli..."
-    },
-    {
-      "category": "conflict",
-      "lat": 35.75,
-      "lon": 51.5148,
-      "name": "US says it grounded flight of holidaying Iranian soldiers in Thailand - ABC News",
-      "count": 10,
-      "html": "<a href='https://www.abc.net.au/news/2026-12-30/iran-linked-flights-grounded-in-phuket-us-says/107545732' target='_blank'>US says it grounded flight of holidaying Iranian soldiers in Thailand - ABC News</a>",
-      "summary": [
-        "Type: Assault",
-        "Actors: Regime (government)",
-        "Location: Tehran, Tehran, Iran",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "The US says it has helped Thailand prevent members of Iran's Islamic Revolutionary Guard Corp return home from a holiday in Phuket by grounding their flight."
-    },
-    {
-      "category": "conflict",
-      "lat": 31.5,
-      "lon": 34.75,
-      "name": "Who has the right to forgive on behalf of the dead? - Israel & Jewish News - JNS",
-      "count": 10,
-      "html": "<a href='https://www.jns.org/opinion/michael-mirilashvili/who-has-the-right-to-forgive-on-behalf-of-the-dead' target='_blank'>Who has the right to forgive on behalf of the dead? - Israel & Jewish News - JNS</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Terrorist (unaligned armed forces)",
-        "Location: Israel",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Freeing Palestinian terrorist Marwan Barghouti from an Israeli prison would be a betrayal of justice."
-    },
-    {
-      "category": "conflict",
-      "lat": 18.0,
-      "lon": 79.5,
-      "name": "Barricades, Detentions and Digital Blocks: Free Speech under Siege, 2026 | Countercurrents",
-      "count": 10,
-      "html": "<a href='https://countercurrents.org/2026/12/barricades-detentions-and-digital-blocks-free-speech-under-siege-2026/' target='_blank'>Barricades, Detentions and Digital Blocks: Free Speech under Siege, 2026 | Countercurrents</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Government (government)",
-        "Location: Telangana, Andhra Pradesh, India",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Summary The mass scale, automation-enabled, arbitrary takedown of digital content was the hallmark of the perilous state of free speech in India in 2026."
-    },
-    {
-      "category": "conflict",
-      "lat": 26.545,
-      "lon": 117.843,
-      "name": "Three Type 055 destroyers, two stealth fighter types, and a world-first UAV electromagnetic catapult launch from an amphibious assault ship - Global Times",
-      "count": 10,
-      "html": "<a href='https://www.globaltimes.cn/page/202612/1377161.shtml' target='_blank'>Three Type 055 destroyers, two stealth fighter types, and a world-first UAV electromagnetic catapult launch from an amphibious assault ship - Global Times</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Not identified in wire report",
-        "Location: Fujian, Fujian, China",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "In March, the Type 055 guided-missile destroyers Dongguan and Anqing joined the PLA Eastern Theater Command Navy together and went straight into their first post-commissioning combat-oriented training in the East China..."
-    },
-    {
-      "category": "conflict",
-      "lat": 12.1667,
-      "lon": 6.25,
-      "name": "Nigeria Attack Leaves 18 Dead as Republican Warns of Christian Persecution - Newsweek",
-      "count": 8,
-      "html": "<a href='https://www.newsweek.com/nigeria-attack-leaves-18-dead-republican-warns-christian-persecution-12893857' target='_blank'>Nigeria Attack Leaves 18 Dead as Republican Warns of Christian Persecution - Newsweek</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Bandit (criminal group) vs Residents (civilian group)",
-        "Location: Zamfara State, Zamfara, Nigeria",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "The 18 people died when gunmen on motorcycles stormed the village, shot residents as they fled, and burned homes and shops."
-    },
-    {
-      "category": "conflict",
-      "lat": 1.46889,
-      "lon": -78.6432,
-      "name": "Assault: Colombia",
-      "count": 8,
-      "html": "<a href='https://insightcrime.org/news/gamechangers-2026-criminal-groups-drone-war/' target='_blank'>Assault: Colombia</a>",
-      "summary": [
-        "Type: Assault",
-        "Actors: Colombia",
-        "Location: La Espriella, Nari\u00f1O, Colombia",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 50.4333,
-      "lon": 30.5167,
-      "name": "Ukraine War, Day 1,770: Russia Attacks Civilians Just Before New Year's Ceasefire - EA WorldView",
-      "count": 7,
-      "html": "<a href='https://eaworldview.com/2026/12/ukraine-war-ceasefire-russia-attacks-just-before/' target='_blank'>Ukraine War, Day 1,770: Russia Attacks Civilians Just Before New Year's Ceasefire - EA WorldView</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Ukraine",
-        "Location: Kyiv, Kyyiv, Misto, Ukraine",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Russia attacks Ukraine's civilians with ballistic missiles and drones just before start of a New Year's ceasefire, murdering 1 and injuring 4"
-    },
-    {
-      "category": "conflict",
-      "lat": 31.425074,
-      "lon": 34.373398,
-      "name": "IDF and Shin Bet kill terrorist who held five hostages captive | Israel National News",
-      "count": 10,
-      "html": "<a href='https://www.israelnationalnews.com/news/439946' target='_blank'>IDF and Shin Bet kill terrorist who held five hostages captive | Israel National News</a>",
-      "summary": [
-        "Type: Assault",
-        "Actors: Terrorist (unaligned armed forces)",
-        "Location: Gaza Strip",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Three Hamas commanders, including one who helped hold five Israeli hostages and another who infiltrated Nir Oz on October 7, eliminated in Gaza."
-    },
-    {
-      "category": "conflict",
-      "lat": 28.4785,
-      "lon": 65.6436,
-      "name": "Pakistan records 54pc surge in terror attacks in 2026 as 2,957 militants killed | Dunya News",
-      "count": 10,
-      "html": "<a href='https://dunyanews.tv/en/Pakistan/990964-pakistan-records-54pc-surge-in-terror-attacks-in-2026-as-2957-militan' target='_blank'>Pakistan records 54pc surge in terror attacks in 2026 as 2,957 militants killed | Dunya News</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Security Personnel (military)",
-        "Location: Balochistan, Balochistan, Pakistan",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Pakistan recorded 1,643 terror attacks in 2026, a 54% increase, while security operations killed 2,957 militants, according to PICSS"
-    },
-    {
-      "category": "conflict",
-      "lat": 35.0,
-      "lon": 105.0,
-      "name": "Armed clash in China",
-      "count": 10,
-      "html": "<a href='https://english.news.cn/20261230/91f2b27e57a84859bafceb63a0b92a8d/c.html' target='_blank'>Armed clash in China</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Not identified in wire report",
-        "Location: China",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": -1.09503,
-      "lon": 38.0183,
-      "name": "Armed clash: Kenya",
-      "count": 8,
-      "html": "<a href='https://www.standardmedia.co.ke/politics/article/2001565105/ruto-kalonzo-camps-clash-in-migwani-by-election' target='_blank'>Armed clash: Kenya</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Kenya",
-        "Location: Migwani, Eastern, Kenya",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 51.7373,
-      "lon": 36.1873,
-      "name": "Armed clash in Kursk, Kurskaya Oblast', Russia",
-      "count": 6,
-      "html": "<a href='https://cphpost.dk/2026-12-30/global/russian-and-ukrainian-attacks-leave-four-dead-ahead-of-new-years-ceasefire/' target='_blank'>Armed clash in Kursk, Kurskaya Oblast', Russia</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Not identified in wire report",
-        "Location: Kursk, Kurskaya Oblast', Russia",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 25.2522,
-      "lon": 55.28,
-      "name": "Armed clash: Israel",
-      "count": 8,
-      "html": "<a href='https://www.arabnews.com/middle-east/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel-3018259' target='_blank'>Armed clash: Israel</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Israel",
-        "Location: Dubai, Dubayy, United Arab Emirates",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 28.4785,
-      "lon": 65.6436,
-      "name": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply",
-      "count": 10,
-      "html": "<a href='https://www.mendocinobeacon.com/2026/12/29/militant-attacks-pakistan-2026/' target='_blank'>Militant attacks surged in Pakistan in 2026 as drone use rose sharply</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Militant (unaligned armed forces)",
-        "Location: Balochistan, Balochistan, Pakistan",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Militant attacks in Pakistan surged 54% in 2026, reaching 1,643 incidents, according to an Islamabad-based security think tank."
-    },
-    {
-      "category": "conflict",
-      "lat": 22.2,
-      "lon": 111.117,
-      "name": "Armed clash: Military (military) vs Iran",
-      "count": 6,
-      "html": "<a href='https://www.thehindu.com/opinion/editorial/top-10-most-read-editorials-of-the-hindu-in-2026/article71802896.ece' target='_blank'>Armed clash: Military (military) vs Iran</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Military (military) vs Iran",
-        "Location: Shenzhen, Guangdong, China",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 3.92028,
-      "lon": 9.55694,
-      "name": "12 Cameroon Soldiers Killed at Lake Chad",
-      "count": 8,
-      "html": "<a href='https://www.riotimesonline.com/cameroon-12-soldiers-killed-lake-chad/' target='_blank'>12 Cameroon Soldiers Killed at Lake Chad</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Not identified in wire report",
-        "Location: Cameroun, Littoral, Cameroon",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Twelve Cameroon soldiers killed on Lake Chad on 26 December, the army says, two days after Chad lost 56 soldiers to Boko Haram. Toll is provisional."
-    },
-    {
-      "category": "conflict",
-      "lat": 49.0,
-      "lon": 32.0,
-      "name": "Russia and Ukraine to swap hundreds more prisoners of war | Africanews",
-      "count": 6,
-      "html": "<a href='https://www.africanews.com/2026/12/30/russia-and-ukraine-to-swap-hundreds-more-prisoners-of-war/' target='_blank'>Russia and Ukraine to swap hundreds more prisoners of war | Africanews</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Russia vs Ukraine",
-        "Location: Ukraine",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "They are due to exchange 700 soldiers from each side over two days ahead of a 48-hour ceasefire over New Year."
-    },
-    {
-      "category": "conflict",
-      "lat": 27.0,
-      "lon": 30.0,
-      "name": "Downpatrick priest on why his self-made nativity model includes drunks and soldiers \u2013 The Irish News",
-      "count": 8,
-      "html": "<a href='https://www.irishnews.com/news/northern-ireland/downpatrick-priest-on-why-his-self-made-nativity-model-includes-drunks-and-soldiers-3HX5PERQPFESLCGNBBL4ECGXU4/' target='_blank'>Downpatrick priest on why his self-made nativity model includes drunks and soldiers \u2013 The Irish News</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Italy",
-        "Location: Egypt",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ],
-      "lede": "Fr James Conway (67) spent two months creating the detailed nativity model also showing life outside the stable."
-    },
-    {
-      "category": "conflict",
-      "lat": 32.9509,
-      "lon": 69.9576,
-      "name": "Armed clash: Police Officer (police)",
-      "count": 9,
-      "html": "<a href='https://www.khaama.com/drone-strike-kills-civilians-north-waziristan-pakistan/' target='_blank'>Armed clash: Police Officer (police)</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Police Officer (police)",
-        "Location: North Waziristan, Federally Administered Tribal Areas, Pakistan",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
+      "lede": "A journalist working for the Qatar-based Al Jazeera network was killed in a drone attack on a hotel in eastern Sudan, near the border with Ethiopia."
     },
     {
       "category": "conflict",
       "lat": 4.84597,
       "lon": 31.6012,
-      "name": "South Sudan in 2026: Major events that made headlines, date by date",
-      "count": 6,
-      "html": "<a href='https://eyeradio.org/south-sudan-in-2026-major-events-that-made-headlines-date-by-date/' target='_blank'>South Sudan in 2026: Major events that made headlines, date by date</a>",
+      "name": "South Sudan bans celebratory gunfire ahead of New Year 2027 - Radio Tamazuj",
+      "count": 10,
+      "html": "<a href='https://www.radiotamazuj.org/en/news/article/south-sudan-bans-celebratory-gunfire-ahead-of-new-year-2027' target='_blank'>South Sudan bans celebratory gunfire ahead of New Year 2027 - Radio Tamazuj</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: Civilian (civilian group)",
+        "Actors: Commander (military) vs Minist (government)",
         "Location: Juba, Wilayat Bahr al Jabal, South Sudan",
-        "Reported: Dec 30, 2026",
+        "Reported: Dec 31, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "From deadly communal violence and renewed fighting to plane crashes, political changes, the deaths of prominent figures, high-profile arrests and international sanctions, 2026 was a year of major events for South Sudan...."
+      "lede": "Caretaker Interior Minister Gen. Rizik Zachariah has banned celebratory gunfire and the carrying of firearms"
     },
     {
       "category": "conflict",
-      "lat": 49.0,
-      "lon": 32.0,
-      "name": "Assault: Police (police)",
-      "count": 6,
-      "html": "<a href='https://www.bangkokpost.com/thailand/general/3379928/ukrainian-woman-found-dead-in-pattaya-police-toilet' target='_blank'>Assault: Police (police)</a>",
+      "lat": 14.0333,
+      "lon": 35.4,
+      "name": "Al Jazeera cameraman killed in a drone strike, and other Mideast news - 96.5 KRMG",
+      "count": 10,
+      "html": "<a href='https://krmg.com/2026/12/31/irans-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/' target='_blank'>Al Jazeera cameraman killed in a drone strike, and other Mideast news - 96.5 KRMG</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Sudan",
+        "Location: Gedaref, Al Qa?arif, Sudan",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "An Al Jazeera journalist has been killed in a drone attack on a hotel in eastern Sudan, near the Ethiopian border. The network says cameraman Eltayib Hassan died in the strike. Sudan\u2019s Foreign Ministry claims the drone..."
+    },
+    {
+      "category": "conflict",
+      "lat": 23.7231,
+      "lon": 90.4086,
+      "name": "Mob lynching, political clashes and violence against women killed more than 228 in Bangladesh in 2026: Rights group | Hindustan Times",
+      "count": 10,
+      "html": "<a href='https://www.hindustantimes.com/world-news/us-news/mob-lynching-political-clashes-and-violence-against-women-killed-more-than-228-in-bangladesh-in-2026-rights-group-101798716497226.html' target='_blank'>Mob lynching, political clashes and violence against women killed more than 228 in Bangladesh in 2026: Rights group | Hindustan Times</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: Party Member",
+        "Location: Dhaka, Dhaka, Bangladesh",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 23.2167,
+      "lon": 90.05,
+      "name": "Bangladesh: 42 killed, nearly 25,000 arrested since Sheikh Hasina announced intention to return",
+      "count": 10,
+      "html": "<a href='https://www.prokerala.com/news/articles/a1855811.html' target='_blank'>Bangladesh: 42 killed, nearly 25,000 arrested since Sheikh Hasina announced intention to return</a>",
       "summary": [
         "Type: Assault",
         "Actors: Police (police)",
-        "Location: Ukraine",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 31.7667,
-      "lon": 35.2333,
-      "name": "Armed clash: Detective (police) vs Criminal (criminal group)",
-      "count": 7,
-      "html": "<a href='https://www.kenyan-post.com/2026/12/man-arrested-in-connection-with-brutal.html' target='_blank'>Armed clash: Detective (police) vs Criminal (criminal group)</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Detective (police) vs Criminal (criminal group)",
-        "Location: Jerusalem, Israel (general), Israel",
-        "Reported: Dec 30, 2026",
-        "Source: GDELT (bulk event data)"
-      ]
-    },
-    {
-      "category": "conflict",
-      "lat": 26.5167,
-      "lon": 88.7333,
-      "name": "BSF Shoot Dead Bangladeshi Man Along India-Bangladesh Border, BGB Requests Flag Meeting To Bring Back Body",
-      "count": 8,
-      "html": "<a href='https://www.freepressjournal.in/world/bsf-shoot-dead-bangladeshi-man-along-india-bangladesh-border-bgb-requests-flag-meeting-to-bring-back-body' target='_blank'>BSF Shoot Dead Bangladeshi Man Along India-Bangladesh Border, BGB Requests Flag Meeting To Bring Back Body</a>",
-      "summary": [
-        "Type: Armed clash",
-        "Actors: Islam",
-        "Location: Jalpaiguri, West Bengal, India",
-        "Reported: Dec 30, 2026",
+        "Location: Gopalganj, Bangladesh (general), Bangladesh",
+        "Reported: Dec 31, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "Mominul Islam, 48, was shot dead in Lalmonirhat"
+      "lede": "At least 42 people have lost their lives in violence, clashes, and attacks across Bangladesh since former Prime Minister Sheikh Hasina announced her intention to return to the country, local media reported on Thursday..."
     },
     {
       "category": "conflict",
-      "lat": 3.11383,
-      "lon": 43.6498,
-      "name": "Before the Next Settlement: No Support Without Limits on the Presidency - WardheerNews",
+      "lat": 51.7373,
+      "lon": 36.1873,
+      "name": "Russia pounds Ukraine\u2019s power grid hours before New Year truce, trapping 223 miners underground | LBC",
+      "count": 10,
+      "html": "<a href='https://www.lbc.co.uk/article/russia-pounds-ukraines-power-grid-hours-before-new-year-truce-5Hjdq8n_2/' target='_blank'>Russia pounds Ukraine\u2019s power grid hours before New Year truce, trapping 223 miners underground | LBC</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Russia",
+        "Location: Kursk, Kurskaya Oblast', Russia",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Russia fired around 55 missiles and nearly 350 drones at Ukraine just hours before a New Year ceasefire, cutting power to seven of Kyiv\u2019s ten districts and trapping 223 miners underground in Kryvyi Rih."
+    },
+    {
+      "category": "conflict",
+      "lat": 13.75,
+      "lon": 100.517,
+      "name": "Assault in Bangkok, Krung Thep Mahanakhon, Thailand",
+      "count": 10,
+      "html": "<a href='https://www.walesonline.co.uk/news/uk-news/student-who-went-missing-asia-35121599' target='_blank'>Assault in Bangkok, Krung Thep Mahanakhon, Thailand</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: Not identified in wire report",
+        "Location: Bangkok, Krung Thep Mahanakhon, Thailand",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 15.5,
+      "lon": 47.5,
+      "name": "KSA: Coalition: Air defence intercepts and destroys ballistic missile launched by the terrorist Houthi militia towards Riyadh region",
+      "count": 10,
+      "html": "<a href='https://www.gdnonline.com:443/Details/1417334/Coalition-Air-defence-intercepts-and-destroys-ballistic-missile-launched-by-the-terrorist-Houthi-militia-towards-Riyadh-region' target='_blank'>KSA: Coalition: Air defence intercepts and destroys ballistic missile launched by the terrorist Houthi militia towards Riyadh region</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Terrorist (unaligned armed forces) vs Riyadh",
+        "Location: Yemen",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 7.33333,
+      "lon": 8.75,
+      "name": "Nigeria: Gunmen Attack Another Benue Community, Kill 10 - allAfrica.com",
+      "count": 10,
+      "html": "<a href='https://allafrica.com/stories/202612310253.html' target='_blank'>Nigeria: Gunmen Attack Another Benue Community, Kill 10 - allAfrica.com</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Gunmen (unaligned armed forces) vs Community (civilian group)",
+        "Location: Benue State, Benue, Nigeria",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Ten people were reportedly killed and six injured in Igblagidi, the second deadly attack in Ugboju District within three days."
+    },
+    {
+      "category": "conflict",
+      "lat": 8.0,
+      "lon": -66.0,
+      "name": "Armed clash: United States vs Venezuela",
       "count": 6,
-      "html": "<a href='https://wardheernews.com/before-the-next-settlement-no-support-without-limits-on-the-presidency/' target='_blank'>Before the Next Settlement: No Support Without Limits on the Presidency - WardheerNews</a>",
+      "html": "<a href='https://www.thenational.scot/politics/26856139.donald-trump-creating-world-might-right/' target='_blank'>Armed clash: United States vs Venezuela</a>",
       "summary": [
         "Type: Armed clash",
-        "Actors: Somalia",
-        "Location: Baidoa, Bay, Somalia",
-        "Reported: Dec 30, 2026",
+        "Actors: United States vs Venezuela",
+        "Location: Venezuela",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 54.768,
+      "lon": 45.837,
+      "name": "Donetsk region shelling injures 8 near Kramatorsk \u2013 officials",
+      "count": 5,
+      "html": "<a href='https://en.interfax.com.ua/news/general/1260352.html' target='_blank'>Donetsk region shelling injures 8 near Kramatorsk \u2013 officials</a>",
+      "summary": [
+        "Type: Assault",
+        "Actors: Civilian (civilian group)",
+        "Location: Pokrovsk, Mordoviya, Russia",
+        "Reported: Dec 31, 2026",
         "Source: GDELT (bulk event data)"
       ],
-      "lede": "Somalia\u2019s next president will inherit the bases African Union troops leave behind, foreign money, foreign-trained soldiers and,"
+      "lede": "Seven civilians in Sloviansk and another resident of Kramatorsk district, Donetsk region, were injured in Russian shelling over the past day, Head of Donetsk Regional Military Administration Vadym Filashkin reported on..."
+    },
+    {
+      "category": "conflict",
+      "lat": 17.4833,
+      "lon": 75.0,
+      "name": "Armed clash: Police (police)",
+      "count": 10,
+      "html": "<a href='https://www.express.co.uk/news/world/2278115/horror-headless-body-found-home-rent-dispute' target='_blank'>Armed clash: Police (police)</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Police (police)",
+        "Location: Pimpri, Maharashtra, India",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 48.463,
+      "lon": 35.039,
+      "name": "Ukraine War, Day 1,771: New Year's Ceasefire Begins - EA WorldView",
+      "count": 10,
+      "html": "<a href='https://eaworldview.com/2026/12/ukraine-war-new-year-ceasefire-begins/' target='_blank'>Ukraine War, Day 1,771: New Year's Ceasefire Begins - EA WorldView</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Civilian (civilian group)",
+        "Location: Dnipropetrovsk, Dnipropetrovs'ka Oblast', Ukraine",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "New Year ceasefire begins at 11:01 p.m. in Ukraine on Wednesday, after Russia murdered 8 civilians and fired 59 missiles & 350 drones earlier"
+    },
+    {
+      "category": "conflict",
+      "lat": 41.7922,
+      "lon": 123.433,
+      "name": "Armed clash: China",
+      "count": 8,
+      "html": "<a href='https://www.flightglobal.com/fixed-wing/2026/12/pentagon-says-chinese-navy-assessing-sixth-generation-fighter/' target='_blank'>Armed clash: China</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: China",
+        "Location: Shenyang, Liaoning, China",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 32.0539,
+      "lon": 34.8481,
+      "name": "Armed clash: Police (police)",
+      "count": 10,
+      "html": "<a href='https://www.israelnationalnews.com/news/440078' target='_blank'>Armed clash: Police (police)</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Police (police)",
+        "Location: Tel Hashomer, HaMerkaz, Israel",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 33.59,
+      "lon": -7.61,
+      "name": "U.S. Tanker and Fighter Jet Activity Reported Near Cuba as FAA Extends Airspace Restrictions",
+      "count": 10,
+      "html": "<a href='https://www.cubaheadlines.com/articles/349749' target='_blank'>U.S. Tanker and Fighter Jet Activity Reported Near Cuba as FAA Extends Airspace Restrictions</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Military (military)",
+        "Location: Casablanca, Grand Casablanca, Morocco",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "In the early hours of Thursday, U.S. Air Force tanker aircraft were observed refueling fighter jets off the Cuban coast, according to OSINTtechnical, ..."
+    },
+    {
+      "category": "conflict",
+      "lat": 33.0,
+      "lon": 66.0,
+      "name": "Rangers arrest high-value terrorist in Lyari operation | SAMAA TV",
+      "count": 10,
+      "html": "<a href='https://www.samaa.tv/2087363159-rangers-arrest-high-value-terrorist-in-lyari-operation' target='_blank'>Rangers arrest high-value terrorist in Lyari operation | SAMAA TV</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Security Personnel (military)",
+        "Location: Afghanistan",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Rangers and CTD arrest a wanted terrorist in Karachi's Lyari area, recovering explosives. A Rs7 million bounty was announced for him."
+    },
+    {
+      "category": "conflict",
+      "lat": 48.9808,
+      "lon": 39.7286,
+      "name": "Ukraine Invasion Day 1,771: the New Year ceasefire may have begun - Daily Kos",
+      "count": 10,
+      "html": "<a href='https://www.dailykos.com/stories/2026/12/30/800148883/community/1771/' target='_blank'>Ukraine Invasion Day 1,771: the New Year ceasefire may have begun - Daily Kos</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Settlement (civilian group)",
+        "Location: Oleksandrivka, Rostovskaya Oblast', Russia",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The New Year ceasefire \u2014 the second of three U.S.-brokered holiday truces \u2014 began at 11:01 p.m. Kyiv time, following a day of deadly strikes."
+    },
+    {
+      "category": "conflict",
+      "lat": 15.0,
+      "lon": 39.0,
+      "name": "Ethiopia says Sudan shelling killed scores of civilians in border town - Internazionale",
+      "count": 10,
+      "html": "<a href='https://www.internazionale.it/ultime-notizie-reuters/2026/12/31/ethiopia-says-sudan-shelling-killed-scores-of-civilians-in-border-town' target='_blank'>Ethiopia says Sudan shelling killed scores of civilians in border town - Internazionale</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Not identified in wire report",
+        "Location: Eritrea",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "NAIROBI, Dec 31 (Reuters) - Ethiopia has accused Sudan\u2019s army of killing \u201cscores of civilians\u201d in shelling on the border town of Metema, the latest escalation of tensions\u2026 Leggi"
+    },
+    {
+      "category": "conflict",
+      "lat": 15.0,
+      "lon": 19.0,
+      "name": "Cameroon reports 12 soldiers killed in Lake Chad region \u2013 Ghanamma.com",
+      "count": 10,
+      "html": "<a href='https://www.ghanamma.com/2026/12/31/cameroon-reports-12-soldiers-killed-in-lake-chad-region/' target='_blank'>Cameroon reports 12 soldiers killed in Lake Chad region \u2013 Ghanamma.com</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Ministry (government) vs Militant (unaligned armed forces)",
+        "Location: Chad",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 32.304,
+      "lon": 69.6821,
+      "name": "22 militants killed, 5 soldiers martyred in KP operations | SAMAA TV",
+      "count": 10,
+      "html": "<a href='https://www.samaa.tv/2087363154-22-militants-killed-5-soldiers-martyred-in-kp-operations' target='_blank'>22 militants killed, 5 soldiers martyred in KP operations | SAMAA TV</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Pakistan vs Pakistan (military)",
+        "Location: South Waziristan, Federally Administered Tribal Areas, Pakistan",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Security forces kill 22 militants in KP operations, including a wanted commander, while five Pakistan Army soldiers are martyred in South Waziristan."
+    },
+    {
+      "category": "conflict",
+      "lat": 50.6107,
+      "lon": 36.5802,
+      "name": "Russia-Ukraine New Year Ceasefire Begins After Deadly Strikes",
+      "count": 10,
+      "html": "<a href='https://www.opinionnigeria.com/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes-kill-over-20/' target='_blank'>Russia-Ukraine New Year Ceasefire Begins After Deadly Strikes</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Not identified in wire report",
+        "Location: Belgorod, Belgorodskaya Oblast', Russia",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "Russia and Ukraine begin a US-brokered New Year ceasefire after deadly strikes kill over 20 people, with both sides also exchanging prisoners of war."
+    },
+    {
+      "category": "conflict",
+      "lat": 33.8961,
+      "lon": 35.5008,
+      "name": "Armed clash: Beirut",
+      "count": 10,
+      "html": "<a href='https://www.arabnews.com/middle-east/hezbollah-supporters-block-beirut-roads-in-fresh-disarmament-protest-3018392' target='_blank'>Armed clash: Beirut</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Beirut",
+        "Location: Grand Serail, Beyrouth, Lebanon",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 6.815,
+      "lon": 8.6531,
+      "name": "Armed clash: Community (civilian group)",
+      "count": 10,
+      "html": "<a href='https://www.premiumtimesng.com/regional/north-central/935918-gunmen-attack-another-benue-community-kill-10.html' target='_blank'>Armed clash: Community (civilian group)</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Community (civilian group)",
+        "Location: Otukpo, Cross River, Nigeria",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 34.796,
+      "lon": 72.1502,
+      "name": "Armed clash: New Delhi",
+      "count": 10,
+      "html": "<a href='https://english.news.cn/asiapacific/20261231/045290cfffd8476697d15d9b25ed5535/c.html' target='_blank'>Armed clash: New Delhi</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: New Delhi",
+        "Location: Kashmir, North-West Frontier, Pakistan",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "name": "Armed clash: Russia vs Civilian (civilian group)",
+      "count": 8,
+      "html": "<a href='http://www.thegazette.com/news/world/russia-and-ukraine-enter-2-day-new-year-ceasefire-and-aim-to-swap-more-prisoners/article_3d9572a4-cd0e-591d-9c1c-075b0dbf0acf.html' target='_blank'>Armed clash: Russia vs Civilian (civilian group)</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Russia vs Civilian (civilian group)",
+        "Location: Moscow, Moskva, Russia",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ]
+    },
+    {
+      "category": "conflict",
+      "lat": 31.5,
+      "lon": 34.75,
+      "name": "IDF destroys Hezbollah underground shaft near mosque in Lebanon - Israel & Jewish News - JNS",
+      "count": 10,
+      "html": "<a href='https://www.jns.org/news/israel-news/idf-destroys-hezbollah-underground-shaft-near-mosque-in-lebanon' target='_blank'>IDF destroys Hezbollah underground shaft near mosque in Lebanon - Israel & Jewish News - JNS</a>",
+      "summary": [
+        "Type: Armed clash",
+        "Actors: Commando (military) vs Engineer (civilian group)",
+        "Location: Israel",
+        "Reported: Dec 31, 2026",
+        "Source: GDELT (bulk event data)"
+      ],
+      "lede": "The military said the site threatened Israeli troops, accusing the Iranian-backed terrorist group of exploiting civilian infrastructure."
     }
   ]
 }
